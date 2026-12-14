@@ -114,9 +114,6 @@
           <a href="/identity-verification-australia">Identity verification Australia</a>
           <a href="/ekyc-malaysia">eKYC Malaysia</a>
           <a href="/apac-identity-verification-guide">APAC buyer's guide</a>
-          <a href="/bnm-far-calculator">BNM FAR calculator</a>
-          <a href="/kyb-malaysia">KYB Malaysia</a>
-          <a href="/ekyc-providers-malaysia">eKYC providers in Malaysia</a>
           <a href="/greenid-alternative">IDmeta vs greenID</a>
           <a href="/first-aml-alternative">IDmeta vs First AML</a>
           <a href="/jumio-alternative-southeast-asia">IDmeta vs Jumio</a>

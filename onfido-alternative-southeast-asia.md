@@ -39,14 +39,14 @@ Entrust's Australia page describes DVS verification as one step in its flow, its
 ## When IDmeta is the better fit
 
 - Your customers are mainly in the Philippines, Indonesia, Australia and Malaysia and you want government-source checks where they are available, including NBI, PRC, TIN/BIR, LTO and Dukcapil.
-- You are a Malaysian group expanding to Indonesia or the Philippines and want one platform across all three markets (see [our expansion guide](/ekyc-for-malaysian-companies-expanding-in-asean)).
+- You are a Malaysian group expanding to Indonesia or the Philippines and want one platform across all three markets (see our [Malaysia](/ekyc-malaysia), [Indonesia](/ekyc-indonesia) and [Philippines](/ekyc-philippines) guides).
 - You onboard Malaysian SMEs and need Malaysia KYB and UBO checks in the same journey as eKYC.
 - You want KYB, custom forms and e-signature in the same onboarding journey.
 - You prefer a focused regional provider with teams in each market.
 
 ## Comparing providers in Malaysia
 
-In Malaysia, BNM-regulated institutions must use a provider whose document, biometric and liveness modules have been independently assessed under the e-KYC Policy Document. Our [Malaysia provider comparison](/ekyc-providers-malaysia) lists which providers have announced assessments, and our [BNM e-KYC guide](/ekyc-malaysia) explains the rules.
+In Malaysia, BNM-regulated institutions must use a provider whose document, biometric and liveness modules have been independently assessed under the e-KYC Policy Document. Ask every provider, including Entrust and IDmeta, for its assessment report. Our [BNM e-KYC guide](/ekyc-malaysia) explains the rules.
 
 ## Questions to ask any provider
 

@@ -28,7 +28,15 @@ Paragraph 8.7 adds that institutions should use an appropriate combination of au
 
 ## False Acceptance Rate: thresholds and sampling
 
-Use the interactive calculator at https://idmetagroup.com/bnm-far-calculator to compute the monthly sample size and FAR action level.
+Where AI or machine learning automates the onboarding decision, institutions calculate FAR as false positives ÷ (false positives + true negatives) × 100 (paragraph 8.21) and act on it as follows (Appendix 2, Table 1):
+
+| Level | FAR | Required action |
+|---|---|---|
+| 1 | 0–3% | Continuously monitor and improve |
+| 2 | Above 3% | Risk assessment and notification to the Board, internal review and rectification |
+| 3 | Above 5% for any two months within a four-month period | Notify BNM in writing within seven working days of the latest audit |
+
+**Sampling:** the monthly sample must reach at least a 95% confidence level with a 3% margin of error, or 400 cases, whichever is higher (Appendix 2). BNM's [FAQ](https://www.bnm.gov.my/media/efomrtey/faq-ekyc-apr24.pdf) gives the worked example of about 696 samples for 2,000 onboarded customers, and requires 100% sampling where fewer than 400 customers are onboarded in a month. For example, 10,000 onboarded customers a month needs about 965 samples; 500 needs the 400-case minimum.
 
 ## Independent assessment of the technology provider
 
@@ -66,9 +74,9 @@ When you assess a provider, ask where biometric and ID data is processed and sto
 - MyKad, MyPR and passport document verification with tampering detection.
 - Passive liveness, face match and deepfake signals.
 - AML, PEP and sanctions screening with ongoing monitoring.
-- [Malaysia KYB and UBO checks](/kyb-malaysia) for business onboarding.
+- [Malaysia KYB](https://docs.idmetagroup.com/products/kyb/my-kyb-comprehensive) and [UBO](https://docs.idmetagroup.com/products/kyb/my-ubo) checks for business onboarding.
 - Custom forms and e-signature in the same journey, and IDmeta KYT for transaction monitoring.
-- The same platform in the Philippines, Indonesia and Australia, where IDmeta checks government sources — useful for [Malaysian groups expanding in ASEAN](/ekyc-for-malaysian-companies-expanding-in-asean).
+- The same platform in the Philippines, Indonesia and Australia, where IDmeta checks government sources — useful for Malaysian groups expanding to [Indonesia](/ekyc-indonesia) and [the Philippines](/ekyc-philippines).
 
 | IDmeta in Malaysia | Status at 14 December 2026 |
 |---|---|
