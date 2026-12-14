@@ -10,7 +10,7 @@
   nav.innerHTML = `
     <div class="container">
       <div class="nav-inner">
-        <a href="${home}" class="nav-logo"><img src="brand_assets/IDmeta - Primary Logo Reverse.svg" alt="IDmeta"></a>
+        <a href="${home}" class="nav-logo"><img src="/brand_assets/IDmeta - Primary Logo Reverse.svg" alt="IDmeta"></a>
         <div class="nav-links">
           <a href="${home}"${isHome ? ' class="active"' : ''}>Home</a>
           <a href="${platform}">Products</a>
@@ -114,6 +114,9 @@
           <a href="/identity-verification-australia">Identity verification Australia</a>
           <a href="/ekyc-malaysia">eKYC Malaysia</a>
           <a href="/apac-identity-verification-guide">APAC buyer's guide</a>
+          <a href="/bnm-far-calculator">BNM FAR calculator</a>
+          <a href="/kyb-malaysia">KYB Malaysia</a>
+          <a href="/ekyc-providers-malaysia">eKYC providers in Malaysia</a>
           <a href="/greenid-alternative">IDmeta vs greenID</a>
           <a href="/first-aml-alternative">IDmeta vs First AML</a>
           <a href="/jumio-alternative-southeast-asia">IDmeta vs Jumio</a>
@@ -144,10 +147,10 @@ const markets = {
     idsys:'No national ID — government DVS checks via IDmatch',quirk:'Only 12 providers hold DVS authorisation',
     miss:'No DVS authorisation — no government source checks',
     win:'Licence, passport, Medicare verified at source',regs:['AU IDmatch (DVS) — one of 12 authorised providers','Licence, passport, Medicare, birth certificate','AUSTRAC AML/CTF compliant','Privacy Act 1988 / APPs aligned','OCR + biometrics + government source in one call']},
-  my:{title:'Malaysia',desc:'BNM\u2019s e-KYC policy requires externally assessed biometrics: FAR under 5%, ISO 30107-3 liveness. IDmeta is built to those thresholds.',
-    idsys:'MyKad — JPN national registry',quirk:'BNM requires FAR under 5% and ISO 30107-3 liveness',
-    miss:'Biometrics unassessed against BNM thresholds',
-    win:'PAD-compliant liveness, JPN cross-verification',regs:['JPN (MyKad) cross-verification','BNM e-KYC Policy (April 2024) aligned','FAR maintained below 5%','ISO/IEC 30107-3 PAD liveness','AMLA / CFT aligned']},
+  my:{title:'Malaysia',desc:'BNM\u2019s e-KYC Policy Document (BNM/RH/PD 030-16) requires document verification, biometric matching and liveness, monthly FAR monitoring, and an independently assessed technology provider. <a href="/ekyc-malaysia">Read our BNM e-KYC guide</a>.',
+    idsys:'MyKad, MyPR and passports — document and biometric checks',quirk:'FAR above 3% needs Board action; above 5% in two of four months must be reported to BNM',
+    miss:'Separate vendors for eKYC, KYB and screening',
+    win:'MyKad checks, liveness, AML screening and Malaysia KYB/UBO in one flow',regs:['MyKad document and tampering checks','Passive liveness and face match','AML, PEP and sanctions screening','Malaysia KYB and UBO checks','Designed to the BNM e-KYC Policy Document (2024)']},
   sg:{title:'Singapore',desc:'MAS Notice 626 sets strict KYC rules. Singpass/MyInfo integration pulls consented citizen data for instant onboarding.',
     idsys:'NRIC — Singpass / MyInfo consented data',quirk:'MAS Notice 626 plus strict PDPA consent rules',
     miss:'No MyInfo — manual document upload instead',

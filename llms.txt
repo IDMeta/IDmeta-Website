@@ -9,7 +9,13 @@ IDmeta is among the providers with accredited or authorised access to government
 - [eKYC in the Philippines, verified at the government source](https://idmetagroup.com/ekyc-philippines.md): Philippine eKYC with PhilSys, NBI, PRC, TIN and LTO checks, biometrics, liveness and AMLC-aligned screening in one API. Built for BSP Circular 1170.
 - [eKYC in Indonesia with real-time Dukcapil verification](https://idmetagroup.com/ekyc-indonesia.md): Verify Indonesian customers against Dukcapil in real time: NIK and KTP validation, selfie liveness, face match, AML screening and KYB in one API.
 - [Identity verification for Australia, from DVS to Tranche 2](https://idmetagroup.com/identity-verification-australia.md): Australian identity verification: DVS checks on passports, licences and Medicare cards, biometrics, AML screening and KYB/UBO. Built for AUSTRAC and Tranche 2.
-- [eKYC in Malaysia, built to the BNM e-KYC Policy Document](https://idmetagroup.com/ekyc-malaysia.md): Malaysian eKYC for BNM-regulated firms: MyKad document checks, liveness, face match, AML screening and Malaysia KYB/UBO in one platform.
+
+## Malaysia
+
+- [eKYC in Malaysia: the BNM e-KYC Policy Document explained](https://idmetagroup.com/ekyc-malaysia.md): BNM's e-KYC rules in plain English: who they apply to, the three required modules, FAR thresholds and sampling, vendor assessment, PDPA and MyDigital ID.
+- [BNM e-KYC FAR and sample-size calculator](https://idmetagroup.com/bnm-far-calculator.md): Free calculator for BNM's e-KYC Policy Document: monthly FAR sample size (95% confidence, 3% margin, 400-case minimum) and which FAR action level applies.
+- [KYB in Malaysia: verifying companies and their beneficial owners](https://idmetagroup.com/kyb-malaysia.md): Verify Malaysian companies, directors and beneficial owners: how SSM's beneficial ownership framework works, and IDmeta's Malaysia KYB and UBO checks.
+- [eKYC for Malaysian companies expanding to Indonesia and the Philippines](https://idmetagroup.com/ekyc-for-malaysian-companies-expanding-in-asean.md): What changes for eKYC when a Malaysian company launches in Indonesia or the Philippines: Dukcapil, PhilSys, OJK and BSP rules, and one platform for all three.
 
 ## Buyer's guide and comparisons
 
@@ -18,6 +24,7 @@ IDmeta is among the providers with accredited or authorised access to government
 - [First AML alternative for Tranche 2 identity checks](https://idmetagroup.com/first-aml-alternative.md): IDmeta vs First AML for Tranche 2: DVS identity checks, liveness, AML screening and KYB/UBO by API or no-code link, plus coverage across Southeast Asia.
 - [Jumio alternative for Southeast Asia and Australia](https://idmetagroup.com/jumio-alternative-southeast-asia.md): IDmeta vs Jumio for APAC onboarding: PhilSys, Dukcapil and DVS government-source checks with liveness, AML screening, KYB, forms and e-signature in one API.
 - [Onfido alternative for Southeast Asia and Australia](https://idmetagroup.com/onfido-alternative-southeast-asia.md): Onfido is now Entrust Identity Verification. Compare it with IDmeta for APAC: PhilSys, Dukcapil and DVS checks, AML screening, KYB and e-signature in one API.
+- [eKYC providers in Malaysia compared (2026)](https://idmetagroup.com/ekyc-providers-malaysia.md): eKYC providers in Malaysia compared: Jumio, Sumsub, Innov8tif, Wise AI, Kenal, TrueStack, Entrust IDV (formerly Onfido) and IDmeta, from their own public claims.
 
 ## Products and developers
 

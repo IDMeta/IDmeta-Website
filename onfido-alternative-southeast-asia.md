@@ -24,7 +24,7 @@ Entrust's Australia page describes DVS verification as one step in its flow, its
 | Australia | DVS checks through authorised IDmatch access | DVS verification described on its Australia page |
 | Philippines | PhilSys plus NBI, PRC, TIN/BIR and LTO checks | Document and biometric verification; PhilSys and BSP 1170 discussed |
 | Indonesia | Dukcapil NIK validation, income verification, KYB | Not compared here |
-| Malaysia | MyKad document checks, liveness, KYB and UBO | Document and biometric verification of MyKad |
+| Malaysia | Local entity (IDMETA SDN BHD, Kuala Lumpur); MyKad document checks, liveness, AML screening, Malaysia KYB and UBO, forms and e-signature in one flow | Document, biometric and fraud signals that “support alignment with BNM eKYC expectations”; GXBank quoted on its Malaysia page |
 | AML screening | PEP, sanctions and adverse media with ongoing monitoring | Watchlist screening and monitoring |
 | KYB, forms and e-signature | In the same Trust Flow | Not compared here |
 | Workflow builder | Configurable Trust Flows in the dashboard | No-code Workflow Studio |
@@ -38,9 +38,15 @@ Entrust's Australia page describes DVS verification as one step in its flow, its
 
 ## When IDmeta is the better fit
 
-- Your customers are mainly in the Philippines, Indonesia, Australia and Malaysia and you want government-source checks in each market, including NBI, PRC, TIN/BIR, LTO and Dukcapil.
+- Your customers are mainly in the Philippines, Indonesia, Australia and Malaysia and you want government-source checks where they are available, including NBI, PRC, TIN/BIR, LTO and Dukcapil.
+- You are a Malaysian group expanding to Indonesia or the Philippines and want one platform across all three markets (see [our expansion guide](/ekyc-for-malaysian-companies-expanding-in-asean)).
+- You onboard Malaysian SMEs and need Malaysia KYB and UBO checks in the same journey as eKYC.
 - You want KYB, custom forms and e-signature in the same onboarding journey.
 - You prefer a focused regional provider with teams in each market.
+
+## Comparing providers in Malaysia
+
+In Malaysia, BNM-regulated institutions must use a provider whose document, biometric and liveness modules have been independently assessed under the e-KYC Policy Document. Our [Malaysia provider comparison](/ekyc-providers-malaysia) lists which providers have announced assessments, and our [BNM e-KYC guide](/ekyc-malaysia) explains the rules.
 
 ## Questions to ask any provider
 
@@ -66,6 +72,10 @@ Yes, and IDmeta also checks NBI clearance, PRC licences, TIN/BIR and LTO driver'
 ### Does IDmeta cover Indonesia?
 
 Yes. IDmeta validates NIK and KTP details against Dukcapil and offers income verification and Indonesia KYB.
+
+### Does IDmeta have a team in Malaysia?
+
+Yes. IDMETA SDN BHD is based in Kuala Lumpur and supports Malaysian customers locally.
 
 ### Can we move from Onfido or Entrust to IDmeta gradually?
 
