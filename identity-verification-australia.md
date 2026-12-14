@@ -1,7 +1,7 @@
 # Identity verification for Australia, from DVS to Tranche 2
 
 Canonical page: https://idmetagroup.com/identity-verification-australia  
-Publisher: IDmeta (IDMETA PTY LTD, Melbourne, Australia)  
+Publisher: IDmeta (IDmeta Pty Ltd, Melbourne, Australia)  
 Updated: 2026-12-14
 
 IDmeta verifies Australian customers' documents against government records through the Document Verification Service (DVS), adds biometrics and AML screening, and verifies businesses and their beneficial owners — for AUSTRAC reporting entities and the professional-services firms now covered by Tranche 2.

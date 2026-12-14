@@ -1,7 +1,7 @@
 # eKYC in the Philippines, verified at the government source
 
 Canonical page: https://idmetagroup.com/ekyc-philippines  
-Publisher: IDmeta (IDMETA PTY LTD, Melbourne, Australia)  
+Publisher: IDmeta (IDmeta Pty Ltd, Melbourne, Australia)  
 Updated: 2026-12-14
 
 IDmeta verifies Filipino customers against PhilSys and other Philippine government sources — not just the photo of an ID — and combines that with document checks, selfie liveness, face match and AML screening in one configurable Trust Flow.

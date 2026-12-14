@@ -1,7 +1,7 @@
 # Jumio alternative for Southeast Asia and Australia
 
 Canonical page: https://idmetagroup.com/jumio-alternative-southeast-asia  
-Publisher: IDmeta (IDMETA PTY LTD, Melbourne, Australia)  
+Publisher: IDmeta (IDmeta Pty Ltd, Melbourne, Australia)  
 Updated: 2026-12-14
 
 Jumio is a global leader in AI-powered document and biometric verification. IDmeta is built for Asia-Pacific: it adds checks against each market's government source, plus KYB, onboarding forms and e-signature, in one regional platform.

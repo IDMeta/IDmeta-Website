@@ -1,7 +1,7 @@
 # First AML alternative for Tranche 2 identity checks
 
 Canonical page: https://idmetagroup.com/first-aml-alternative  
-Publisher: IDmeta (IDMETA PTY LTD, Melbourne, Australia)  
+Publisher: IDmeta (IDmeta Pty Ltd, Melbourne, Australia)  
 Updated: 2026-12-14
 
 First AML is an AML compliance workflow platform built for law, accounting and real estate firms. IDmeta is an identity verification platform. This page explains where each fits for Tranche 2 customer due diligence, and when to use them together.

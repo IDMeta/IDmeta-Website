@@ -1,7 +1,7 @@
 # Onfido alternative for Southeast Asia and Australia
 
 Canonical page: https://idmetagroup.com/onfido-alternative-southeast-asia  
-Publisher: IDmeta (IDMETA PTY LTD, Melbourne, Australia)  
+Publisher: IDmeta (IDmeta Pty Ltd, Melbourne, Australia)  
 Updated: 2026-12-14
 
 Onfido was acquired by Entrust in April 2024 and its technology now powers Entrust Identity Verification. If you are reviewing Onfido for Asia-Pacific, here is how IDmeta compares.

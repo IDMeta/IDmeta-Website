@@ -1,7 +1,7 @@
 # Looking for a greenID alternative? How IDmeta compares
 
 Canonical page: https://idmetagroup.com/greenid-alternative  
-Publisher: IDmeta (IDMETA PTY LTD, Melbourne, Australia)  
+Publisher: IDmeta (IDmeta Pty Ltd, Melbourne, Australia)  
 Updated: 2026-12-14
 
 GBG greenID is one of Australia's best-known identity verification services. IDmeta also verifies Australians against the Document Verification Service, and adds government-source checks in the Philippines and Indonesia, business verification and onboarding forms on the same platform.

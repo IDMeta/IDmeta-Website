@@ -123,7 +123,7 @@
         </div>
       </div>
       <div class="footer-bottom">
-        <p>© 2026 IDmeta Group Pty Ltd. All rights reserved. Melbourne, Australia · Singapore · Kuala Lumpur · Manila · Jakarta</p>
+        <p>© 2026 IDmeta Pty Ltd. All rights reserved. Melbourne, Australia · Singapore · Kuala Lumpur · Manila · Jakarta</p>
         <div class="footer-bottom-links">
           <a href="/privacy">Privacy Policy</a>
         </div>

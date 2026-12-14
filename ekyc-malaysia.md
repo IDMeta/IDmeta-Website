@@ -1,7 +1,7 @@
 # eKYC in Malaysia: the BNM e-KYC Policy Document explained
 
 Canonical page: https://idmetagroup.com/ekyc-malaysia  
-Publisher: IDmeta (IDMETA PTY LTD, Melbourne, Australia)  
+Publisher: IDmeta (IDmeta Pty Ltd, Melbourne, Australia)  
 Updated: 2026-12-14
 
 A practical, paragraph-referenced guide to Bank Negara Malaysia's e-KYC Policy Document (BNM/RH/PD 030-16), the FAQ that accompanies it, and the other rules that shape remote onboarding in Malaysia — plus what IDmeta offers and where we are on certification.
