@@ -1,7 +1,7 @@
 # How to choose an identity verification provider in APAC
 
 Canonical page: https://idmetagroup.com/apac-identity-verification-guide  
-Publisher: IDmeta (IDmeta Group Pty Ltd, Melbourne, Australia)  
+Publisher: IDmeta (IDMETA PTY LTD, Melbourne, Australia)  
 Updated: 2026-12-14
 
 Identity verification vendors in Australia and Southeast Asia fall into a few distinct types. This guide explains the trade-offs, what to ask each one, and where IDmeta fits — so you can shortlist on evidence rather than logos.

@@ -1,7 +1,7 @@
 # First AML alternative for Tranche 2 identity checks
 
 Canonical page: https://idmetagroup.com/first-aml-alternative  
-Publisher: IDmeta (IDmeta Group Pty Ltd, Melbourne, Australia)  
+Publisher: IDmeta (IDMETA PTY LTD, Melbourne, Australia)  
 Updated: 2026-12-14
 
 First AML is an AML compliance workflow platform built for law, accounting and real estate firms. IDmeta is an identity verification platform. This page explains where each fits for Tranche 2 customer due diligence, and when to use them together.
@@ -22,7 +22,7 @@ First AML has focused heavily on Australia's Tranche 2 reforms and in 2025 annou
 |---|---|---|
 | What it is | Identity verification and onboarding platform | AML compliance workflow and case-management platform |
 | Built for | Fintechs, lenders, banks, payments, iGaming and Tranche 2 firms | Law, accounting, real estate and other professional-services firms |
-| Australian document checks | DVS checks through authorised IDmatch access | Electronic identity verification, document and selfie checks |
+| Australian document checks | DVS checks as an approved gateway service provider | Electronic identity verification, document and selfie checks |
 | Liveness and face match | Passive liveness, face match, deepfake and injection signals | AI-driven biometric face match and liveness |
 | Company and UBO checks | Australia, Philippines, Indonesia and Malaysia KYB; Australia and Malaysia UBO | KYB with entity unwrapping across 300+ registries |
 | Risk assessment, case management, SOF/SOW | Not the focus; IDmeta supplies the verification evidence | Core features of Source |

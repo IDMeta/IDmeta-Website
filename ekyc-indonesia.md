@@ -1,7 +1,7 @@
 # eKYC in Indonesia with real-time Dukcapil verification
 
 Canonical page: https://idmetagroup.com/ekyc-indonesia  
-Publisher: IDmeta (IDmeta Group Pty Ltd, Melbourne, Australia)  
+Publisher: IDmeta (IDMETA PTY LTD, Melbourne, Australia)  
 Updated: 2026-12-14
 
 IDmeta validates a customer's NIK and KTP details against Dukcapil, Indonesia's civil registry, and pairs that with selfie liveness, face match, AML screening and income verification — in a flow that works on low-bandwidth mobile connections.

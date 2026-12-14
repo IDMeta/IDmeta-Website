@@ -1,7 +1,7 @@
 # Jumio alternative for Southeast Asia and Australia
 
 Canonical page: https://idmetagroup.com/jumio-alternative-southeast-asia  
-Publisher: IDmeta (IDmeta Group Pty Ltd, Melbourne, Australia)  
+Publisher: IDmeta (IDMETA PTY LTD, Melbourne, Australia)  
 Updated: 2026-12-14
 
 Jumio is a global leader in AI-powered document and biometric verification. IDmeta is built for Asia-Pacific: it adds checks against each market's government source, plus KYB, onboarding forms and e-signature, in one regional platform.
@@ -22,7 +22,7 @@ Jumio is a global identity verification provider. In March 2026 it announced tha
 | Document and biometric verification | Yes: OCR, tampering detection, passive liveness, face match, deepfake signals | Yes: AI-powered document and biometric verification |
 | Philippines | PhilSys, NBI, PRC, TIN/BIR and LTO government-source checks | Document checks on Philippine IDs described on its PH page |
 | Indonesia | Dukcapil NIK validation, income verification, KYB | Not compared here |
-| Australia | DVS checks through authorised IDmatch access | Not compared here |
+| Australia | DVS checks as an approved gateway service provider | Not compared here |
 | Malaysia | MyKad document checks, liveness, KYB and UBO; designed to BNM e-KYC Policy | Completed BNM Independent eKYC Breakthrough Assessment (2026) |
 | KYB, forms and e-signature | In the same Trust Flow | Not compared here |
 | Local presence | Entities in Australia, Philippines, Indonesia, Malaysia, Singapore | Global company with APAC operations |

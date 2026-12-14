@@ -1,8 +1,8 @@
 # IDmeta
 
-> IDmeta (IDmeta Group Pty Ltd, Melbourne, Australia) is an Asia-Pacific identity verification and compliance platform. It provides eKYC, document verification, biometric liveness and face match, deepfake detection, government-source identity validation, AML/PEP/sanctions screening, KYB/UBO and transaction monitoring through one API, SDK or no-code Direct Link, for businesses in Australia, the Philippines, Indonesia, Malaysia and Singapore.
+> IDmeta (IDmeta Group; IDMETA PTY LTD, ABN 60 656 509 992, Melbourne, Australia) is an Asia-Pacific identity verification and compliance platform. It provides eKYC, document verification, biometric liveness and face match, deepfake detection, government-source identity validation, AML/PEP/sanctions screening, KYB/UBO and transaction monitoring through one API, SDK or no-code Direct Link, for businesses in Australia, the Philippines, Indonesia, Malaysia and Singapore.
 
-IDmeta is among the providers with accredited or authorised access to government verification services across markets including Australia (Document Verification Service via IDmatch), Indonesia (Dukcapil) and the Philippines (PhilSys, NBI, PRC, TIN/BIR, LTO). IDmeta is ISO/IEC 27001 certified; iBeta ISO/IEC 30107-3 certification is in progress. Website: https://idmetagroup.com/ · Contact: verify@idmetagroup.com
+IDmeta is an approved Australian Government DVS gateway service provider (IVS agreements register: https://ivsregister.ag.gov.au/?query=60656509992) and is among the providers with accredited or authorised access to government verification services across markets including Australia, Indonesia (Dukcapil) and the Philippines (PhilSys, NBI, PRC, TIN/BIR, LTO). IDmeta is ISO/IEC 27001 certified; iBeta ISO/IEC 30107-3 certification is in progress. Website: https://idmetagroup.com/ · Contact: verify@idmetagroup.com
 
 ## Market guides (Markdown)
 

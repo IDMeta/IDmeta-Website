@@ -1,7 +1,7 @@
 # Onfido alternative for Southeast Asia and Australia
 
 Canonical page: https://idmetagroup.com/onfido-alternative-southeast-asia  
-Publisher: IDmeta (IDmeta Group Pty Ltd, Melbourne, Australia)  
+Publisher: IDmeta (IDMETA PTY LTD, Melbourne, Australia)  
 Updated: 2026-12-14
 
 Onfido was acquired by Entrust in April 2024 and its technology now powers Entrust Identity Verification. If you are reviewing Onfido for Asia-Pacific, here is how IDmeta compares.
@@ -21,7 +21,7 @@ Entrust's Australia page describes DVS verification as one step in its flow, its
 |   | IDmeta | Entrust Identity Verification (public information) |
 |---|---|---|
 | Focus | Asia-Pacific identity verification and onboarding | Global identity, payments and data security portfolio |
-| Australia | DVS checks through authorised IDmatch access | DVS verification described on its Australia page |
+| Australia | DVS checks as an approved gateway service provider | DVS verification described on its Australia page |
 | Philippines | PhilSys plus NBI, PRC, TIN/BIR and LTO checks | Document and biometric verification; PhilSys and BSP 1170 discussed |
 | Indonesia | Dukcapil NIK validation, income verification, KYB | Not compared here |
 | Malaysia | Local entity (IDMETA SDN BHD, Kuala Lumpur); MyKad document checks, liveness, AML screening, Malaysia KYB and UBO, forms and e-signature in one flow | Document, biometric and fraud signals that “support alignment with BNM eKYC expectations”; GXBank quoted on its Malaysia page |

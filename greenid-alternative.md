@@ -1,7 +1,7 @@
 # Looking for a greenID alternative? How IDmeta compares
 
 Canonical page: https://idmetagroup.com/greenid-alternative  
-Publisher: IDmeta (IDmeta Group Pty Ltd, Melbourne, Australia)  
+Publisher: IDmeta (IDMETA PTY LTD, Melbourne, Australia)  
 Updated: 2026-12-14
 
 GBG greenID is one of Australia's best-known identity verification services. IDmeta also verifies Australians against the Document Verification Service, and adds government-source checks in the Philippines and Indonesia, business verification and onboarding forms on the same platform.
@@ -21,7 +21,7 @@ GBG highlights more than 24 datasets for Australian and New Zealand matching, a 
 |   | IDmeta | GBG greenID (public information) |
 |---|---|---|
 | Home market | Asia-Pacific: Australia, Philippines, Indonesia, Malaysia, Singapore | Australia and New Zealand |
-| Australian DVS checks | Yes, through authorised IDmatch access | Yes; described by Experian as the largest approved DVS gateway provider |
+| Australian DVS checks | Yes, as an approved gateway service provider | Yes; described by Experian as the largest approved DVS gateway provider |
 | Southeast Asian government sources | PhilSys, NBI, PRC, TIN/BIR, LTO (Philippines); Dukcapil (Indonesia) | Not described on greenID's Australian pages |
 | Biometrics and liveness | Passive liveness, face match, deepfake and injection-attack signals | Biometric and document verification, per GBG |
 | AML screening | PEP, sanctions and adverse media with ongoing monitoring | PEP and sanctions checks, per GBG |
@@ -56,7 +56,7 @@ Competitor information is taken from each company's public website and announcem
 
 ### Is IDmeta a DVS provider like greenID?
 
-IDmeta has authorised access to Australia's Document Verification Service through IDmatch, so passports, driver licences, Medicare cards and birth certificates can be checked against issuer records. greenID is described by Experian as the largest approved DVS gateway provider.
+IDmeta is also an approved DVS gateway service provider (IVS agreements register, in force since 12 August 2025), so passports, driver licences, Medicare cards and birth certificates can be checked against issuer records. greenID is described by Experian as the largest approved DVS gateway provider.
 
 ### Can IDmeta verify customers outside Australia?
 

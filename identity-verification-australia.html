@@ -47,7 +47,19 @@
    "@type": "Organization",
    "@id": "https://idmetagroup.com/#organization",
    "name": "IDmeta",
-   "legalName": "IDmeta Group Pty Ltd",
+   "legalName": "IDMETA PTY LTD",
+   "identifier": [
+    {
+     "@type": "PropertyValue",
+     "propertyID": "ABN",
+     "value": "60 656 509 992"
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "ACN",
+     "value": "656 509 992"
+    }
+   ],
    "alternateName": [
     "IDmeta Group",
     "IDMETA"
@@ -124,7 +136,7 @@
      "name": "Does IDmeta have DVS access?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Yes. IDmeta has authorised access to the DVS through IDmatch, so document checks against government records run inside the same verification flow as biometrics and AML screening."
+      "text": "Yes. IDmeta is an approved DVS gateway service provider, listed on the Attorney-General's Department IVS agreements register with an agreement in force since 12 August 2025."
      }
     },
     {
@@ -184,12 +196,12 @@
   <div class="container"><div class="g-wrap">
     <section class="g-answer" aria-labelledby="short-answer">
       <h2 id="short-answer">The short answer</h2>
-      <p>IDmeta is an identity verification platform for Australian reporting entities. It holds authorised access to the Australian Government&#x27;s Document Verification Service (DVS) through IDmatch, so passports, driver licences, Medicare cards and birth certificates are checked against issuer records. The same flow adds selfie liveness and face match, PEP, sanctions and adverse-media screening, and KYB with UBO checks. It is designed for AML/CTF Act obligations, including the Tranche 2 reforms, and the Privacy Act 1988.</p>
+      <p>IDmeta is an identity verification platform for Australian reporting entities. It is an approved gateway service provider for the Australian Government&#x27;s Document Verification Service (DVS), so passports, driver licences, Medicare cards and birth certificates are checked against issuer records. The same flow adds selfie liveness and face match, PEP, sanctions and adverse-media screening, and KYB with UBO checks. It is designed for AML/CTF Act obligations, including the Tranche 2 reforms, and the Privacy Act 1988.</p>
     </section>
 <div class="g-section" id="s1">
 <h2>What the DVS is and why it matters</h2>
 <p>The Document Verification Service, run by the Attorney-General's Department and governed by the Identity Verification Services Act 2023, checks whether the details on an identity document match the issuing agency's record. Businesses reach it through authorised providers rather than connecting directly. A DVS match is strong evidence that a document is genuine and current, which is why many AUSTRAC reporting entities build it into electronic verification.</p>
-<p>IDmeta is among the providers with accredited or authorised access to government verification services in Australia, so DVS checks run inside the same flow as document authenticity, biometrics and screening.</p>
+<p>IDmeta is an approved DVS gateway service provider: its participation agreement under the Identity Verification Services Act 2023 has been in force since 12 August 2025 and is published on the Attorney-General's Department <a href='https://ivsregister.ag.gov.au/?query=60656509992'>IVS agreements register</a>. DVS checks therefore run inside the same flow as document authenticity, biometrics and screening.</p>
 </div>
 <div class="g-section" id="s2">
 <h2>Documents IDmeta checks through the DVS</h2>
@@ -210,7 +222,7 @@
     <div class="g-section g-faq" id="faq">
       <h2>Frequently asked questions</h2>
 <details><summary>What is the Document Verification Service (DVS)?</summary><p>The DVS is an Australian Government service that checks whether the details on an identity document, such as a passport or driver licence, match the issuing agency&#x27;s record. Businesses access it through authorised providers.</p></details>
-<details><summary>Does IDmeta have DVS access?</summary><p>Yes. IDmeta has authorised access to the DVS through IDmatch, so document checks against government records run inside the same verification flow as biometrics and AML screening.</p></details>
+<details><summary>Does IDmeta have DVS access?</summary><p>Yes. IDmeta is an approved DVS gateway service provider, listed on the Attorney-General&#x27;s Department IVS agreements register with an agreement in force since 12 August 2025.</p></details>
 <details><summary>When do Tranche 2 obligations start?</summary><p>Under the AML/CTF Amendment Act 2024, obligations for newly regulated Tranche 2 sectors such as lawyers, accountants and real estate agents commence from 1 July 2026.</p></details>
 <details><summary>Can IDmeta verify companies and beneficial owners in Australia?</summary><p>Yes. Australia KYB and UBO checks identify company details, directors and ultimate beneficial owners, and can be combined with individual verification for each owner.</p></details>
 <details><summary>Can I send clients a verification link instead of integrating an API?</summary><p>Yes. No-code Direct Link sends a hosted verification journey by SMS, email or QR code, which suits professional-services firms without development teams.</p></details>
