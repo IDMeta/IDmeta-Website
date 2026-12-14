@@ -11,9 +11,13 @@ IDmeta is among the providers with accredited or authorised access to government
 - [Identity verification for Australia, from DVS to Tranche 2](https://idmetagroup.com/identity-verification-australia.md): Australian identity verification: DVS checks on passports, licences and Medicare cards, biometrics, AML screening and KYB/UBO. Built for AUSTRAC and Tranche 2.
 - [eKYC in Malaysia, built to the BNM e-KYC Policy Document](https://idmetagroup.com/ekyc-malaysia.md): Malaysian eKYC for BNM-regulated firms: MyKad document checks, liveness, face match, AML screening and Malaysia KYB/UBO in one platform.
 
-## Buyer's guide
+## Buyer's guide and comparisons
 
 - [How to choose an identity verification provider in APAC](https://idmetagroup.com/apac-identity-verification-guide.md): provider types, why government-source checks matter, and a 12-point shortlisting checklist.
+- [Looking for a greenID alternative? How IDmeta compares](https://idmetagroup.com/greenid-alternative.md): Comparing IDmeta and GBG greenID: DVS checks in Australia, plus PhilSys and Dukcapil government-source checks, AML screening and KYB across Southeast Asia.
+- [First AML alternative for Tranche 2 identity checks](https://idmetagroup.com/first-aml-alternative.md): IDmeta vs First AML for Tranche 2: DVS identity checks, liveness, AML screening and KYB/UBO by API or no-code link, plus coverage across Southeast Asia.
+- [Jumio alternative for Southeast Asia and Australia](https://idmetagroup.com/jumio-alternative-southeast-asia.md): IDmeta vs Jumio for APAC onboarding: PhilSys, Dukcapil and DVS government-source checks with liveness, AML screening, KYB, forms and e-signature in one API.
+- [Onfido alternative for Southeast Asia and Australia](https://idmetagroup.com/onfido-alternative-southeast-asia.md): Onfido is now Entrust Identity Verification. Compare it with IDmeta for APAC: PhilSys, Dukcapil and DVS checks, AML screening, KYB and e-signature in one API.
 
 ## Products and developers
 

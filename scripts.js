@@ -114,6 +114,10 @@
           <a href="/identity-verification-australia">Identity verification Australia</a>
           <a href="/ekyc-malaysia">eKYC Malaysia</a>
           <a href="/apac-identity-verification-guide">APAC buyer's guide</a>
+          <a href="/greenid-alternative">IDmeta vs greenID</a>
+          <a href="/first-aml-alternative">IDmeta vs First AML</a>
+          <a href="/jumio-alternative-southeast-asia">IDmeta vs Jumio</a>
+          <a href="/onfido-alternative-southeast-asia">IDmeta vs Onfido</a>
           <a href="/kyt">Transaction monitoring (KYT)</a>
         </div>
         </div>
