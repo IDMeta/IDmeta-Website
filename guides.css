@@ -1,0 +1,77 @@
+/* ── Market guides & buyer's guide (shared) ─────────────────── */
+body[data-page="guide"]{--midnight:#00004a}
+body[data-page="guide"] :is(.section-label,.footer-col h4,.footer-subcol h5,.g-kicker,.g-table th){font-family:'IBM Plex Mono',monospace !important}
+.g-hero{background:#00004a;padding:72px 0 60px;position:relative;overflow:hidden}
+.g-hero .g-crumbs{font-size:13px;color:rgba(255,255,255,.55);margin-bottom:18px}
+.g-hero .g-crumbs a{color:rgba(255,255,255,.75)}
+.g-hero .g-crumbs a:hover{color:var(--sky)}
+.g-kicker{display:inline-block;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--sky);margin-bottom:14px}
+.g-hero h1{font-size:44px;font-weight:700;color:#fff;line-height:1.12;letter-spacing:-.03em;max-width:820px;margin-bottom:16px}
+.g-hero p{font-size:17.5px;line-height:1.65;color:rgba(255,255,255,.76);max-width:720px}
+.g-hero .g-ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.g-hero .btn-outline-lg{font-family:'Sora',sans-serif;font-size:15px;font-weight:600;color:#fff;border:1px solid rgba(255,255,255,.35);padding:13px 26px;border-radius:8px;display:inline-flex;align-items:center}
+.g-hero .btn-outline-lg:hover{border-color:var(--sky);color:var(--sky)}
+.g-updated{display:block;margin-top:22px;font-size:12px;letter-spacing:.04em;color:rgba(255,255,255,.5);text-transform:uppercase}
+
+.g-body{padding:56px 0 80px;background:var(--white)}
+.g-wrap{max-width:860px}
+.g-answer{background:var(--off);border:1px solid color-mix(in srgb,var(--sky) 30%,var(--slate));border-left:4px solid var(--sky);border-radius:14px;padding:22px 26px;margin-bottom:40px}
+.g-answer h2{font-size:15px;font-weight:700;color:var(--midnight);letter-spacing:.01em;margin-bottom:8px}
+.g-answer p{font-size:16px;line-height:1.7;color:var(--darktext);margin:0}
+.g-section{padding:30px 0;border-top:1px solid var(--slate)}
+.g-section:first-of-type{border-top:none}
+.g-section h2{font-size:26px;font-weight:700;color:var(--midnight);letter-spacing:-.02em;line-height:1.25;margin-bottom:14px}
+.g-section h3{font-size:17px;font-weight:700;color:var(--midnight);margin:22px 0 8px}
+.g-section p{font-size:15.5px;color:var(--darktext);line-height:1.75;margin-bottom:14px}
+.g-section ul{margin:0 0 16px;padding-left:22px;display:flex;flex-direction:column;gap:8px}
+.g-section li{font-size:15.5px;color:var(--darktext);line-height:1.7}
+.g-section li::marker{color:var(--sky)}
+.g-section a,.g-answer a,.g-related a{color:var(--violet);font-weight:600;border-bottom:1px solid color-mix(in srgb,var(--violet) 30%,transparent)}
+.g-section a:hover,.g-related a:hover{color:var(--sky)}
+.g-table-wrap{overflow-x:auto;margin:8px 0 18px;border:1px solid var(--slate);border-radius:12px}
+.g-table{width:100%;border-collapse:collapse;font-size:14.5px;min-width:560px}
+.g-table th{background:var(--off);text-align:left;font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--midnight);padding:12px 14px;border-bottom:1px solid var(--slate)}
+.g-table td{padding:12px 14px;border-bottom:1px solid var(--slate);vertical-align:top;line-height:1.6;color:var(--darktext)}
+.g-table tr:last-child td{border-bottom:none}
+.g-faq details{border:1px solid var(--slate);border-radius:12px;padding:16px 20px;margin-bottom:10px;background:var(--white)}
+.g-faq details[open]{background:var(--off)}
+.g-faq summary{cursor:pointer;font-weight:700;color:var(--midnight);font-size:16px;list-style:none;position:relative;padding-right:28px}
+.g-faq summary::-webkit-details-marker{display:none}
+.g-faq summary::after{content:'+';position:absolute;right:0;top:-2px;font-size:22px;color:var(--sky);font-weight:500}
+.g-faq details[open] summary::after{content:'–'}
+.g-faq details p{margin:12px 0 0;font-size:15px;line-height:1.7;color:var(--darktext)}
+.g-note{font-size:13.5px;color:var(--midgray);line-height:1.6}
+.g-related{margin-top:36px;padding:22px 24px;border:1px solid var(--slate);border-radius:14px}
+.g-related h2{font-size:16px;font-weight:700;color:var(--midnight);margin-bottom:10px}
+.g-related ul{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:10px 22px}
+.g-cta{background:linear-gradient(135deg,#00004a 0%,var(--violet) 100%);padding:56px 0;text-align:center}
+.g-cta h2{color:#fff;font-size:30px;font-weight:700;margin-bottom:10px;letter-spacing:-.02em}
+.g-cta p{color:rgba(255,255,255,.75);font-size:16px;margin-bottom:22px}
+@media(max-width:640px){
+  .g-hero h1{font-size:31px}
+  .g-hero{padding:52px 0 44px}
+  .g-section h2{font-size:22px}
+  .g-body{padding:40px 0 60px}
+}
+
+/* Static crawlable link list in the footer shell (replaced by scripts.js) */
+.footer-static{padding:32px 0;font-size:14px}
+.footer-static a{color:rgba(255,255,255,.7);margin-right:16px;display:inline-block;margin-bottom:6px}
+
+/* Market guide links on the home page */
+.market-guides{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center;margin:22px 0 6px;font-size:14px}
+.market-guides span{color:var(--midgray);font-weight:600}
+.market-guides a{color:var(--violet);font-weight:600;border:1px solid var(--slate);border-radius:999px;padding:6px 14px;background:var(--white);transition:border-color .2s,color .2s}
+.market-guides a:hover{border-color:var(--sky);color:var(--midnight)}
+
+/* Home FAQ */
+.home-faq{padding:72px 0;background:var(--white)}
+.home-faq .g-faq{max-width:860px}
+.home-faq h2{font-size:34px;font-weight:700;color:var(--midnight);margin-bottom:8px;letter-spacing:-.02em}
+.home-faq .home-faq-sub{color:var(--midgray);font-size:16px;margin-bottom:26px;max-width:720px}
+
+/* Footer: room for the Markets column */
+@media(min-width:901px){
+  .footer-col-group{grid-column:span 4;grid-template-columns:1.6fr 1fr 1fr 1.2fr;gap:32px}
+}
+.apac .market-guides span{color:rgba(255,255,255,.72)}

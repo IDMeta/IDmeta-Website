@@ -107,6 +107,15 @@
           <a href="https://docs.idmetagroup.com/resources/data-handling-privacy" target="_blank" rel="noopener noreferrer">Data Handling &amp; Privacy</a>
           <a href="https://docs.idmetagroup.com/account/overview" target="_blank" rel="noopener noreferrer">Accounts</a>
         </div>
+        <div class="footer-col">
+          <h4>Markets</h4>
+          <a href="/ekyc-philippines">eKYC Philippines</a>
+          <a href="/ekyc-indonesia">eKYC Indonesia</a>
+          <a href="/identity-verification-australia">Identity verification Australia</a>
+          <a href="/ekyc-malaysia">eKYC Malaysia</a>
+          <a href="/apac-identity-verification-guide">APAC buyer's guide</a>
+          <a href="/kyt">Transaction monitoring (KYT)</a>
+        </div>
         </div>
       </div>
       <div class="footer-bottom">
