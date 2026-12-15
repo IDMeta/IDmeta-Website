@@ -72,6 +72,7 @@ body[data-page="contact"] nav{background:#00004a}
 /* Keep homepage actions on a consistent control height; preserve the hero CTA. */
 body[data-page="home"] button:not(.hv-btn),
 body[data-page="home"] :is(a.btn-primary,a.btn-primary-lg,a.btn-outline-lg,a.spot-learn){height:40.8px;min-height:40.8px;align-items:center;justify-content:center}
+body[data-page="guide"] :is(a.btn-primary,a.btn-primary-lg,a.btn-outline-lg){height:40.8px;min-height:40.8px;align-items:center;justify-content:center}
 body[data-page="home"] a.btn-primary{display:inline-flex}
 body[data-page="home"] .hero .btn-primary-lg{height:auto;min-height:0}
 body[data-page="contact"] button,
@@ -729,8 +730,9 @@ body[data-page="home"] .dev::before{background:none}
 /* CTA BANNER */
 .cta-banner{background:linear-gradient(135deg,var(--midnight) 0%,var(--violet) 60%,var(--sky) 100%);padding:80px 0;position:relative;overflow:hidden;border-top:1px solid rgba(0,178,250,.1)}
 body[data-page="home"] .cta-banner{background:#00004a}
+body[data-page="guide"] .cta-banner{background:#00004a}
 body[data-page="home"] .cta-banner::before{display:none}
-.cta-banner::before{content:'';position:absolute;top:-100px;left:50%;transform:translateX(-50%);width:600px;height:600px;border-radius:50%;background:var(--violet);opacity:.06}
+.cta-banner::before{content:'';position:absolute;top:-100px;left:50%;transform:translateX(-50%);width:600px;height:600px;border-radius:50%;background:var(--violet);opacity:.00}
 .cta-inner{text-align:center;position:relative;z-index:1}
 .cta-inner h2{font-size:42px;font-weight:700;color:#fff;margin-bottom:14px;line-height:1.2}
 .cta-inner p{font-size:18px;color:rgba(255,255,255,.55);margin-bottom:36px;max-width:520px;margin-left:auto;margin-right:auto}
@@ -739,6 +741,7 @@ body[data-page="home"] .cta-banner::before{display:none}
 /* FOOTER */
 footer{background:#000025;border-top:1px solid rgba(255,255,255,.06);padding:56px 0 32px}
 body[data-page="home"] footer{background:#00004a}
+body[data-page="guide"] footer{background:#00004a}
 body[data-page="contact"] footer{background:#00004a}
 .footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr 1fr;gap:40px;margin-bottom:48px}
 .footer-brand{margin-bottom:20px}

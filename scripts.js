@@ -602,3 +602,39 @@ addEventListener('load',lockApacDetailHeight);
     if(e.isIntersecting){ cells.forEach(c=>c.classList.add('in')); io.disconnect(); }
   }),{threshold:0,rootMargin:'0px 0px -12% 0px'}).observe(wall);
 })();
+
+/* FAQ accordions: animate <details> open/close smoothly.
+   Native <details> toggles instantly, so animate its height with the Web Animations API. */
+(function(){
+  if(window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const DUR = 420, EASE = 'cubic-bezier(.22,1,.36,1)';
+  document.querySelectorAll('.g-faq details').forEach(d=>{
+    const summary = d.querySelector('summary');
+    if(!summary) return;
+    const body = d.querySelector('summary ~ *');
+    let anim = null, fade = null, isOpen = d.open;
+    summary.addEventListener('click', e=>{
+      e.preventDefault();
+      const start = d.offsetHeight;
+      if(anim){ anim.cancel(); anim = null; }
+      if(fade){ fade.cancel(); fade = null; }
+      const opening = isOpen = !isOpen;
+      let end;
+      if(opening){ d.classList.remove('is-closing'); d.open = true; end = d.offsetHeight; }
+      else { d.classList.add('is-closing'); d.open = false; end = d.offsetHeight; d.open = true; }
+      d.style.overflow = 'hidden';
+      anim = d.animate({height:[start+'px', end+'px']}, {duration:DUR, easing:EASE});
+      if(body) fade = body.animate(
+        opening ? {opacity:[0,1], transform:['translateY(-6px)','none']}
+                : {opacity:[1,0], transform:['none','translateY(-6px)']},
+        {duration: opening ? DUR : DUR*0.6, easing:'ease-out', fill:'forwards'}
+      );
+      anim.onfinish = ()=>{
+        if(!opening){ d.open = false; d.classList.remove('is-closing'); }
+        d.style.overflow = ''; anim = null;
+        if(fade){ fade.cancel(); fade = null; }
+      };
+      anim.oncancel = ()=>{ d.style.overflow = ''; };
+    });
+  });
+})();
