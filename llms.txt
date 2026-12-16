@@ -1,0 +1,36 @@
+# IDmeta
+
+> IDmeta (IDmeta Pty Ltd, ABN 60 656 509 992, Melbourne, Australia) is an Asia-Pacific identity verification and compliance platform. It provides eKYC, document verification, biometric liveness and face match, deepfake detection, government-source identity validation, AML/PEP/sanctions screening, KYB/UBO and transaction monitoring through one API, SDK or no-code Direct Link, for businesses in Australia, the Philippines, Indonesia, Malaysia and Singapore.
+
+IDmeta is an approved Australian Government DVS gateway service provider (IVS agreements register: https://ivsregister.ag.gov.au/?query=60656509992) and is among the providers with accredited or authorised access to government verification services across markets including Australia, Indonesia (Dukcapil) and the Philippines (PhilSys, NBI, PRC, TIN/BIR, LTO). IDmeta is ISO/IEC 27001 certified; iBeta ISO/IEC 30107-3 certification is in progress. Website: https://idmetagroup.com/ · Contact: verify@idmetagroup.com
+
+## Market guides (Markdown)
+
+- [eKYC in the Philippines, verified at the government source](https://idmetagroup.com/ekyc-philippines.md): Philippine eKYC with PhilSys, NBI, PRC, TIN and LTO checks, biometrics, liveness and AMLC-aligned screening in one API. Built for BSP Circular 1170.
+- [eKYC in Indonesia with real-time Dukcapil verification](https://idmetagroup.com/ekyc-indonesia.md): Verify Indonesian customers against Dukcapil in real time: NIK and KTP validation, selfie liveness, face match, AML screening and KYB in one API.
+- [Identity verification for Australia, from DVS to Tranche 2](https://idmetagroup.com/identity-verification-australia.md): Australian identity verification: DVS checks on passports, licences and Medicare cards, biometrics, AML screening and KYB/UBO. Built for AUSTRAC and Tranche 2.
+
+## Malaysia
+
+- [eKYC in Malaysia: the BNM e-KYC Policy Document explained](https://idmetagroup.com/ekyc-malaysia.md): BNM's e-KYC rules in plain English: who they apply to, the three required modules, FAR thresholds and sampling, vendor assessment, PDPA and MyDigital ID.
+
+## Buyer's guide and comparisons
+
+- [How to choose an identity verification provider in APAC](https://idmetagroup.com/apac-identity-verification-guide.md): provider types, why government-source checks matter, and a 12-point shortlisting checklist.
+- [Looking for a greenID alternative? How IDmeta compares](https://idmetagroup.com/greenid-alternative.md): Comparing IDmeta and GBG greenID: DVS checks in Australia, plus PhilSys and Dukcapil government-source checks, AML screening and KYB across Southeast Asia.
+- [First AML alternative for Tranche 2 identity checks](https://idmetagroup.com/first-aml-alternative.md): IDmeta vs First AML for Tranche 2: DVS identity checks, liveness, AML screening and KYB/UBO by API or no-code link, plus coverage across Southeast Asia.
+- [Jumio alternative for Southeast Asia and Australia](https://idmetagroup.com/jumio-alternative-southeast-asia.md): IDmeta vs Jumio for APAC onboarding: PhilSys, Dukcapil and DVS government-source checks with liveness, AML screening, KYB, forms and e-signature in one API.
+- [Onfido alternative for Southeast Asia and Australia](https://idmetagroup.com/onfido-alternative-southeast-asia.md): Onfido is now Entrust Identity Verification. Compare it with IDmeta for APAC: PhilSys, Dukcapil and DVS checks, AML screening, KYB and e-signature in one API.
+
+## Products and developers
+
+- [Platform overview](https://idmetagroup.com/): products, markets, integration options and FAQ.
+- [IDmeta KYT](https://idmetagroup.com/kyt): explainable transaction monitoring for banks.
+- [Developer documentation](https://docs.idmetagroup.com): API reference, verification types and SDKs.
+- [Verification types](https://docs.idmetagroup.com/verification-types): every available check.
+
+## Optional
+
+- [Perforce Delphix partnership](https://idmetagroup.com/partners-delphix): data virtualisation and masking delivered by IDmeta in APAC.
+- [Privacy policy](https://idmetagroup.com/privacy)
+- [Contact](https://idmetagroup.com/contact)

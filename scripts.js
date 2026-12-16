@@ -7,14 +7,38 @@
   const isHome = page === 'home';
   const home = isHome ? '#' : '/';
   const platform = isHome ? '#platform' : '/#platform';
+  const path = location.pathname.replace(/\.html$/, '').replace(/\/$/, '');
+  const menus = [
+    ['Solutions', [
+      ['/ekyc-philippines', 'ph', 'eKYC Philippines'],
+      ['/ekyc-indonesia', 'id', 'eKYC Indonesia'],
+      ['/ekyc-malaysia', 'my', 'eKYC Malaysia'],
+      ['/identity-verification-australia', 'au', 'eKYC Australia']
+    ]],
+    ['Resources', [
+      ['/apac-identity-verification-guide', '', 'APAC Buyer\'s Guide'],
+      ['https://docs.idmetagroup.com/welcome', '', 'Documentation'],
+      ['https://docs.idmetagroup.com/api-reference/introduction', '', 'API Reference']
+    ]]
+  ];
+  const ext = href => /^https?:/.test(href) ? ' target="_blank" rel="noopener noreferrer"' : '';
+  const ddHtml = ([label, items]) => `
+          <div class="nav-dd">
+            <button type="button" class="nav-dd-btn${items.some(([href]) => href === path) ? ' active' : ''}" aria-haspopup="true" aria-expanded="false">${label}<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+            <div class="nav-dd-menu" role="menu" aria-label="${label}">${items.map(([href, flag, text]) =>
+              `<a href="${href}" role="menuitem"${ext(href)}${href === path ? ' class="active" aria-current="page"' : ''}>${flag ? `<img class="nav-flag" src="/brand_assets/flags/${flag}.svg" alt="" width="24" height="16">` : ''}${text}</a>`).join('')}</div>
+          </div>`;
+  const mobileHtml = ([label, items]) => `
+          <span class="mobile-group">${label}</span>${items.map(([href, , text]) =>
+            `<a href="${href}" class="mobile-sub${href === path ? ' active' : ''}"${ext(href)}>${text}</a>`).join('')}`;
   nav.innerHTML = `
     <div class="container">
       <div class="nav-inner">
-        <a href="${home}" class="nav-logo"><img src="brand_assets/IDmeta - Primary Logo Reverse.svg" alt="IDmeta"></a>
+        <a href="${home}" class="nav-logo"><img src="/brand_assets/IDmeta - Primary Logo Reverse.svg" alt="IDmeta"></a>
         <div class="nav-links">
           <a href="${home}"${isHome ? ' class="active"' : ''}>Home</a>
           <a href="${platform}">Products</a>
-          <a href="https://docs.idmetagroup.com" target="_blank" rel="noopener noreferrer">Developers</a>
+          ${menus.map(ddHtml).join('')}
           <a href="/contact"${page === 'contact' ? ' class="active"' : ''}>Contact</a>
         </div>
         <div class="nav-actions">
@@ -25,7 +49,7 @@
         <div class="mobile-menu">
           <a href="/">Home</a>
           <a href="${platform}">Products</a>
-          <a href="https://docs.idmetagroup.com/welcome" target="_blank" rel="noopener noreferrer">Developers</a>
+          ${menus.map(mobileHtml).join('')}
           <a href="/contact">Contact Us</a>
         </div>
       </div>
@@ -33,6 +57,29 @@
 
   const toggle = nav.querySelector('.nav-toggle-input');
   nav.querySelectorAll('.mobile-menu a').forEach(a => a.addEventListener('click', () => { toggle.checked = false; }));
+
+  const dds = [...nav.querySelectorAll('.nav-dd')];
+  const setDd = (dd, open) => {
+    dd.classList.toggle('open', open);
+    dd.querySelector('.nav-dd-btn').setAttribute('aria-expanded', String(open));
+  };
+  dds.forEach(dd => {
+    const btn = dd.querySelector('.nav-dd-btn');
+    btn.addEventListener('click', e => {
+      e.stopPropagation();
+      const open = !dd.classList.contains('open');
+      dds.forEach(o => { if(o !== dd) setDd(o, false); });
+      setDd(dd, open);
+    });
+    dd.addEventListener('mouseenter', () => {
+      dds.forEach(o => { if(o !== dd) setDd(o, false); });
+      btn.setAttribute('aria-expanded', 'true');
+    });
+    dd.addEventListener('mouseleave', () => { if(!dd.classList.contains('open')) btn.setAttribute('aria-expanded', 'false'); });
+    dd.addEventListener('keydown', e => { if(e.key === 'Escape'){ setDd(dd, false); btn.focus(); } });
+    dd.addEventListener('focusout', e => { if(!dd.contains(e.relatedTarget)) setDd(dd, false); });
+  });
+  document.addEventListener('click', e => { dds.forEach(dd => { if(!dd.contains(e.target)) setDd(dd, false); }); });
 })();
 
 (function(){
@@ -102,15 +149,28 @@
           <a href="/contact">Contact</a>
         </div>
         <div class="footer-col">
-          <h4>Developers</h4>
+          <h4>Resources</h4>
+          <a href="/apac-identity-verification-guide">APAC buyer's guide</a>
           <a href="https://docs.idmetagroup.com/integration-overview" target="_blank" rel="noopener noreferrer">Integration</a>
           <a href="https://docs.idmetagroup.com/resources/data-handling-privacy" target="_blank" rel="noopener noreferrer">Data Handling &amp; Privacy</a>
           <a href="https://docs.idmetagroup.com/account/overview" target="_blank" rel="noopener noreferrer">Accounts</a>
         </div>
+        <div class="footer-col footer-col-stack">
+          <h4>Solutions</h4>
+          <a href="/ekyc-philippines">eKYC Philippines</a>
+          <a href="/ekyc-indonesia">eKYC Indonesia</a>
+          <a href="/identity-verification-australia">Identity verification Australia</a>
+          <a href="/ekyc-malaysia">eKYC Malaysia</a>
+          <h4>Compare</h4>
+          <a href="/greenid-alternative">IDmeta vs greenID</a>
+          <a href="/first-aml-alternative">IDmeta vs First AML</a>
+          <a href="/jumio-alternative-southeast-asia">IDmeta vs Jumio</a>
+          <a href="/onfido-alternative-southeast-asia">IDmeta vs Onfido</a>
+        </div>
         </div>
       </div>
       <div class="footer-bottom">
-        <p>© 2026 IDmeta Group Pty Ltd. All rights reserved. Melbourne, Australia · Singapore · Kuala Lumpur · Manila · Jakarta</p>
+        <p>© 2026 IDmeta Pty Ltd. All rights reserved. Melbourne, Australia · Singapore · Kuala Lumpur · Manila · Jakarta</p>
         <div class="footer-bottom-links">
           <a href="/privacy">Privacy Policy</a>
         </div>
@@ -127,14 +187,14 @@ const markets = {
     idsys:'KTP — NIK validated against Dukcapil',quirk:'eKYC mandated; rural users on low-bandwidth 3G',
     miss:'No Dukcapil licence — no registry cross-check',
     win:'Licensed Dukcapil API, real-time NIK validation',regs:['Live Dukcapil cross-check via API','Real-time NIK validation','OJK POJK 12/2017 compliant','UU PDP data protection aligned','Works on low-bandwidth 3G']},
-  au:{title:'Australia',desc:'IDmeta is one of only 12 authorised DVS providers via IDmatch — a regulatory moat no new entrant can fast-track.',
-    idsys:'No national ID — government DVS checks via IDmatch',quirk:'Only 12 providers hold DVS authorisation',
+  au:{title:'Australia',desc:'IDmeta is an approved gateway service provider for the Australian Government\u2019s Document Verification Service (DVS), listed on the IVS agreements register. <a href="/identity-verification-australia">Read our Australia guide</a>.',
+    idsys:'No national ID — government DVS checks via IDmatch',quirk:'Tranche 2 AML/CTF obligations from 1 July 2026',
     miss:'No DVS authorisation — no government source checks',
-    win:'Licence, passport, Medicare verified at source',regs:['AU IDmatch (DVS) — one of 12 authorised providers','Licence, passport, Medicare, birth certificate','AUSTRAC AML/CTF compliant','Privacy Act 1988 / APPs aligned','OCR + biometrics + government source in one call']},
-  my:{title:'Malaysia',desc:'BNM\u2019s e-KYC policy requires externally assessed biometrics: FAR under 5%, ISO 30107-3 liveness. IDmeta is built to those thresholds.',
-    idsys:'MyKad — JPN national registry',quirk:'BNM requires FAR under 5% and ISO 30107-3 liveness',
-    miss:'Biometrics unassessed against BNM thresholds',
-    win:'PAD-compliant liveness, JPN cross-verification',regs:['JPN (MyKad) cross-verification','BNM e-KYC Policy (April 2024) aligned','FAR maintained below 5%','ISO/IEC 30107-3 PAD liveness','AMLA / CFT aligned']},
+    win:'Licence, passport, Medicare verified at source',regs:['Approved DVS gateway service provider','Licence, passport, Medicare, birth certificate','AUSTRAC AML/CTF compliant','Privacy Act 1988 / APPs aligned','OCR + biometrics + government source in one call']},
+  my:{title:'Malaysia',desc:'BNM\u2019s e-KYC Policy Document (BNM/RH/PD 030-16) requires document verification, biometric matching and liveness, monthly FAR monitoring, and an independently assessed technology provider. <a href="/ekyc-malaysia">Read our BNM e-KYC guide</a>.',
+    idsys:'MyKad, MyPR and passports — document and biometric checks',quirk:'FAR above 3% needs Board action; above 5% in two of four months must be reported to BNM',
+    miss:'Separate vendors for eKYC, KYB and screening',
+    win:'MyKad checks, liveness, AML screening and Malaysia KYB/UBO in one flow',regs:['MyKad document and tampering checks','Passive liveness and face match','AML, PEP and sanctions screening','Malaysia KYB and UBO checks','Designed to the BNM e-KYC Policy Document (2024)']},
   sg:{title:'Singapore',desc:'MAS Notice 626 sets strict KYC rules. Singpass/MyInfo integration pulls consented citizen data for instant onboarding.',
     idsys:'NRIC — Singpass / MyInfo consented data',quirk:'MAS Notice 626 plus strict PDPA consent rules',
     miss:'No MyInfo — manual document upload instead',
@@ -588,4 +648,40 @@ addEventListener('load',lockApacDetailHeight);
   new IntersectionObserver((es,io)=>es.forEach(e=>{
     if(e.isIntersecting){ cells.forEach(c=>c.classList.add('in')); io.disconnect(); }
   }),{threshold:0,rootMargin:'0px 0px -12% 0px'}).observe(wall);
+})();
+
+/* FAQ accordions: animate <details> open/close smoothly.
+   Native <details> toggles instantly, so animate its height with the Web Animations API. */
+(function(){
+  if(window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const DUR = 420, EASE = 'cubic-bezier(.22,1,.36,1)';
+  document.querySelectorAll('.g-faq details').forEach(d=>{
+    const summary = d.querySelector('summary');
+    if(!summary) return;
+    const body = d.querySelector('summary ~ *');
+    let anim = null, fade = null, isOpen = d.open;
+    summary.addEventListener('click', e=>{
+      e.preventDefault();
+      const start = d.offsetHeight;
+      if(anim){ anim.cancel(); anim = null; }
+      if(fade){ fade.cancel(); fade = null; }
+      const opening = isOpen = !isOpen;
+      let end;
+      if(opening){ d.classList.remove('is-closing'); d.open = true; end = d.offsetHeight; }
+      else { d.classList.add('is-closing'); d.open = false; end = d.offsetHeight; d.open = true; }
+      d.style.overflow = 'hidden';
+      anim = d.animate({height:[start+'px', end+'px']}, {duration:DUR, easing:EASE});
+      if(body) fade = body.animate(
+        opening ? {opacity:[0,1], transform:['translateY(-6px)','none']}
+                : {opacity:[1,0], transform:['none','translateY(-6px)']},
+        {duration: opening ? DUR : DUR*0.6, easing:'ease-out', fill:'forwards'}
+      );
+      anim.onfinish = ()=>{
+        if(!opening){ d.open = false; d.classList.remove('is-closing'); }
+        d.style.overflow = ''; anim = null;
+        if(fade){ fade.cancel(); fade = null; }
+      };
+      anim.oncancel = ()=>{ d.style.overflow = ''; };
+    });
+  });
 })();

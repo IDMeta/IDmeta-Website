@@ -1,0 +1,8 @@
+# robots.txt for idmetagroup.com
+# All public pages may be crawled by search engines and AI assistants.
+# Markdown twins of the guides are listed in /llms.txt.
+User-agent: *
+Allow: /
+Disallow: /api/
+
+Sitemap: https://idmetagroup.com/sitemap.xml
