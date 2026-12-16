@@ -38,6 +38,7 @@
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/styles.css">
 <link rel="stylesheet" href="/guides.css">
+<link rel="stylesheet" href="/market.css">
 <script src="/scripts.js" defer></script>
 <script type="application/ld+json">
 {
@@ -200,87 +201,315 @@
 
 <header class="g-hero">
   <div class="container">
-    <h1>eKYC in Malaysia: the BNM e-KYC Policy Document explained</h1>
+    <h1>eKYC in <em>Malaysia</em>: the BNM e-KYC Policy Document explained</h1>
     <p>A practical, paragraph-referenced guide to Bank Negara Malaysia&#x27;s e-KYC Policy Document (BNM/RH/PD 030-16), the FAQ that accompanies it, and the other rules that shape remote onboarding in Malaysia — plus what IDmeta offers and where we are on certification.</p>
-    <div class="g-ctas"><a class="btn-primary-lg" href="/contact">Book a demo</a><a class="btn-outline-lg" href="https://docs.idmetagroup.com">Developer docs</a></div>
+    <div class="g-ctas"><a class="btn-primary-lg" href="/contact">Book a demo <span>→</span></a><a class="btn-outline-lg" href="https://docs.idmetagroup.com">Developer docs</a></div>
   </div>
 </header>
 
-<main class="g-body">
-  <div class="container"><div class="g-wrap">
-    <section class="g-answer" aria-labelledby="short-answer">
-      <h2 id="short-answer">The short answer</h2>
-      <p>Bank Negara Malaysia&#x27;s e-KYC Policy Document (BNM/RH/PD 030-16, issued and effective 15 April 2024) lets banks, insurers, takaful operators, money services businesses and e-money issuers onboard customers remotely. Each e-KYC solution must cover document verification, biometric matching and liveness detection. Where decisions are automated, institutions measure the False Acceptance Rate (FAR) monthly: above 3% needs a Board-level risk assessment, and above 5% in any two months within four must be reported to BNM within seven working days. The technology provider&#x27;s modules must be assessed by a credible external independent assessor — and BNM&#x27;s FAQ confirms one assessment can serve many institutions.</p>
-    </section>
-<div class="g-section" id="s1">
-<h2>Who the e-KYC Policy Document applies to</h2>
-<p>According to <a href='https://www.bnm.gov.my/-/pd-ekyc-en'>BNM</a>, the policy document applies to licensed banks, licensed investment banks, licensed Islamic banks, licensed life insurers, licensed family takaful operators, prescribed development financial institutions, licensed money services businesses, and approved issuers of designated payment instruments (including e-money issuers). It was issued and took effect on 15 April 2024, replacing the June 2020 version, and covers both individuals and legal persons.</p>
-<p>Capital market intermediaries regulated by the Securities Commission follow the SC's own AML/CFT guidelines for non-face-to-face onboarding, rather than BNM's policy document.</p>
-</div>
-<div class="g-section" id="s2">
-<h2>The three e-KYC modules (paragraph 8.10)</h2>
-<div class='g-table-wrap'><table class='g-table'><thead><tr><th>Module</th><th>What BNM expects</th><th>How IDmeta delivers it</th></tr></thead><tbody><tr><td>Document verification</td><td>The government-issued ID is authentic, using fraud-detection techniques</td><td>MyKad, MyPR and passport checks: OCR, tampering and forgery detection (<a href='https://docs.idmetagroup.com/products/kyc/docu-veri'>docs</a>)</td></tr><tr><td>Biometric matching</td><td>The customer matches the government-issued ID</td><td>Selfie-to-ID face match (<a href='https://docs.idmetagroup.com/products/kyc/biometrics-face-match'>docs</a>)</td></tr><tr><td>Liveness detection</td><td>The customer is a live subject, not an impersonator</td><td>Passive liveness with deepfake and injection-attack signals (<a href='https://docs.idmetagroup.com/products/kyc/biometrics-verification'>docs</a>)</td></tr></tbody></table></div>
-<p>Paragraph 8.7 adds that institutions should use an appropriate combination of authentication factors, scaled to risk (<a href='https://www.bnm.gov.my/media/p2klcd44/pd_ekyc-apr2024.pdf'>policy document</a>).</p>
-</div>
-<div class="g-section" id="s3">
-<h2>False Acceptance Rate: thresholds and sampling</h2>
-<p>Where AI or machine learning automates the onboarding decision, institutions calculate FAR as false positives ÷ (false positives + true negatives) × 100 (paragraph 8.21) and act on it as follows (Appendix 2, Table 1):</p>
-<div class='g-table-wrap'><table class='g-table'><thead><tr><th>Level</th><th>FAR</th><th>Required action</th></tr></thead><tbody><tr><td>1</td><td>0–3%</td><td>Continuously monitor and improve</td></tr><tr><td>2</td><td>Above 3%</td><td>Risk assessment and notification to the Board, internal review and rectification</td></tr><tr><td>3</td><td>Above 5% for any two months within a four-month period</td><td>Notify BNM in writing within seven working days of the latest audit</td></tr></tbody></table></div>
-<p><strong>Sampling:</strong> the monthly sample must reach at least a 95% confidence level with a 3% margin of error, or 400 cases, whichever is higher (Appendix 2). BNM's <a href='https://www.bnm.gov.my/media/efomrtey/faq-ekyc-apr24.pdf'>FAQ</a> gives the worked example of about 696 samples for 2,000 onboarded customers, and requires 100% sampling where fewer than 400 customers are onboarded in a month. For example, 10,000 onboarded customers a month needs about 965 samples; 500 needs the 400-case minimum.</p>
-</div>
-<div class="g-section" id="s4">
-<h2>Independent assessment of the technology provider</h2>
-<p>Paragraph 8.22 and Appendix 3 require the solution's three modules — facial recognition, liveness detection and ID verification — to be assessed by a credible external independent assessor, with certifications where available (the policy cites ISO/IEC 19794-5 for facial images and ISO/IEC 30107-3 for liveness). BNM's <a href='https://www.bnm.gov.my/media/efomrtey/faq-ekyc-apr24.pdf'>FAQ</a> (Q12–Q13) clarifies that:</p>
-<ul><li>the assessment requirement applies to the technology provider, not the financial institution;</li><li>a provider can rely on a single assessment across all the institutions it serves; and</li><li>relevant ISO-equivalent certifications are acceptable.</li></ul>
-<p>On timing, the assessment is due before implementation, unless it was done within the past two years, or the provider has a good track record with other financial institutions and completes it no later than one year after implementation (footnote 11).</p>
-<p>Separately, the institution must carry out due diligence on the provider, validated by an independent party, covering its track record with regulated entities and its technical capabilities (paragraph 8.23), and revalidate at least every three years or after material changes (paragraph 8.24).</p>
-</div>
-<div class="g-section" id="s5">
-<h2>Customers who are falsely rejected</h2>
-<p>BNM's FAQ (Q4) says false-negative customers should not be immediately dismissed: institutions should consider remedial action where customers can prove their identity, and improve the solution to reduce future false negatives. A practical approach is a reviewed fallback path, for example a second capture attempt, manual review in the IDmeta dashboard, or a hosted Direct Link the customer can complete later.</p>
-</div>
-<div class="g-section" id="s6">
-<h2>MyDigital ID and national digital identity</h2>
-<p>BNM's FAQ (Q5) allows institutions to consider a trusted and secure national digital ID on top of their existing e-KYC processes, subject to their own risk assessment. It does not replace the three-module requirement. MyDigital ID is being piloted with banking institutions; we will update this guide as BNM's position develops.</p>
-</div>
-<div class="g-section" id="s7">
-<h2>Data protection: the 2024 PDPA amendments</h2>
-<p>The Personal Data Protection (Amendment) Act 2024 changes how e-KYC data is handled:</p>
-<ul><li>Biometric data is now sensitive personal data, with stricter conditions for processing (from 1 April 2025).</li><li>Data processors, including verification vendors, have direct security obligations (from 1 April 2025).</li><li>Cross-border transfers move from a whitelist to conditions-based rules under section 129 (from 1 April 2025).</li><li>Data protection officer appointment and mandatory breach notification apply from 1 June 2025, with notification to the Commissioner expected within 72 hours of becoming aware of a notifiable breach.</li></ul>
-<p>When you assess a provider, ask where biometric and ID data is processed and stored, and what it gives you for your transfer and breach-notification obligations.</p>
-</div>
-<div class="g-section" id="s8">
-<h2>What IDmeta offers in Malaysia</h2>
-<ul><li>MyKad, MyPR and passport document verification with tampering detection.</li><li>Passive liveness, face match and deepfake signals.</li><li>AML, PEP and sanctions screening with ongoing monitoring.</li><li><a href='https://docs.idmetagroup.com/products/kyb/my-kyb-comprehensive'>Malaysia KYB</a> and <a href='https://docs.idmetagroup.com/products/kyb/my-ubo'>UBO</a> checks for business onboarding.</li><li>Custom forms and e-signature in the same journey, and IDmeta KYT for transaction monitoring.</li><li>The same platform in the Philippines, Indonesia and Australia, where IDmeta checks government sources — useful for Malaysian groups expanding to <a href='/ekyc-indonesia'>Indonesia</a> and <a href='/ekyc-philippines'>the Philippines</a>.</li></ul>
-<div class='g-table-wrap'><table class='g-table'><thead><tr><th>IDmeta in Malaysia</th><th>Status at 14 December 2026</th></tr></thead><tbody><tr><td>Local entity</td><td>IDMETA SDN BHD, Kuala Lumpur</td></tr><tr><td>ISO/IEC 27001</td><td>Certified</td></tr><tr><td>iBeta ISO/IEC 30107-3 presentation attack detection</td><td>In progress, not yet issued</td></tr><tr><td>Independent assessment of e-KYC modules (BNM Appendix 3)</td><td>Not yet completed. We will publish the assessor and date when it is.</td></tr><tr><td>Verification against JPN records</td><td>Not offered. MyKad is verified through document and biometric checks.</td></tr></tbody></table></div>
-</div>
-    <div class="g-section g-faq" id="faq">
-      <h2>Frequently asked questions</h2>
-<details><summary>Which institutions must follow BNM&#x27;s e-KYC Policy Document?</summary><p>Licensed banks, investment banks and Islamic banks, licensed life insurers and family takaful operators, prescribed development financial institutions, licensed money services businesses, and approved issuers of designated payment instruments such as e-money issuers.</p></details>
-<details><summary>What are the three modules of an e-KYC solution in Malaysia?</summary><p>Document verification, biometric matching against the government-issued ID, and liveness detection (paragraph 8.10 of the policy document).</p></details>
-<details><summary>What FAR does BNM allow?</summary><p>BNM sets action levels rather than a single pass mark. Above 3% requires a Board-level risk assessment and internal review. Above 5% for any two months within four months must be notified to BNM within seven working days.</p></details>
-<details><summary>How many cases must be sampled each month for FAR?</summary><p>At least enough for a 95% confidence level with a 3% margin of error, or 400 cases, whichever is higher. If fewer than 400 customers are onboarded in a month, sample all of them. For 2,000 onboarded customers, BNM&#x27;s FAQ gives about 696.</p></details>
-<details><summary>Who has to obtain the independent assessment — the bank or the vendor?</summary><p>The technology provider. BNM&#x27;s FAQ says the requirement applies to the provider, not the financial institution, and that one assessment can be relied on across multiple institutions.</p></details>
-<details><summary>Has IDmeta completed BNM&#x27;s independent assessment?</summary><p>Not yet. IDmeta is ISO/IEC 27001 certified and its iBeta ISO/IEC 30107-3 certification is in progress. We will publish the assessor and date when the independent assessment is completed.</p></details>
-<details><summary>Can MyDigital ID replace e-KYC?</summary><p>Not under the current FAQ. Institutions may use a trusted national digital ID on top of existing e-KYC processes, subject to their own risk assessment.</p></details>
-<details><summary>Does IDmeta verify MyKad against JPN records?</summary><p>No. IDmeta verifies MyKad through document authenticity checks, face match and liveness. It does not currently offer verification against JPN records.</p></details>
+<main class="mk">
+
+<section class="mk-intro" aria-labelledby="short-answer">
+  <div class="container mk-intro-grid">
+    <div class="mk-answer">
+      <h2 class="mk-pill" id="short-answer"><span class="mk-pill-ic"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg></span>The short answer</h2>
+      <p>Bank Negara Malaysia&#x27;s e-KYC Policy Document (BNM/RH/PD 030-16, issued and effective 15 April 2024) lets banks, insurers, takaful operators, money services businesses and e-money issuers onboard customers remotely. Each e-KYC solution must cover <strong class="mk-hl">document verification, biometric matching and liveness detection</strong>. Where decisions are automated, institutions measure the False Acceptance Rate (FAR) monthly: above 3% needs a Board-level risk assessment, and above 5% in any two months within four must be reported to BNM within seven working days. The technology provider&#x27;s modules must be assessed by a <strong class="mk-hl">credible external independent assessor</strong>, and BNM&#x27;s FAQ confirms one assessment can serve many institutions.</p>
     </div>
-  </div></div>
-</main>
-<section class="cta-banner">
+    <aside class="mk-glance" aria-label="At a glance">
+      <p class="mk-glance-k">At a glance</p>
+      <dl>
+        <div class="mk-glance-row"><dt>Policy</dt><dd>BNM/RH/PD 030-16</dd></div>
+        <div class="mk-glance-row"><dt>Effective</dt><dd>15 April 2024</dd></div>
+        <div class="mk-glance-row"><dt>Modules</dt><dd class="mk-chips"><span>Document</span><span>Biometric</span><span>Liveness</span></dd></div>
+        <div class="mk-glance-row"><dt>FAR levels</dt><dd>Above 3% · above 5%</dd></div>
+        <div class="mk-glance-row"><dt>Local entity</dt><dd>IDMETA SDN BHD, Kuala Lumpur</dd></div>
+      </dl>
+    </aside>
+  </div>
+</section>
+
+<section class="mk-band mk-band--off" id="s1" aria-labelledby="s1-title">
   <div class="container">
-    <div class="cta-inner">
-      <img src="brand_assets/IDmeta - Primary Logo Reverse.svg" alt="IDmeta" style="height:32px;margin:0 auto 24px">
-      <h2>See a Trust Flow configured for your use case</h2>
-      <p>Twenty minutes with our team, using your markets and your onboarding requirements.</p>
-      <div class="cta-buttons">
-        <a href="/contact" class="btn-primary-lg">Book a demo</a>
+    <div class="mk-head-split">
+      <div>
+        <span class="mk-kicker">Scope</span>
+        <h2 class="mk-h2" id="s1-title">Who the e-KYC Policy Document applies to</h2>
       </div>
-      <p style="margin-top:20px;font-size:13px;color:rgba(255,255,255,.3)">AU · SG · MY · PH · ID &nbsp;|&nbsp; verify@idmetagroup.com &nbsp;|&nbsp; www.idmetagroup.com</p>
+      <p class="mk-lead">According to <a href="https://www.bnm.gov.my/-/pd-ekyc-en">BNM</a>, the policy document applies to the institution types below. It was issued and took effect on 15 April 2024, replacing the June 2020 version, and covers both individuals and legal persons.</p>
+    </div>
+    <ul class="mk-scope-grid">
+      <li class="mk-ind"><span class="mk-ic-sq"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18M5 21V10M9.5 21V10M14.5 21V10M19 21V10M12 3l9 5H3z"/></svg></span><div><strong>Licensed banks</strong></div></li>
+      <li class="mk-ind"><span class="mk-ic-sq"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V4M4 20h16M8 16l4-5 3 3 5-6"/></svg></span><div><strong>Licensed investment banks</strong></div></li>
+      <li class="mk-ind"><span class="mk-ic-sq"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg></span><div><strong>Licensed Islamic banks</strong></div></li>
+      <li class="mk-ind"><span class="mk-ic-sq"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 1 9 9H3a9 9 0 0 1 9-9zM12 12v6.5a2 2 0 0 0 4 0"/></svg></span><div><strong>Licensed life insurers</strong></div></li>
+      <li class="mk-ind"><span class="mk-ic-sq"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4.5 6v6c0 4.5 3.2 7.8 7.5 9 4.3-1.2 7.5-4.5 7.5-9V6z"/><path d="m9 12 2 2 4-4"/></svg></span><div><strong>Licensed family takaful operators</strong></div></li>
+      <li class="mk-ind"><span class="mk-ic-sq"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 7h.01M15 7h.01M9 11h.01M15 11h.01M9 15h.01M15 15h.01M10.5 21v-3h3v3"/></svg></span><div><strong>Prescribed development financial institutions</strong></div></li>
+      <li class="mk-ind"><span class="mk-ic-sq"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h14l-3-3M20 16H6l3 3"/></svg></span><div><strong>Licensed money services businesses</strong></div></li>
+      <li class="mk-ind"><span class="mk-ic-sq"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="15" rx="2.5"/><path d="M3 9.5h18M16 14.5h2"/></svg></span><div><strong>Approved issuers of designated payment instruments</strong><span>Including e-money issuers</span></div></li>
+    </ul>
+    <div class="mk-scope-foot">
+      <div class="mk-fact"><span class="mk-fact-k">Issued &amp; effective</span><strong>15 April 2024</strong></div>
+      <div class="mk-fact"><span class="mk-fact-k">Replaces</span><strong>The June 2020 version</strong></div>
+      <div class="mk-fact"><span class="mk-fact-k">Covers</span><strong>Individuals and legal persons</strong></div>
+      <div class="mk-fact mk-fact--out"><span class="mk-fact-k">Not covered</span><p>Capital market intermediaries regulated by the Securities Commission follow the SC&#x27;s own AML/CFT guidelines for non-face-to-face onboarding, rather than BNM&#x27;s policy document.</p></div>
     </div>
   </div>
 </section>
 
-<footer><div class="container footer-static"><a href="/">Home</a><a href="/ekyc-philippines">eKYC Philippines</a><a href="/ekyc-indonesia">eKYC Indonesia</a><a href="/identity-verification-australia">Identity verification Australia</a><a href="/ekyc-malaysia">eKYC Malaysia</a><a href="/apac-identity-verification-guide">APAC identity verification buyer's guide</a><a href="/greenid-alternative">IDmeta vs greenID</a><a href="/first-aml-alternative">IDmeta vs First AML</a><a href="/jumio-alternative-southeast-asia">IDmeta vs Jumio</a><a href="/onfido-alternative-southeast-asia">IDmeta vs Onfido (Entrust)</a><a href="/kyt">IDmeta KYT transaction monitoring</a><a href="/partners-delphix">Perforce Delphix partnership</a><a href="/contact">Contact</a><a href="/privacy">Privacy Policy</a><a href="https://docs.idmetagroup.com">Developer docs</a></div></footer>
+<section class="mk-band mk-band--white" id="s2" aria-labelledby="s2-title">
+  <div class="container">
+    <h2 class="mk-h2" id="s2-title">The three e-KYC modules</h2>
+    <p class="mk-lead">Every e-KYC solution must cover all three. Here is what BNM expects from each module, and how IDmeta delivers it.</p>
+    <div class="mk-truths" style="margin-top:40px">
+      <div class="mk-truths-grid mk-truths-grid--solo">
+        <div class="mk-truth">
+          <span class="mk-truth-n">01</span>
+          <h4>Document verification</h4>
+          <p class="mk-truth-exp"><b>What BNM expects</b>The government-issued ID is authentic, using fraud-detection techniques</p>
+          <div class="mk-truth-by"><span class="mk-ic-sq"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2"/><path d="M6.5 16c.5-1.3 1.4-2 2.5-2s2 .7 2.5 2M14 10h4M14 13.5h3"/></svg></span><div><small>How IDmeta delivers it</small><p>MyKad, MyPR and passport checks: OCR, tampering and forgery detection (<a href="https://docs.idmetagroup.com/products/kyc/docu-veri">docs</a>)</p></div></div>
+        </div>
+        <div class="mk-truth">
+          <span class="mk-truth-n">02</span>
+          <h4>Biometric matching</h4>
+          <p class="mk-truth-exp"><b>What BNM expects</b>The customer matches the government-issued ID</p>
+          <div class="mk-truth-by"><span class="mk-ic-sq"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8V6a2 2 0 0 1 2-2h2M16 4h2a2 2 0 0 1 2 2v2M20 16v2a2 2 0 0 1-2 2h-2M8 20H6a2 2 0 0 1-2-2v-2M9 10h.01M15 10h.01M9.5 15a3.5 3.5 0 0 0 5 0"/></svg></span><div><small>How IDmeta delivers it</small><p>Selfie-to-ID face match (<a href="https://docs.idmetagroup.com/products/kyc/biometrics-face-match">docs</a>)</p></div></div>
+        </div>
+        <div class="mk-truth mk-truth--hi">
+          <span class="mk-truth-n">03</span>
+          <h4>Liveness detection</h4>
+          <p class="mk-truth-exp"><b>What BNM expects</b>The customer is a live subject, not an impersonator</p>
+          <div class="mk-truth-by"><span class="mk-ic-sq"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h4l2.5-6 5 12 2.5-6h4"/></svg></span><div><small>How IDmeta delivers it</small><p>Passive liveness with deepfake and injection-attack signals (<a href="https://docs.idmetagroup.com/products/kyc/biometrics-verification">docs</a>)</p></div></div>
+        </div>
+        <div class="mk-bracket mk-bracket--all"><span>✓ IDmeta delivers all three modules</span></div>
+      </div>
+    </div>
+    <div class="mk-docs-note">
+      <span class="mk-ic-sq"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4.5A1.5 1.5 0 0 1 6.5 3H19v15H6.5A1.5 1.5 0 0 0 5 19.5zM5 19.5A1.5 1.5 0 0 0 6.5 21H19"/></svg></span>
+      <p>Paragraph 8.7 adds that institutions should use an appropriate combination of authentication factors, scaled to risk (<a href="https://www.bnm.gov.my/media/p2klcd44/pd_ekyc-apr2024.pdf">policy document</a>).</p>
+      <a class="mk-link" href="https://www.bnm.gov.my/media/p2klcd44/pd_ekyc-apr2024.pdf" aria-label="Open the BNM e-KYC policy document">Policy PDF <svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<section class="mk-band mk-band--deep" id="s3" aria-labelledby="s3-title">
+  <div class="container">
+    <div class="mk-flow-head">
+      <span class="mk-kicker">Appendix 2</span>
+      <h2 class="mk-h2" id="s3-title">False Acceptance Rate: thresholds and sampling</h2>
+      <p class="mk-lead">Where AI or machine learning automates the onboarding decision, institutions calculate FAR (paragraph 8.21) and act on it as follows (Appendix 2, Table 1).</p>
+    </div>
+    <ol class="mk-far-levels">
+      <li class="mk-level mk-level--1"><span class="mk-level-k">Level 1</span><span class="mk-level-v">0–3%</span><span class="mk-level-when">&nbsp;</span><p>Continuously monitor and improve</p></li>
+      <li class="mk-level mk-level--2"><span class="mk-level-k">Level 2</span><span class="mk-level-v">Above 3%</span><span class="mk-level-when">&nbsp;</span><p>Risk assessment and notification to the Board, internal review and rectification</p></li>
+      <li class="mk-level mk-level--3"><span class="mk-level-k">Level 3</span><span class="mk-level-v">Above 5%</span><span class="mk-level-when">For any two months within a four-month period</span><p>Notify BNM in writing within seven working days of the latest audit</p></li>
+    </ol>
+    <div class="mk-far-grid">
+      <div class="mk-formula">
+        <span class="mk-formula-k">Paragraph 8.21</span>
+        <h3>How FAR is calculated</h3>
+        <span class="mk-formula-eq"><em>FAR</em> = false positives ÷ (false positives + true negatives) × 100</span>
+        <p>Measured monthly on a sample of automated onboarding decisions.</p>
+      </div>
+      <div class="mk-sample">
+        <span class="mk-formula-k">Sampling · Appendix 2</span>
+        <h3>How many cases to sample each month</h3>
+        <p>The monthly sample must reach at least a 95% confidence level with a 3% margin of error, or 400 cases, whichever is higher. BNM&#x27;s <a href="https://www.bnm.gov.my/media/efomrtey/faq-ekyc-apr24.pdf">FAQ</a> requires 100% sampling where fewer than 400 customers are onboarded in a month.</p>
+        <ul class="mk-sample-rows" aria-label="Worked sampling examples">
+          <li class="mk-sample-row"><span><strong>Fewer than 400</strong> onboarded a month</span><b>100%<small>sample all of them</small></b></li>
+          <li class="mk-sample-row"><span><strong>500</strong> onboarded a month</span><b>400<small>the 400-case minimum</small></b></li>
+          <li class="mk-sample-row"><span><strong>2,000</strong> onboarded customers</span><b>≈ 696<small>BNM FAQ worked example</small></b></li>
+          <li class="mk-sample-row"><span><strong>10,000</strong> onboarded a month</span><b>≈ 965<small>samples</small></b></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="mk-band mk-band--white" id="s4" aria-labelledby="s4-title">
+  <div class="container">
+    <div class="mk-head-split">
+      <div>
+        <span class="mk-kicker">Paragraph 8.22 · Appendix 3</span>
+        <h2 class="mk-h2" id="s4-title">Independent assessment of the technology provider</h2>
+      </div>
+      <p class="mk-lead">Paragraph 8.22 and Appendix 3 require the solution&#x27;s three modules to be assessed by a credible external independent assessor, with certifications where available. Separately, the institution carries out its own due diligence on the provider.</p>
+    </div>
+    <div class="mk-duo">
+      <article class="mk-party mk-party--hi">
+        <span class="mk-party-tag">Technology provider</span>
+        <h3>Independent assessment of the e-KYC modules</h3>
+        <p>Assessed by a credible external independent assessor, with certifications where available.</p>
+        <div class="mk-party-block">
+          <h4>Modules assessed</h4>
+          <div class="mk-chips"><span>Facial recognition</span><span>Liveness detection</span><span>ID verification</span></div>
+        </div>
+        <div class="mk-party-block">
+          <h4>Certifications the policy cites</h4>
+          <dl class="mk-iso"><dt>ISO/IEC 19794-5</dt><dd>Facial images</dd><dt>ISO/IEC 30107-3</dt><dd>Liveness</dd></dl>
+        </div>
+        <div class="mk-party-block">
+          <h4>BNM&#x27;s <a href="https://www.bnm.gov.my/media/efomrtey/faq-ekyc-apr24.pdf">FAQ</a> (Q12–Q13) clarifies that</h4>
+          <ul class="mk-checks"><li>the assessment requirement applies to the technology provider, not the financial institution;</li><li>a provider can rely on a single assessment across all the institutions it serves; and</li><li>relevant ISO-equivalent certifications are acceptable.</li></ul>
+        </div>
+      </article>
+      <article class="mk-party">
+        <span class="mk-party-tag">Financial institution</span>
+        <h3>Due diligence on the provider</h3>
+        <p>Separately, the institution must carry out due diligence on the provider, validated by an independent party.</p>
+        <div class="mk-party-block">
+          <h4>Paragraph 8.23 · Covering</h4>
+          <ul class="mk-checks"><li>The provider&#x27;s track record with regulated entities</li><li>Its technical capabilities</li></ul>
+        </div>
+        <div class="mk-party-block">
+          <h4>Paragraph 8.24 · Revalidate</h4>
+          <ul class="mk-checks"><li>At least every three years</li><li>After material changes</li></ul>
+        </div>
+      </article>
+    </div>
+    <div class="mk-timing">
+      <div class="mk-timing-head"><h3>When the provider&#x27;s assessment is due</h3><span class="mk-ref">Footnote 11</span></div>
+      <div class="mk-timing-row">
+        <div class="mk-timing-opt"><span class="mk-timing-k">Default</span><p>Before implementation</p></div>
+        <span class="mk-or">unless</span>
+        <div class="mk-timing-opt"><span class="mk-timing-k">Recent</span><p>It was done within the past two years</p></div>
+        <span class="mk-or">or</span>
+        <div class="mk-timing-opt"><span class="mk-timing-k">Track record</span><p>The provider has a good track record with other financial institutions and completes it no later than one year after implementation</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="mk-band mk-band--off" aria-label="False rejections and national digital ID">
+  <div class="container mk-pair">
+    <article class="mk-pcard" id="s5" aria-labelledby="s5-title">
+      <span class="mk-kicker">BNM FAQ Q4</span>
+      <h2 id="s5-title">Customers who are falsely rejected</h2>
+      <p>BNM&#x27;s FAQ (Q4) says false-negative customers should not be immediately dismissed: institutions should consider remedial action where customers can prove their identity, and improve the solution to reduce future false negatives. A practical approach is a reviewed fallback path, for example:</p>
+      <ul class="mk-fallback">
+        <li><span class="mk-ic-sq"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8V6a2 2 0 0 1 2-2h2M16 4h2a2 2 0 0 1 2 2v2M20 16v2a2 2 0 0 1-2 2h-2M8 20H6a2 2 0 0 1-2-2v-2M9 10h.01M15 10h.01M9.5 15a3.5 3.5 0 0 0 5 0"/></svg></span><strong>A second capture attempt</strong></li>
+        <li><span class="mk-ic-sq"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></span><strong>Manual review in the IDmeta dashboard</strong></li>
+        <li><span class="mk-ic-sq"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg></span><strong>A hosted Direct Link the customer can complete later</strong></li>
+      </ul>
+    </article>
+    <article class="mk-pcard" id="s6" aria-labelledby="s6-title">
+      <span class="mk-kicker">BNM FAQ Q5</span>
+      <h2 id="s6-title">MyDigital ID and national digital identity</h2>
+      <p>BNM&#x27;s FAQ (Q5) allows institutions to consider a trusted and secure national digital ID on top of their existing e-KYC processes, subject to their own risk assessment. It does not replace the three-module requirement.</p>
+      <div class="mk-layers">
+        <div class="mk-layer mk-layer--opt"><span class="mk-ic-sq" style="background:var(--mk-off);color:#2b2f9e"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M11 18h2"/></svg></span><div><strong>Trusted national digital ID</strong><span>On top, subject to your own risk assessment</span></div><span class="mk-layer-pill">Optional</span></div>
+        <div class="mk-layer mk-layer--req"><span class="mk-ic-sq"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 9 5-9 5-9-5z"/><path d="m3 13 9 5 9-5"/></svg></span><div><strong>Three-module e-KYC</strong><span>Document, biometric matching and liveness</span></div><span class="mk-layer-pill">Required</span></div>
+      </div>
+      <p class="mk-pilot">MyDigital ID is being piloted with banking institutions; we will update this guide as BNM&#x27;s position develops.</p>
+    </article>
+  </div>
+</section>
+
+<section class="mk-band mk-band--white" id="s7" aria-labelledby="s7-title">
+  <div class="container">
+    <span class="mk-kicker">Data protection</span>
+    <h2 class="mk-h2" id="s7-title">Data protection: the 2024 PDPA amendments</h2>
+    <p class="mk-lead">The Personal Data Protection (Amendment) Act 2024 changes how e-KYC data is handled:</p>
+    <ol class="mk-tl" style="margin-top:40px">
+      <li class="mk-tl-col">
+        <div class="mk-tl-date"><span class="mk-tl-dot"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></span><div><small>From</small><strong>1 April 2025</strong></div></div>
+        <ul class="mk-tl-items">
+          <li class="mk-tl-item"><span class="mk-tag">Biometrics</span><h3>Biometric data is now sensitive personal data</h3><p>With stricter conditions for processing.</p></li>
+          <li class="mk-tl-item"><span class="mk-tag">Processors</span><h3>Data processors have direct security obligations</h3><p>Including verification vendors.</p></li>
+          <li class="mk-tl-item"><span class="mk-tag">Section 129</span><h3>Cross-border transfers become conditions-based</h3><p>Moving from a whitelist to conditions-based rules under section 129.</p></li>
+        </ul>
+      </li>
+      <li class="mk-tl-col">
+        <div class="mk-tl-date"><span class="mk-tl-dot"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></span><div><small>From</small><strong>1 June 2025</strong></div></div>
+        <ul class="mk-tl-items">
+          <li class="mk-tl-item"><span class="mk-tag">DPO · Breaches</span><h3>Data protection officer appointment and mandatory breach notification</h3><p>Notification to the Commissioner is expected within 72 hours of becoming aware of a notifiable breach.</p></li>
+        </ul>
+      </li>
+    </ol>
+    <div class="mk-callout"><span class="mk-ic-sq"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.3-1 .9-1 1.7M12 17h.01"/></svg></span><p><strong>When you assess a provider,</strong> ask where biometric and ID data is processed and stored, and what it gives you for your transfer and breach-notification obligations.</p></div>
+  </div>
+</section>
+
+<section class="mk-band mk-band--off" id="s8" aria-labelledby="s8-title">
+  <div class="container">
+    <span class="mk-kicker">IDmeta in Malaysia</span>
+    <h2 class="mk-h2" id="s8-title">What IDmeta offers in Malaysia</h2>
+    <div class="mk-who-grid mk-who-grid--stack">
+      <ul class="mk-inds">
+        <li class="mk-ind mk-ind--offer"><span class="mk-ic-sq"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2"/><path d="M6.5 16c.5-1.3 1.4-2 2.5-2s2 .7 2.5 2M14 10h4M14 13.5h3"/></svg></span><div><strong>Document verification</strong><span>MyKad, MyPR and passport document verification with tampering detection.</span></div></li>
+        <li class="mk-ind mk-ind--offer"><span class="mk-ic-sq"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8V6a2 2 0 0 1 2-2h2M16 4h2a2 2 0 0 1 2 2v2M20 16v2a2 2 0 0 1-2 2h-2M8 20H6a2 2 0 0 1-2-2v-2M9 10h.01M15 10h.01M9.5 15a3.5 3.5 0 0 0 5 0"/></svg></span><div><strong>Biometrics</strong><span>Passive liveness, face match and deepfake signals.</span></div></li>
+        <li class="mk-ind mk-ind--offer"><span class="mk-ic-sq"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5M8 11h6"/></svg></span><div><strong>AML screening</strong><span>AML, PEP and sanctions screening with ongoing monitoring.</span></div></li>
+        <li class="mk-ind mk-ind--offer"><span class="mk-ic-sq"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 7h.01M15 7h.01M9 11h.01M15 11h.01M9 15h.01M15 15h.01M10.5 21v-3h3v3"/></svg></span><div><strong>Business onboarding</strong><span><a href="https://docs.idmetagroup.com/products/kyb/my-kyb-comprehensive">Malaysia KYB</a> and <a href="https://docs.idmetagroup.com/products/kyb/my-ubo">UBO</a> checks for business onboarding.</span></div></li>
+        <li class="mk-ind mk-ind--offer"><span class="mk-ic-sq"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M8.5 16.5c1-1.5 1.8-2.5 2.5-2.5s.5 2 1.5 2 1.2-1 2.5-1"/></svg></span><div><strong>Forms, e-signature &amp; KYT</strong><span>Custom forms and e-signature in the same journey, and IDmeta KYT for transaction monitoring.</span></div></li>
+        <li class="mk-ind mk-ind--offer"><span class="mk-ic-sq"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></span><div><strong>One platform across APAC</strong><span>The same platform in the Philippines, Indonesia and Australia, where IDmeta checks government sources. Useful for Malaysian groups expanding to <a href="/ekyc-indonesia">Indonesia</a> and <a href="/ekyc-philippines">the Philippines</a>.</span></div></li>
+      </ul>
+      <aside class="mk-local mk-local--status" aria-labelledby="status-title">
+        <div class="mk-local-head"><span class="mk-ic-sq"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg></span><div><h3 id="status-title">IDmeta in Malaysia</h3><span>Status at 14 December 2026</span></div></div>
+        <ul>
+          <li><span class="mk-dot"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg></span><div><span class="mk-status-k">Local entity</span><strong>IDMETA SDN BHD, Kuala Lumpur</strong></div></li>
+          <li><span class="mk-dot"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg></span><div><span class="mk-status-k">Certified</span><strong>ISO/IEC 27001</strong></div></li>
+          <li><span class="mk-dot mk-dot--wait"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><div><span class="mk-status-k mk-status-k--wait">In progress, not yet issued</span><strong>iBeta ISO/IEC 30107-3 presentation attack detection</strong></div></li>
+          <li><span class="mk-dot mk-dot--wait"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><div><span class="mk-status-k mk-status-k--wait">Not yet completed</span><strong>Independent assessment of e-KYC modules (BNM Appendix 3)</strong><small>We will publish the assessor and date when it is.</small></div></li>
+          <li><span class="mk-dot mk-dot--no"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></span><div><span class="mk-status-k mk-status-k--no">Not offered</span><strong>Verification against JPN records</strong><small>MyKad is verified through document and biometric checks.</small></div></li>
+        </ul>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section class="mk-band mk-band--white" id="faq" aria-labelledby="faq-title">
+  <div class="container mk-faq-grid">
+    <div class="mk-faq-side">
+      <span class="mk-kicker">FAQ</span>
+      <h2 class="mk-h2" id="faq-title">Frequently asked questions</h2>
+      <p class="mk-lead">Straight answers on BNM&#x27;s e-KYC rules, FAR, independent assessment and IDmeta&#x27;s status in Malaysia.</p>
+      <div class="mk-ask" style="background:var(--mk-off)">
+        <h3>Still have a question?</h3>
+        <p>Talk to our Malaysia team about your use case and compliance requirements.</p>
+        <div class="mk-ask-ctas"><a class="mk-btn" href="/contact">Book a demo</a><a class="mk-link" href="mailto:verify@idmetagroup.com">Email us <svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+      </div>
+    </div>
+    <div class="mk-faq g-faq">
+      <details open><summary><span class="mk-faq-n" aria-hidden="true">01</span><span class="mk-faq-q">Which institutions must follow BNM&#x27;s e-KYC Policy Document?</span><span class="mk-faq-ic" aria-hidden="true"></span></summary><div class="mk-faq-a"><p>Licensed banks, investment banks and Islamic banks, licensed life insurers and family takaful operators, prescribed development financial institutions, licensed money services businesses, and approved issuers of designated payment instruments such as e-money issuers.</p><div class="mk-faq-tags"><span>BNM/RH/PD 030-16</span><span>15 April 2024</span></div></div></details>
+      <details><summary><span class="mk-faq-n" aria-hidden="true">02</span><span class="mk-faq-q">What are the three modules of an e-KYC solution in Malaysia?</span><span class="mk-faq-ic" aria-hidden="true"></span></summary><div class="mk-faq-a"><p>Document verification, biometric matching against the government-issued ID, and liveness detection (paragraph 8.10 of the policy document).</p></div></details>
+      <details><summary><span class="mk-faq-n" aria-hidden="true">03</span><span class="mk-faq-q">What FAR does BNM allow?</span><span class="mk-faq-ic" aria-hidden="true"></span></summary><div class="mk-faq-a"><p>BNM sets action levels rather than a single pass mark. Above 3% requires a Board-level risk assessment and internal review. Above 5% for any two months within four months must be notified to BNM within seven working days.</p></div></details>
+      <details><summary><span class="mk-faq-n" aria-hidden="true">04</span><span class="mk-faq-q">How many cases must be sampled each month for FAR?</span><span class="mk-faq-ic" aria-hidden="true"></span></summary><div class="mk-faq-a"><p>At least enough for a 95% confidence level with a 3% margin of error, or 400 cases, whichever is higher. If fewer than 400 customers are onboarded in a month, sample all of them. For 2,000 onboarded customers, BNM&#x27;s FAQ gives about 696.</p></div></details>
+      <details><summary><span class="mk-faq-n" aria-hidden="true">05</span><span class="mk-faq-q">Who has to obtain the independent assessment — the bank or the vendor?</span><span class="mk-faq-ic" aria-hidden="true"></span></summary><div class="mk-faq-a"><p>The technology provider. BNM&#x27;s FAQ says the requirement applies to the provider, not the financial institution, and that one assessment can be relied on across multiple institutions.</p></div></details>
+      <details><summary><span class="mk-faq-n" aria-hidden="true">06</span><span class="mk-faq-q">Has IDmeta completed BNM&#x27;s independent assessment?</span><span class="mk-faq-ic" aria-hidden="true"></span></summary><div class="mk-faq-a"><p>Not yet. IDmeta is ISO/IEC 27001 certified and its iBeta ISO/IEC 30107-3 certification is in progress. We will publish the assessor and date when the independent assessment is completed.</p></div></details>
+      <details><summary><span class="mk-faq-n" aria-hidden="true">07</span><span class="mk-faq-q">Can MyDigital ID replace e-KYC?</span><span class="mk-faq-ic" aria-hidden="true"></span></summary><div class="mk-faq-a"><p>Not under the current FAQ. Institutions may use a trusted national digital ID on top of existing e-KYC processes, subject to their own risk assessment.</p></div></details>
+      <details><summary><span class="mk-faq-n" aria-hidden="true">08</span><span class="mk-faq-q">Does IDmeta verify MyKad against JPN records?</span><span class="mk-faq-ic" aria-hidden="true"></span></summary><div class="mk-faq-a"><p>No. IDmeta verifies MyKad through document authenticity checks, face match and liveness. It does not currently offer verification against JPN records.</p></div></details>
+    </div>
+  </div>
+</section>
+
+<section class="mk-more mk-more--off" aria-labelledby="more-title">
+  <div class="container">
+    <span class="mk-kicker">Across APAC</span>
+    <h2 class="mk-h2" id="more-title">Expanding beyond Malaysia?</h2>
+    <div class="mk-more-grid">
+      <a class="mk-more-card" href="/ekyc-philippines"><h3><span class="mk-more-code">PH</span>eKYC Philippines</h3><p>PhilSys, NBI, PRC, TIN and LTO checks with liveness and AML.</p><span class="mk-link">Explore <svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+      <a class="mk-more-card" href="/ekyc-indonesia"><h3><span class="mk-more-code">ID</span>eKYC Indonesia</h3><p>Dukcapil NIK and KTP validation, liveness and face match.</p><span class="mk-link">Explore <svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+      <a class="mk-more-card" href="/identity-verification-australia"><h3><span class="mk-more-code">AU</span>Australia IDV</h3><p>DVS checks on passports, licences and Medicare cards.</p><span class="mk-link">Explore <svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+      <a class="mk-more-card" href="/apac-identity-verification-guide"><h3><span class="mk-more-code">APAC</span>Buyer's guide</h3><p>Compare identity verification providers across APAC.</p><span class="mk-link">Read guide <svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+    </div>
+  </div>
+</section>
+</main>
+
+<section class="cta-banner mk-cta">
+  <div class="container">
+    <div class="cta-inner">
+      <img src="brand_assets/IDmeta - Primary Logo Reverse.svg" alt="IDmeta">
+      <h2>See a Trust Flow configured for your Malaysian use case</h2>
+      <p>Twenty minutes with our team, using your markets and your onboarding requirements.</p>
+      <div class="cta-buttons">
+        <a href="/contact" class="btn-primary-lg">Book a demo <span aria-hidden="true">→</span></a>
+        <a href="https://docs.idmetagroup.com" class="btn-outline-lg">Developer docs</a>
+      </div>
+      <p class="mk-cta-meta">AU · SG · MY · PH · ID &nbsp;|&nbsp; <a href="mailto:verify@idmetagroup.com">verify@idmetagroup.com</a></p>
+    </div>
+  </div>
+</section>
+
+<footer><div class="container footer-static"><a href="/">Home</a><a href="/ekyc-philippines">eKYC Philippines</a><a href="/ekyc-indonesia">eKYC Indonesia</a><a href="/identity-verification-australia">Identity verification Australia</a><a href="/ekyc-malaysia">eKYC Malaysia</a><a href="/apac-identity-verification-guide">APAC identity verification buyer's guide</a><a href="/greenid-alternative">IDmeta vs greenID</a><a href="/first-aml-alternative">IDmeta vs First AML</a><a href="/jumio-alternative-southeast-asia">IDmeta vs Jumio</a><a href="/onfido-alternative-southeast-asia">IDmeta vs Onfido (Entrust)</a><a href="/partners-delphix">Perforce Delphix partnership</a><a href="/contact">Contact</a><a href="/privacy">Privacy Policy</a><a href="https://docs.idmetagroup.com">Developer docs</a></div></footer>
 </body>
 </html>

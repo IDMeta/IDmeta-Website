@@ -7,6 +7,30 @@
   const isHome = page === 'home';
   const home = isHome ? '#' : '/';
   const platform = isHome ? '#platform' : '/#platform';
+  const path = location.pathname.replace(/\.html$/, '').replace(/\/$/, '');
+  const menus = [
+    ['Solutions', [
+      ['/ekyc-philippines', 'ph', 'eKYC Philippines'],
+      ['/ekyc-indonesia', 'id', 'eKYC Indonesia'],
+      ['/ekyc-malaysia', 'my', 'eKYC Malaysia'],
+      ['/identity-verification-australia', 'au', 'eKYC Australia']
+    ]],
+    ['Resources', [
+      ['/apac-identity-verification-guide', '', 'APAC Buyer\'s Guide'],
+      ['https://docs.idmetagroup.com/welcome', '', 'Documentation'],
+      ['https://docs.idmetagroup.com/api-reference/introduction', '', 'API Reference']
+    ]]
+  ];
+  const ext = href => /^https?:/.test(href) ? ' target="_blank" rel="noopener noreferrer"' : '';
+  const ddHtml = ([label, items]) => `
+          <div class="nav-dd">
+            <button type="button" class="nav-dd-btn${items.some(([href]) => href === path) ? ' active' : ''}" aria-haspopup="true" aria-expanded="false">${label}<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+            <div class="nav-dd-menu" role="menu" aria-label="${label}">${items.map(([href, flag, text]) =>
+              `<a href="${href}" role="menuitem"${ext(href)}${href === path ? ' class="active" aria-current="page"' : ''}>${flag ? `<img class="nav-flag" src="/brand_assets/flags/${flag}.svg" alt="" width="24" height="16">` : ''}${text}</a>`).join('')}</div>
+          </div>`;
+  const mobileHtml = ([label, items]) => `
+          <span class="mobile-group">${label}</span>${items.map(([href, , text]) =>
+            `<a href="${href}" class="mobile-sub${href === path ? ' active' : ''}"${ext(href)}>${text}</a>`).join('')}`;
   nav.innerHTML = `
     <div class="container">
       <div class="nav-inner">
@@ -14,7 +38,7 @@
         <div class="nav-links">
           <a href="${home}"${isHome ? ' class="active"' : ''}>Home</a>
           <a href="${platform}">Products</a>
-          <a href="https://docs.idmetagroup.com" target="_blank" rel="noopener noreferrer">Developers</a>
+          ${menus.map(ddHtml).join('')}
           <a href="/contact"${page === 'contact' ? ' class="active"' : ''}>Contact</a>
         </div>
         <div class="nav-actions">
@@ -25,7 +49,7 @@
         <div class="mobile-menu">
           <a href="/">Home</a>
           <a href="${platform}">Products</a>
-          <a href="https://docs.idmetagroup.com/welcome" target="_blank" rel="noopener noreferrer">Developers</a>
+          ${menus.map(mobileHtml).join('')}
           <a href="/contact">Contact Us</a>
         </div>
       </div>
@@ -33,6 +57,29 @@
 
   const toggle = nav.querySelector('.nav-toggle-input');
   nav.querySelectorAll('.mobile-menu a').forEach(a => a.addEventListener('click', () => { toggle.checked = false; }));
+
+  const dds = [...nav.querySelectorAll('.nav-dd')];
+  const setDd = (dd, open) => {
+    dd.classList.toggle('open', open);
+    dd.querySelector('.nav-dd-btn').setAttribute('aria-expanded', String(open));
+  };
+  dds.forEach(dd => {
+    const btn = dd.querySelector('.nav-dd-btn');
+    btn.addEventListener('click', e => {
+      e.stopPropagation();
+      const open = !dd.classList.contains('open');
+      dds.forEach(o => { if(o !== dd) setDd(o, false); });
+      setDd(dd, open);
+    });
+    dd.addEventListener('mouseenter', () => {
+      dds.forEach(o => { if(o !== dd) setDd(o, false); });
+      btn.setAttribute('aria-expanded', 'true');
+    });
+    dd.addEventListener('mouseleave', () => { if(!dd.classList.contains('open')) btn.setAttribute('aria-expanded', 'false'); });
+    dd.addEventListener('keydown', e => { if(e.key === 'Escape'){ setDd(dd, false); btn.focus(); } });
+    dd.addEventListener('focusout', e => { if(!dd.contains(e.relatedTarget)) setDd(dd, false); });
+  });
+  document.addEventListener('click', e => { dds.forEach(dd => { if(!dd.contains(e.target)) setDd(dd, false); }); });
 })();
 
 (function(){
@@ -102,23 +149,23 @@
           <a href="/contact">Contact</a>
         </div>
         <div class="footer-col">
-          <h4>Developers</h4>
+          <h4>Resources</h4>
+          <a href="/apac-identity-verification-guide">APAC buyer's guide</a>
           <a href="https://docs.idmetagroup.com/integration-overview" target="_blank" rel="noopener noreferrer">Integration</a>
           <a href="https://docs.idmetagroup.com/resources/data-handling-privacy" target="_blank" rel="noopener noreferrer">Data Handling &amp; Privacy</a>
           <a href="https://docs.idmetagroup.com/account/overview" target="_blank" rel="noopener noreferrer">Accounts</a>
         </div>
-        <div class="footer-col">
-          <h4>Markets</h4>
+        <div class="footer-col footer-col-stack">
+          <h4>Solutions</h4>
           <a href="/ekyc-philippines">eKYC Philippines</a>
           <a href="/ekyc-indonesia">eKYC Indonesia</a>
           <a href="/identity-verification-australia">Identity verification Australia</a>
           <a href="/ekyc-malaysia">eKYC Malaysia</a>
-          <a href="/apac-identity-verification-guide">APAC buyer's guide</a>
+          <h4>Compare</h4>
           <a href="/greenid-alternative">IDmeta vs greenID</a>
           <a href="/first-aml-alternative">IDmeta vs First AML</a>
           <a href="/jumio-alternative-southeast-asia">IDmeta vs Jumio</a>
           <a href="/onfido-alternative-southeast-asia">IDmeta vs Onfido</a>
-          <a href="/kyt">Transaction monitoring (KYT)</a>
         </div>
         </div>
       </div>
