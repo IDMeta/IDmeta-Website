@@ -14,6 +14,17 @@ IDmeta is an approved Australian Government DVS gateway service provider (IVS ag
 
 - [eKYC in Malaysia: the BNM e-KYC Policy Document explained](https://idmetagroup.com/ekyc-malaysia.md): BNM's e-KYC rules in plain English: who they apply to, the three required modules, FAR thresholds and sampling, vendor assessment, PDPA and MyDigital ID.
 
+## Bahasa Indonesia
+
+Panduan dan halaman produk dalam Bahasa Indonesia untuk pembeli di Indonesia. Kontak: https://idmetagroup.com/id/kontak
+
+- [e-KYC di Indonesia dengan verifikasi Dukcapil](https://idmetagroup.com/id/ekyc-indonesia.md): Verifikasi nasabah Indonesia dengan pengecekan NIK dan KTP-el ke Dukcapil, liveness, face match, screening APU PPT, dan KYB dalam satu alur onboarding.
+- [UU PDP dan e-KYC: yang perlu disiapkan untuk data KTP-el dan biometrik](https://idmetagroup.com/id/uu-pdp-ekyc.md): Arti UU PDP No. 27/2022 dan PP 33/2026 bagi e-KYC: data biometrik sebagai data spesifik, tujuan pemrosesan, hak nasabah, insiden, sanksi, dan pertanyaan untuk penyedia.
+- [Strategi anti fraud POJK 12/2024: yang diminta OJK dan di mana verifikasi identitas berperan](https://idmetagroup.com/id/strategi-anti-fraud-ojk.md): Yang diwajibkan POJK 12/2024: empat pilar strategi anti fraud, fraud detection system, laporan ke OJK, dan peran verifikasi identitas dalam pencegahan dan deteksi fraud.
+- [Fraudphishing: penurunan situs phishing dan scam untuk Indonesia](https://idmetagroup.com/id/fraudphishing.md): Fraudphishing menemukan dan menurunkan situs phishing, domain tiruan, aplikasi palsu, iklan scam, dan akun peniru yang menyasar nasabah Anda di Indonesia dan Asia Tenggara.
+- [Serangan deepfake pada e-KYC: cara kerja dan cara menghentikannya](https://idmetagroup.com/id/serangan-deepfake-ekyc.md): Bagaimana deepfake, serangan injeksi, dan dokumen palsu buatan AI menembus onboarding jarak jauh, apa yang diuji ISO/IEC 30107-3 dan CEN/TS 18099, dan kendali berlapis yang menghentikannya.
+- [Cara memilih penyedia e-KYC di Indonesia](https://idmetagroup.com/id/panduan-memilih-penyedia-ekyc.md): Daftar periksa untuk memilih penyedia e-KYC di Indonesia: dasar akses verifikasi Dukcapil, liveness dan deteksi injeksi, UU PDP, POJK 8/2023, integrasi, dan model harga.
+
 ## Fraud and security guides
 
 - [Deepfake attacks on eKYC: how they work and how to stop them](https://idmetagroup.com/deepfake-kyc-attacks.md): presentation attacks, injection attacks and AI-forged IDs; what ISO/IEC 30107-3 and CEN/TS 18099 test; layered controls and vendor questions.

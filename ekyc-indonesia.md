@@ -31,7 +31,7 @@ OJK-regulated institutions are expected to verify identity electronically during
 
 Many customers apply from rural areas on older Android phones and patchy 3G. IDmeta's hosted Direct Link runs in a standard mobile browser with no app install, so field staff and agents can verify customers in the field. Lenders can add income verification to the same journey to make faster, better-evidenced credit decisions.
 
-IDmeta's Indonesian entity, PT Meta Peta Indonesia, is based in Jakarta.
+IDmeta's Indonesian team is based in Jakarta. Bahasa Indonesia version: https://idmetagroup.com/id/ekyc-indonesia
 
 ## Identity verification and e-signature in one journey
 

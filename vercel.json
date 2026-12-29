@@ -1,6 +1,8 @@
 {
   "cleanUrls": true,
   "redirects": [
+    { "source": "/id", "destination": "/id/ekyc-indonesia", "permanent": false },
+    { "source": "/id/", "destination": "/id/ekyc-indonesia", "permanent": false },
     {
       "source": "/:path*",
       "has": [
