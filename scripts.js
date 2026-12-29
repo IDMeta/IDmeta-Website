@@ -13,10 +13,14 @@
       ['/ekyc-philippines', 'ph', 'eKYC Philippines'],
       ['/ekyc-indonesia', 'id', 'eKYC Indonesia'],
       ['/ekyc-malaysia', 'my', 'eKYC Malaysia'],
-      ['/identity-verification-australia', 'au', 'eKYC Australia']
+      ['/identity-verification-australia', 'au', 'eKYC Australia'],
+      ['/fraudphishing', '', 'Fraudphishing (scam takedown)']
     ]],
     ['Resources', [
       ['/apac-identity-verification-guide', '', 'APAC Buyer\'s Guide'],
+      ['/deepfake-kyc-attacks', '', 'Deepfake Attacks on eKYC'],
+      ['/stolen-id-documents-data-breach', '', 'Stolen ID Documents'],
+      ['/account-takeover-sim-swap-fraud', '', 'Account Takeover & SIM Swaps'],
       ['https://docs.idmetagroup.com/welcome', '', 'Documentation'],
       ['https://docs.idmetagroup.com/api-reference/introduction', '', 'API Reference']
     ]]
@@ -89,7 +93,7 @@
     <div class="container">
       <div class="footer-grid">
         <div>
-          <p class="footer-tagline">IDmeta is APAC’s end-to-end identity trust and compliance platform: eKYC, KYB, AML screening, and transaction monitoring, unified in one dashboard and one API. We verify customers at the government source, with direct accredited access to national identity data source across Australia, the Philippines, Indonesia and Malaysia backed by AI-driven biometrics and deepfake detection. Fully customizable Trustflows let you create the exact verification journey your business and regulator require, deployed in days via API, SDK, or no-code Direct Link. Onboard genuine customers in seconds, block fraud before it costs you, and stay audit-ready automatically.</p>
+          <p class="footer-tagline">IDmeta is APAC’s end-to-end identity trust and compliance platform: eKYC, KYB, AML screening, and transaction monitoring, unified in one dashboard and one API. We verify customers at the government source, with accredited or authorised access to government verification services across markets including Australia, Indonesia and the Philippines, backed by AI-driven biometrics and deepfake detection. Fully customizable Trustflows let you create the exact verification journey your business and regulator require, deployed in days via API, SDK, or no-code Direct Link. Onboard genuine customers in seconds, block fraud before it costs you, and stay audit-ready automatically.</p>
           <div class="footer-social">
             <a class="social-btn" href="https://www.linkedin.com/company/idmeta-group" target="_blank" rel="noopener noreferrer">in</a>
           </div>
@@ -151,6 +155,9 @@
         <div class="footer-col">
           <h4>Resources</h4>
           <a href="/apac-identity-verification-guide">APAC buyer's guide</a>
+          <a href="/deepfake-kyc-attacks">Deepfake attacks on eKYC</a>
+          <a href="/stolen-id-documents-data-breach">Stolen ID documents</a>
+          <a href="/account-takeover-sim-swap-fraud">Account takeover &amp; SIM swaps</a>
           <a href="https://docs.idmetagroup.com/integration-overview" target="_blank" rel="noopener noreferrer">Integration</a>
           <a href="https://docs.idmetagroup.com/resources/data-handling-privacy" target="_blank" rel="noopener noreferrer">Data Handling &amp; Privacy</a>
           <a href="https://docs.idmetagroup.com/account/overview" target="_blank" rel="noopener noreferrer">Accounts</a>
@@ -161,6 +168,7 @@
           <a href="/ekyc-indonesia">eKYC Indonesia</a>
           <a href="/identity-verification-australia">Identity verification Australia</a>
           <a href="/ekyc-malaysia">eKYC Malaysia</a>
+          <a href="/fraudphishing">Fraudphishing</a>
           <h4>Compare</h4>
           <a href="/greenid-alternative">IDmeta vs greenID</a>
           <a href="/first-aml-alternative">IDmeta vs First AML</a>
