@@ -814,3 +814,32 @@ a.footer-viewall:hover{gap:9px;color:var(--sky)}
 /* ── platform-only ── */
 
 /* ── coverage-only ── */
+
+/* ── Footer (grouped): brand + five link columns; developer docs collected under Developers ── */
+.ft-top{display:grid;grid-template-columns:minmax(220px,1fr) 3.4fr;gap:56px;margin-bottom:44px}
+.ft-logo img{height:24px;width:auto;display:block;margin-bottom:18px}
+.ft-tagline{font-size:13px;line-height:1.65;color:rgba(255,255,255,.5);max-width:300px;margin:0 0 20px}
+.ft-actions{display:flex;align-items:center;gap:10px}
+.ft-actions .btn-primary{display:inline-flex;align-items:center}
+.ft-cols{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:28px}
+.ft-col h4{font-family:'Sora',sans-serif;font-size:11.5px;font-weight:600;color:rgba(255,255,255,.4);letter-spacing:.1em;text-transform:uppercase;margin:0 0 16px}
+.ft-col ul{list-style:none;margin:0;padding:0}
+.ft-col li{margin:0 0 11px}
+.ft-col a{font-size:13px;line-height:1.4;color:rgba(255,255,255,.62);transition:color .2s}
+.ft-col a:hover,.ft-col a:focus-visible{color:#fff}
+.ft-col a.ft-ext::after{content:"\2197";font-size:10px;margin-left:4px;opacity:.55}
+@media (max-width:1100px){.ft-top{grid-template-columns:1fr;gap:36px}.ft-tagline{max-width:520px}.ft-cols{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:32px}}
+@media (max-width:640px){.ft-cols{grid-template-columns:repeat(2,minmax(0,1fr))}.footer-bottom-links{flex-wrap:wrap;gap:12px 20px}}
+.ft-logo img{height:30px}
+.ft-col li{line-height:1.45}
+.ft-col a{display:inline-block}
+.ft-logo img{height:40px;margin:-6px 0 0 -2px}
+
+/* Bahasa tab: flag + label, menu aligned to the right edge so it stays on screen */
+.nav-dd--lang .nav-dd-btn{gap:7px}
+.nav-dd--lang .nav-dd-btn .nav-flag{width:20px;height:14px}
+.nav-dd--lang .nav-dd-menu{left:auto;right:0;transform:translate(0,-6px);min-width:264px}
+.nav-dd--lang:hover .nav-dd-menu,.nav-dd--lang.open .nav-dd-menu,.nav-dd--lang:focus-within .nav-dd-menu{transform:translate(0,0)}
+.mobile-menu .mobile-group .nav-flag{width:18px;height:12px;margin-right:8px;vertical-align:-1px}
+.nav-dd--lang .nav-dd-menu{min-width:292px}
+.mobile-menu .mobile-group[lang]{display:flex;align-items:center}

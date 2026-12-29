@@ -18,7 +18,6 @@
     ]],
     ['Resources', [
       ['/apac-identity-verification-guide', '', 'APAC Buyer\'s Guide'],
-      ['/id/ekyc-indonesia', 'id', 'Bahasa Indonesia'],
       ['/deepfake-kyc-attacks', '', 'Deepfake Attacks on eKYC'],
       ['/stolen-id-documents-data-breach', '', 'Stolen ID Documents'],
       ['/account-takeover-sim-swap-fraud', '', 'Account Takeover & SIM Swaps'],
@@ -26,15 +25,24 @@
       ['https://docs.idmetagroup.com/api-reference/introduction', '', 'API Reference']
     ]]
   ];
+  const bahasa = ['Bahasa', [
+      ['/id/ekyc-indonesia', '', 'e-KYC Indonesia'],
+      ['/id/uu-pdp-ekyc', '', 'UU PDP untuk e-KYC'],
+      ['/id/strategi-anti-fraud-ojk', '', 'Strategi anti fraud OJK'],
+      ['/id/serangan-deepfake-ekyc', '', 'Serangan deepfake pada e-KYC'],
+      ['/id/fraudphishing', '', 'Fraudphishing'],
+      ['/id/panduan-memilih-penyedia-ekyc', '', 'Panduan memilih penyedia e-KYC'],
+      ['/id/kontak', '', 'Kontak']
+    ], 'id'];
   const ext = href => /^https?:/.test(href) ? ' target="_blank" rel="noopener noreferrer"' : '';
-  const ddHtml = ([label, items]) => `
-          <div class="nav-dd">
-            <button type="button" class="nav-dd-btn${items.some(([href]) => href === path) ? ' active' : ''}" aria-haspopup="true" aria-expanded="false">${label}<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+  const ddHtml = ([label, items, lang]) => `
+          <div class="nav-dd${lang ? ' nav-dd--lang' : ''}"${lang ? ` lang="${lang}"` : ''}>
+            <button type="button" class="nav-dd-btn${items.some(([href]) => href === path) ? ' active' : ''}" aria-haspopup="true" aria-expanded="false">${lang ? `<img class="nav-flag" src="/brand_assets/flags/${lang}.svg" alt="" width="24" height="16">` : ''}${label}<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
             <div class="nav-dd-menu" role="menu" aria-label="${label}">${items.map(([href, flag, text]) =>
               `<a href="${href}" role="menuitem"${ext(href)}${href === path ? ' class="active" aria-current="page"' : ''}>${flag ? `<img class="nav-flag" src="/brand_assets/flags/${flag}.svg" alt="" width="24" height="16">` : ''}${text}</a>`).join('')}</div>
           </div>`;
-  const mobileHtml = ([label, items]) => `
-          <span class="mobile-group">${label}</span>${items.map(([href, , text]) =>
+  const mobileHtml = ([label, items, lang]) => `
+          <span class="mobile-group"${lang ? ` lang="${lang}"` : ''}>${lang ? `<img class="nav-flag" src="/brand_assets/flags/${lang}.svg" alt="" width="24" height="16">` : ''}${label}</span>${items.map(([href, , text]) =>
             `<a href="${href}" class="mobile-sub${href === path ? ' active' : ''}"${ext(href)}>${text}</a>`).join('')}`;
   nav.innerHTML = `
     <div class="container">
@@ -45,6 +53,7 @@
           <a href="${platform}">Products</a>
           ${menus.map(ddHtml).join('')}
           <a href="/contact"${page === 'contact' ? ' class="active"' : ''}>Contact</a>
+          ${ddHtml(bahasa)}
         </div>
         <div class="nav-actions">
           <a href="/contact" class="btn-primary">Book a demo</a>
@@ -56,6 +65,7 @@
           <a href="${platform}">Products</a>
           ${menus.map(mobileHtml).join('')}
           <a href="/contact">Contact Us</a>
+          ${mobileHtml(bahasa)}
         </div>
       </div>
     </div>`;
@@ -90,125 +100,95 @@
 (function(){
   const footer = document.querySelector('footer');
   if(!footer) return;
+  const DOCS = 'https://docs.idmetagroup.com';
+  const cols = [
+    ['Solutions', [
+      ['/ekyc-philippines', 'eKYC Philippines'],
+      ['/ekyc-indonesia', 'eKYC Indonesia'],
+      ['/ekyc-malaysia', 'eKYC Malaysia'],
+      ['/identity-verification-australia', 'eKYC Australia'],
+      ['/kyt', 'Transaction monitoring'],
+      ['/fraudphishing', 'Fraudphishing']
+    ]],
+    ['Guides', [
+      ['/apac-identity-verification-guide', 'APAC buyer\u2019s guide'],
+      ['/deepfake-kyc-attacks', 'Deepfake attacks on eKYC'],
+      ['/stolen-id-documents-data-breach', 'Stolen ID documents'],
+      ['/account-takeover-sim-swap-fraud', 'Account takeover & SIM swaps'],
+      ['/id/ekyc-indonesia', 'Panduan Bahasa Indonesia', 'id']
+    ]],
+    ['Compare', [
+      ['/greenid-alternative', 'IDmeta vs greenID'],
+      ['/first-aml-alternative', 'IDmeta vs First AML'],
+      ['/jumio-alternative-southeast-asia', 'IDmeta vs Jumio'],
+      ['/onfido-alternative-southeast-asia', 'IDmeta vs Onfido']
+    ]],
+    ['Developers', [
+      [DOCS + '/welcome', 'Documentation'],
+      [DOCS + '/api-reference/introduction', 'API reference'],
+      [DOCS + '/integration-overview', 'Integration guide'],
+      [DOCS + '/verification-types', 'Verification catalogue'],
+      [DOCS + '/resources/trust-flows/introduction', 'Trust Flows'],
+      [DOCS + '/resources/data-handling-privacy', 'Data handling & privacy']
+    ]],
+    ['Company', [
+      ['https://www.linkedin.com/company/idmeta-group', 'About IDmeta'],
+      ['https://www.linkedin.com/company/idmeta-group', 'Careers'],
+      ['/partners-delphix', 'Delphix partnership'],
+      ['/contact', 'Contact us']
+    ]]
+  ];
+  const esc = t => t.replace(/&/g, '&amp;');
+  const link = ([href, text, lang]) => {
+    const ext = /^https?:/.test(href);
+    return `<li><a href="${href}"${ext ? ' target="_blank" rel="noopener noreferrer" class="ft-ext"' : ''}${lang ? ` lang="${lang}" hreflang="${lang}"` : ''}>${esc(text)}</a></li>`;
+  };
   footer.innerHTML = `
     <div class="container">
-      <div class="footer-grid">
-        <div>
-          <p class="footer-tagline">IDmeta is APAC’s end-to-end identity trust and compliance platform: eKYC, KYB, AML screening, and transaction monitoring, unified in one dashboard and one API. We verify customers at the government source, with accredited or authorised access to government verification services across markets including Australia, Indonesia and the Philippines, backed by AI-driven biometrics and deepfake detection. Fully customizable Trustflows let you create the exact verification journey your business and regulator require, deployed in days via API, SDK, or no-code Direct Link. Onboard genuine customers in seconds, block fraud before it costs you, and stay audit-ready automatically.</p>
-          <div class="footer-social">
-            <a class="social-btn" href="https://www.linkedin.com/company/idmeta-group" target="_blank" rel="noopener noreferrer">in</a>
+      <div class="ft-top">
+        <div class="ft-brand">
+          <a href="/" class="ft-logo"><img src="/brand_assets/IDmeta - Primary Logo Reverse.svg" alt="IDmeta" height="24"></a>
+          <p class="ft-tagline">Identity verification and compliance for Australia and Southeast Asia: eKYC, KYB, AML screening and transaction monitoring in one platform and one API.</p>
+          <div class="ft-actions">
+            <a href="/contact" class="btn-primary">Book a demo</a>
+            <a class="social-btn" href="https://www.linkedin.com/company/idmeta-group" target="_blank" rel="noopener noreferrer" aria-label="IDmeta on LinkedIn">in</a>
           </div>
         </div>
-        <div class="footer-col-group">
-        <div class="footer-col footer-col-products">
-          <h4>Products</h4>
-          <div class="footer-products-grid">
-            <div class="footer-subcol">
-              <h5>Compliance</h5>
-              <a href="https://docs.idmetagroup.com/products/kyc/docu-veri" target="_blank" rel="noopener noreferrer">Document Verification</a>
-              <a href="https://docs.idmetagroup.com/products/kyc/biometrics-verification" target="_blank" rel="noopener noreferrer">Biometrics Verification</a>
-              <a href="https://docs.idmetagroup.com/products/kyc/biometrics-face-match" target="_blank" rel="noopener noreferrer">Biometrics Face Compare</a>
-              <a href="https://docs.idmetagroup.com/products/kyc/watchlist-and-aml-screening" target="_blank" rel="noopener noreferrer">Watchlist and AML Screening</a>
-              <a href="https://docs.idmetagroup.com/products/kyc/email-verification" target="_blank" rel="noopener noreferrer">Email Verification</a>
-              <a href="https://docs.idmetagroup.com/products/kyc/phone-number-verification" target="_blank" rel="noopener noreferrer">Phone Number Verification</a>
-            </div>
-            <div class="footer-subcol">
-              <h5>Philippines Govt Checks</h5>
-              <a href="https://docs.idmetagroup.com/products/government-data-ph/ph-philsys-check" target="_blank" rel="noopener noreferrer">Philsys Verification</a>
-              <a href="https://docs.idmetagroup.com/products/government-data-ph/ph-lto-drivers-licence" target="_blank" rel="noopener noreferrer">Driver License Verification</a>
-              <a href="https://docs.idmetagroup.com/products/government-data-ph/overview" target="_blank" rel="noopener noreferrer">View All</a>
-            </div>
-            <div class="footer-subcol">
-              <h5>Indonesia Dukcapil</h5>
-              <a href="https://docs.idmetagroup.com/products/government-data-id/dukcapil-data-full" target="_blank" rel="noopener noreferrer">KTP Verification</a>
-              <a href="https://docs.idmetagroup.com/products/government-data-id/income-verification" target="_blank" rel="noopener noreferrer">Income Verification</a>
-              <a href="https://docs.idmetagroup.com/products/government-data-id/overview" target="_blank" rel="noopener noreferrer">View All</a>
-            </div>
-            <div class="footer-subcol">
-              <h5>Australia DVS</h5>
-              <a href="https://docs.idmetagroup.com/products/government-data-au/au-passport" target="_blank" rel="noopener noreferrer">Passport Verification</a>
-              <a href="https://docs.idmetagroup.com/products/government-data-au/au-drivers-licence" target="_blank" rel="noopener noreferrer">Drivers License Verification</a>
-              <a href="https://docs.idmetagroup.com/products/government-data-au/overview" target="_blank" rel="noopener noreferrer">View All</a>
-            </div>
-            <div class="footer-subcol">
-              <h5>KYB</h5>
-              <a href="https://docs.idmetagroup.com/products/kyb/ph-kyb-comprehensive" target="_blank" rel="noopener noreferrer">Philippines KYB</a>
-              <a href="https://docs.idmetagroup.com/products/kyb/aus-kyb-comprehensive" target="_blank" rel="noopener noreferrer">Australia KYB</a>
-              <a href="https://docs.idmetagroup.com/products/kyb/aus-ubo" target="_blank" rel="noopener noreferrer">Australia UBO</a>
-              <a href="https://docs.idmetagroup.com/products/kyb/idn-kyb-comprehensive" target="_blank" rel="noopener noreferrer">Indonesia KYB</a>
-              <a href="https://docs.idmetagroup.com/products/kyb/my-kyb-comprehensive" target="_blank" rel="noopener noreferrer">Malaysia KYB</a>
-              <a href="https://docs.idmetagroup.com/products/kyb/my-ubo" target="_blank" rel="noopener noreferrer">Malaysia UBO</a>
-            </div>
-            <div class="footer-subcol">
-              <h5>Onboarding</h5>
-              <a href="https://docs.idmetagroup.com/resources/custom-forms/advance-custom-forms" target="_blank" rel="noopener noreferrer">Custom Forms</a>
-              <span class="footer-disabled">e-Signature</span>
-            </div>
-          </div>
-          <a href="https://docs.idmetagroup.com/products/kyc/biometrics-detection" class="footer-viewall" target="_blank" rel="noopener noreferrer">View all products →</a>
-        </div>
-        <div class="footer-col">
-          <h4>About</h4>
-          <a href="https://www.linkedin.com/company/idmeta-group" target="_blank" rel="noopener noreferrer">About IDmeta</a>
-          <a href="https://www.linkedin.com/company/idmeta-group" target="_blank" rel="noopener noreferrer">Careers</a>
-          <a href="/contact">Contact</a>
-        </div>
-        <div class="footer-col">
-          <h4>Resources</h4>
-          <a href="/apac-identity-verification-guide">APAC buyer's guide</a>
-          <a href="/deepfake-kyc-attacks">Deepfake attacks on eKYC</a>
-          <a href="/stolen-id-documents-data-breach">Stolen ID documents</a>
-          <a href="/account-takeover-sim-swap-fraud">Account takeover &amp; SIM swaps</a>
-          <a href="/id/ekyc-indonesia" lang="id">Bahasa Indonesia</a>
-          <a href="https://docs.idmetagroup.com/integration-overview" target="_blank" rel="noopener noreferrer">Integration</a>
-          <a href="https://docs.idmetagroup.com/resources/data-handling-privacy" target="_blank" rel="noopener noreferrer">Data Handling &amp; Privacy</a>
-          <a href="https://docs.idmetagroup.com/account/overview" target="_blank" rel="noopener noreferrer">Accounts</a>
-        </div>
-        <div class="footer-col footer-col-stack">
-          <h4>Solutions</h4>
-          <a href="/ekyc-philippines">eKYC Philippines</a>
-          <a href="/ekyc-indonesia">eKYC Indonesia</a>
-          <a href="/identity-verification-australia">Identity verification Australia</a>
-          <a href="/ekyc-malaysia">eKYC Malaysia</a>
-          <a href="/fraudphishing">Fraudphishing</a>
-          <h4>Compare</h4>
-          <a href="/greenid-alternative">IDmeta vs greenID</a>
-          <a href="/first-aml-alternative">IDmeta vs First AML</a>
-          <a href="/jumio-alternative-southeast-asia">IDmeta vs Jumio</a>
-          <a href="/onfido-alternative-southeast-asia">IDmeta vs Onfido</a>
-        </div>
+        <div class="ft-cols" role="navigation" aria-label="Footer">${cols.map(([h, items]) =>
+          `<div class="ft-col"><h4>${h}</h4><ul>${items.map(link).join('')}</ul></div>`).join('')}
         </div>
       </div>
       <div class="footer-bottom">
-        <p>© 2026 IDmeta Pty Ltd. All rights reserved. Melbourne, Australia · Singapore · Kuala Lumpur · Manila · Jakarta</p>
+        <p>© 2026 IDmeta Pty Ltd · ABN 60 656 509 992 · Melbourne · Singapore · Kuala Lumpur · Manila · Jakarta</p>
         <div class="footer-bottom-links">
-          <a href="/privacy">Privacy Policy</a>
+          <a href="/privacy">Privacy policy</a>
+          <a href="mailto:verify@idmetagroup.com">verify@idmetagroup.com</a>
         </div>
       </div>
     </div>`;
 })();
 
 const markets = {
-  ph:{title:'Philippines',desc:'BSP Circulars 950, 1122 &amp; 1170 set strict eKYC rules; AFASA mandates fraud controls by June 2026. IDmeta meets all of it out of the box.',
-    idsys:'PhilSys / PSA, plus NBI, PRC and TIN/BIR',quirk:'AFASA fraud controls due June 2026',
+  ph:{title:'Philippines',desc:'BSP Circular 1170 sets the rules for eKYC with PhilSys, and AFASA (RA 12010) adds anti-scam duties for banks and e-wallets. IDmeta checks PhilSys, NBI, PRC and TIN at the source, in one flow. <a href="/ekyc-philippines">Read our Philippines guide</a>.',
+    idsys:'PhilSys / PSA, plus NBI, PRC and TIN/BIR',quirk:'AFASA anti-scam duties; SMS OTPs replaced by June 2026 (BSP Circular 1213)',
     miss:'OCR-only checks — no PhilSys, NBI or PRC validation',
-    win:'PhilSys at source, plus NBI, PRC and TIN — one API',regs:['Real-time PhilSys / PSA validation','NBI clearance — criminal record check','PRC professional licence verification','TIN / BIR tax identity check','AMLC screening per BSP Circular 1122','AFASA-ready fraud controls']},
-  id:{title:'Indonesia',desc:'OJK POJK 12/2017 mandates eKYC. IDmeta\u2019s licensed Dukcapil integration cross-checks the national registry — 280M+ citizens — in real time.',
-    idsys:'KTP — NIK validated against Dukcapil',quirk:'eKYC mandated; rural users on low-bandwidth 3G',
-    miss:'No Dukcapil licence — no registry cross-check',
-    win:'Licensed Dukcapil API, real-time NIK validation',regs:['Live Dukcapil cross-check via API','Real-time NIK validation','OJK POJK 12/2017 compliant','UU PDP data protection aligned','Works on low-bandwidth 3G']},
+    win:'PhilSys at source, plus NBI, PRC and TIN — one API',regs:['PhilSys / PSA validation','NBI clearance check','PRC professional licence verification','TIN / BIR tax identity check','AML, PEP and sanctions screening','Selfie re-checks at high-risk moments']},
+  id:{title:'Indonesia',desc:'OJK\u2019s POJK 8/2023 sets customer due diligence rules, including electronic verification. IDmeta checks NIK and KTP details against Dukcapil where authorised for your use case. <a href="/ekyc-indonesia">Read our Indonesia guide</a>.',
+    idsys:'KTP — NIK checked against Dukcapil where authorised',quirk:'Many customers sign up on low-end phones and patchy mobile data',
+    miss:'Only a photo of the KTP — no registry check',
+    win:'Dukcapil NIK checks where authorised, plus liveness and face match',regs:['Dukcapil NIK check where authorised','Passive liveness and face match','Built around POJK 8/2023 due diligence','Data handling designed for UU PDP','Works on low-bandwidth connections']},
   au:{title:'Australia',desc:'IDmeta is an approved gateway service provider for the Australian Government\u2019s Document Verification Service (DVS), listed on the IVS agreements register. <a href="/identity-verification-australia">Read our Australia guide</a>.',
-    idsys:'No national ID — government DVS checks via IDmatch',quirk:'Tranche 2 AML/CTF obligations from 1 July 2026',
+    idsys:'No national ID — government DVS checks via IDmatch',quirk:'Tranche 2 AML/CTF obligations in force since 1 July 2026',
     miss:'No DVS authorisation — no government source checks',
-    win:'Licence, passport, Medicare verified at source',regs:['Approved DVS gateway service provider','Licence, passport, Medicare, birth certificate','AUSTRAC AML/CTF compliant','Privacy Act 1988 / APPs aligned','OCR + biometrics + government source in one call']},
+    win:'Licence, passport, Medicare verified at source',regs:['Approved DVS gateway service provider','Licence, passport, Medicare, birth certificate','Designed for AUSTRAC AML/CTF obligations','Privacy Act 1988 / APPs aligned','OCR + biometrics + government source in one call']},
   my:{title:'Malaysia',desc:'BNM\u2019s e-KYC Policy Document (BNM/RH/PD 030-16) requires document verification, biometric matching and liveness, monthly FAR monitoring, and an independently assessed technology provider. <a href="/ekyc-malaysia">Read our BNM e-KYC guide</a>.',
     idsys:'MyKad, MyPR and passports — document and biometric checks',quirk:'FAR above 3% needs Board action; above 5% in two of four months must be reported to BNM',
     miss:'Separate vendors for eKYC, KYB and screening',
     win:'MyKad checks, liveness, AML screening and Malaysia KYB/UBO in one flow',regs:['MyKad document and tampering checks','Passive liveness and face match','AML, PEP and sanctions screening','Malaysia KYB and UBO checks','Designed to the BNM e-KYC Policy Document (2024)']},
-  sg:{title:'Singapore',desc:'MAS Notice 626 sets strict KYC rules. Singpass/MyInfo integration pulls consented citizen data for instant onboarding.',
-    idsys:'NRIC — Singpass / MyInfo consented data',quirk:'MAS Notice 626 plus strict PDPA consent rules',
-    miss:'No MyInfo — manual document upload instead',
-    win:'MyInfo data pull, Notice 626 screening built in',regs:['Singpass / MyInfo consent-based data pull','MAS Notice 626 AML/CFT satisfied','PDPA aligned','MAS AMLD 01/2022 built-in','Liveness meets MAS tech-risk guidelines']}
+  sg:{title:'Singapore',desc:'MAS Notice 626 sets customer due diligence and AML/CFT expectations for banks. IDmeta runs document, biometric and screening checks for Singapore customers in one flow.',
+    idsys:'NRIC and passports — document and biometric checks',quirk:'MAS Notice 626 plus PDPA consent rules',
+    miss:'Separate vendors for document checks and screening',
+    win:'Document checks, liveness and AML screening in one flow',regs:['NRIC and passport document checks','Passive liveness and face match','AML, PEP and sanctions screening','Designed with MAS Notice 626 in mind','Data handling designed for the PDPA']}
 };
 /* ── Hero: split-screen verification simulation ── */
 (function(){
