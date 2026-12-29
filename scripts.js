@@ -13,7 +13,8 @@
       ['/ekyc-philippines', 'ph', 'eKYC Philippines'],
       ['/ekyc-indonesia', 'id', 'eKYC Indonesia'],
       ['/ekyc-malaysia', 'my', 'eKYC Malaysia'],
-      ['/identity-verification-australia', 'au', 'eKYC Australia']
+      ['/identity-verification-australia', 'au', 'eKYC Australia'],
+      ['/fraudphishing', '', 'Fraudphishing (scam takedown)']
     ]],
     ['Resources', [
       ['/apac-identity-verification-guide', '', 'APAC Buyer\'s Guide'],
@@ -167,6 +168,7 @@
           <a href="/ekyc-indonesia">eKYC Indonesia</a>
           <a href="/identity-verification-australia">Identity verification Australia</a>
           <a href="/ekyc-malaysia">eKYC Malaysia</a>
+          <a href="/fraudphishing">Fraudphishing</a>
           <h4>Compare</h4>
           <a href="/greenid-alternative">IDmeta vs greenID</a>
           <a href="/first-aml-alternative">IDmeta vs First AML</a>

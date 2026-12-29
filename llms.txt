@@ -31,6 +31,7 @@ IDmeta is an approved Australian Government DVS gateway service provider (IVS ag
 ## Products and developers
 
 - [Platform overview](https://idmetagroup.com/): products, markets, integration options and FAQ.
+- [Fraudphishing](https://idmetagroup.com/fraudphishing.md): digital risk protection: detection and takedown of phishing pages, lookalike domains, fake apps, scam ads and impersonating accounts across Australia and Southeast Asia, linked to IDmeta identity checks.
 - [IDmeta KYT](https://idmetagroup.com/kyt): explainable transaction monitoring for banks.
 - [Developer documentation](https://docs.idmetagroup.com): API reference, verification types and SDKs.
 - [Verification types](https://docs.idmetagroup.com/verification-types): every available check.

@@ -46,18 +46,19 @@ Since 2022, ACMA rules have required telcos to use multi-factor identity authent
 
 A takeover has to pass through a few predictable moments. Put a check on the person at each one.
 
-1. **Re-verify at high-risk moments.** When a new device is enrolled, a phone number or email changes, a password is reset or a new payee receives a large first payment, ask for a live selfie and match it to the customer's ID. A stolen code or a swapped SIM can't pass that.
-2. **Apply a cooling-off period.** Hold high-value activity for a short time after a new device or contact detail is added, and tell the customer through their existing channel.
-3. **Stop mule accounts at onboarding.** Liveness, a face match and a government-source check make it harder to open accounts in other people's names. See [stolen ID documents](https://idmetagroup.com/stolen-id-documents-data-breach).
-4. **Use phone and email risk signals.** Check how established a phone number or email address is before trusting it for recovery or alerts.
-5. **Monitor transactions.** Rapid movement of funds, new payees and unusual patterns are often the first sign that an account has changed hands.
-6. **Make the evidence auditable.** Record what was checked and why a step was allowed or blocked. Under AFASA, institutions that can't show they met their obligations may bear the loss.
+1. **Take down the phishing infrastructure.** Lookalike login pages and fake apps are registered in bulk and rotated quickly. Finding and removing them early, then stepping up checks on any customer whose details were captured, cuts losses before accounts are drained. See [Fraudphishing](https://idmetagroup.com/fraudphishing).
+2. **Re-verify at high-risk moments.** When a new device is enrolled, a phone number or email changes, a password is reset or a new payee receives a large first payment, ask for a live selfie and match it to the customer's ID. A stolen code or a swapped SIM can't pass that.
+3. **Apply a cooling-off period.** Hold high-value activity for a short time after a new device or contact detail is added, and tell the customer through their existing channel.
+4. **Stop mule accounts at onboarding.** Liveness, a face match and a government-source check make it harder to open accounts in other people's names. See [stolen ID documents](https://idmetagroup.com/stolen-id-documents-data-breach).
+5. **Use phone and email risk signals.** Check how established a phone number or email address is before trusting it for recovery or alerts.
+6. **Monitor transactions.** Rapid movement of funds, new payees and unusual patterns are often the first sign that an account has changed hands.
+7. **Make the evidence auditable.** Record what was checked and why a step was allowed or blocked. Under AFASA, institutions that can't show they met their obligations may bear the loss.
 
 ## How IDmeta helps
 
 IDmeta is among the providers with accredited or authorised access to government verification services across markets including Australia, Indonesia and the Philippines.
 
-- **Fraudphishing:** IDmeta's anti-phishing fraud detection.
+- **Fraudphishing:** Finds and takes down the phishing pages, fake apps and scam ads used to steal logins, and flags the accounts exposed. [How Fraudphishing works](https://idmetagroup.com/fraudphishing).
 - **Biometric re-verification:** Passive liveness and selfie-to-ID face match, which can be added to any step of a Trust Flow and called by API.
 - **Phone and email risk:** Signals on the phone number and email address a customer gives you.
 - **Government-source validation:** PhilSys, NBI, PRC, TIN and LTO in the Philippines; Dukcapil NIK in Indonesia; DVS via IDmatch in Australia.
@@ -107,9 +108,9 @@ A takeover usually needs to add a device, change a phone number or make a large 
 
 ## Related guides
 
+- [Fraudphishing](https://idmetagroup.com/fraudphishing.md)
 - [Deepfake attacks on eKYC](https://idmetagroup.com/deepfake-kyc-attacks.md)
 - [Stolen ID documents](https://idmetagroup.com/stolen-id-documents-data-breach.md)
-- [eKYC Philippines](https://idmetagroup.com/ekyc-philippines.md)
 - [IDmeta KYT](https://idmetagroup.com/kyt)
 
 Contact: verify@idmetagroup.com · https://idmetagroup.com/contact
