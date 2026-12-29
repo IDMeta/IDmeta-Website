@@ -18,6 +18,7 @@
     ]],
     ['Resources', [
       ['/apac-identity-verification-guide', '', 'APAC Buyer\'s Guide'],
+      ['/id/ekyc-indonesia', 'id', 'Bahasa Indonesia'],
       ['/deepfake-kyc-attacks', '', 'Deepfake Attacks on eKYC'],
       ['/stolen-id-documents-data-breach', '', 'Stolen ID Documents'],
       ['/account-takeover-sim-swap-fraud', '', 'Account Takeover & SIM Swaps'],
@@ -158,6 +159,7 @@
           <a href="/deepfake-kyc-attacks">Deepfake attacks on eKYC</a>
           <a href="/stolen-id-documents-data-breach">Stolen ID documents</a>
           <a href="/account-takeover-sim-swap-fraud">Account takeover &amp; SIM swaps</a>
+          <a href="/id/ekyc-indonesia" lang="id">Bahasa Indonesia</a>
           <a href="https://docs.idmetagroup.com/integration-overview" target="_blank" rel="noopener noreferrer">Integration</a>
           <a href="https://docs.idmetagroup.com/resources/data-handling-privacy" target="_blank" rel="noopener noreferrer">Data Handling &amp; Privacy</a>
           <a href="https://docs.idmetagroup.com/account/overview" target="_blank" rel="noopener noreferrer">Accounts</a>

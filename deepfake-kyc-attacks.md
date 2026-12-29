@@ -1,105 +1,112 @@
-# Deepfake attacks on eKYC: how they work and how to stop them
+# Deepfake attacks on eKYC: how they work, and how to stop them
 
 Canonical page: https://idmetagroup.com/deepfake-kyc-attacks  
+Bahasa Indonesia version: https://idmetagroup.com/id/serangan-deepfake-ekyc  
 Publisher: IDmeta (IDmeta Pty Ltd, Melbourne, Australia)  
-Published: 2026-12-29
+Updated: 2026-12-29
 
-A plain-English guide for compliance, fraud and product teams in Australia and Southeast Asia: the three ways fraudsters use AI to get past remote onboarding, what the testing standards do and don't cover, and the controls that hold up.
+A face on a screen used to be good evidence. Not any more. Here's how fraudsters use AI to get past remote onboarding, what the testing standards really cover, and which checks still hold.
 
 ## The short answer
 
-Fraudsters use generative AI to beat remote identity checks in three ways: showing a fake face or document to the camera (a **presentation attack**), feeding synthetic video straight into the app so the camera never sees a real person (an **injection attack**), and submitting **AI-forged identity documents**. In November 2024 the US Treasury's FinCEN warned financial institutions about a rise in suspicious-activity reports describing deepfake media used to get around identity verification. No single check stops all three. What holds up is layers: document forensics, passive liveness that has been independently tested, injection-attack detection, a face match, and a check against the issuing government's records where one exists.
+Fraudsters use AI in three ways to beat remote identity checks. They hold something fake up to the camera (a **presentation attack**). They feed a synthetic video straight into the app so the camera never sees a real person (an **injection attack**). Or they submit an **AI-made fake ID**. In November 2024 the US Treasury's FinCEN warned banks it was seeing more suspicious activity reports describing exactly this. No single check stops all three. What works is layers: document forensics, independently tested liveness, injection detection, a face match, and a check against government records, such as Dukcapil or the DVS, where it's available.
 
-## Three ways AI is used to beat eKYC
+At a glance:
+- Attack routes: Presentation, Injection, Fake ID
+- Liveness standard: ISO/IEC 30107-3
+- Injection standard: CEN/TS 18099 (Nov 2024)
+- Regulator warning: FinCEN FIN-2024-Alert004
 
-This guide describes each attack at the level you need to judge a defence. It does not explain how to carry one out.
+## Three ways AI gets used against eKYC
+
+We explain each one only as far as you need to judge your defences, not how to do it.
 
 ### 01 · Presentation attacks
 
-Something fake is shown to the real camera: a printed photo, a video replayed on another screen, or a mask. Liveness detection is designed to catch these, and ISO/IEC 30107-3 is the standard used to test it.
+Something fake is shown to a real camera: a printed photo, a video playing on another screen, a mask. Liveness detection exists to catch this, and [ISO/IEC 30107-3](https://www.iso.org/standard/79520.html) is how it gets tested.
 
-*What stops it:* Passive liveness that confirms a live person is in front of the camera, tested by an independent lab.
+*What stops it:* Passive liveness that confirms a living person is in front of the camera, tested by an independent lab.
 
 ### 02 · Injection attacks
 
-The camera is bypassed. Pre-recorded or AI-generated video is fed into the app or browser as if it came from the camera, for example through virtual-camera software, a device emulator or a tampered app. Because the picture can be flawless, checks that only look at the face can miss it.
+Here the camera is skipped entirely. A recorded or AI-generated video is slipped into the app or browser as if it came from the camera, often through virtual-camera software, an emulator or a tampered app. Because the picture can be flawless, a check that only looks at the face can be fooled.
 
-*What stops it:* Signals from the device and session showing the feed is not coming from a genuine camera.
+*What stops it:* Device and session signals that show the video didn't come from a real camera.
 
-### 03 · AI-forged documents
+### 03 · AI-made fake IDs
 
-Generative AI makes it cheap to alter a real ID or produce a convincing fake. [FinCEN](https://www.fincen.gov/sites/default/files/shared/FinCEN-Alert-DeepFakes-Alert508FINAL.pdf) reports that the deepfake schemes it sees often involve criminals altering or creating fraudulent identity documents.
+Generative AI makes it cheap to edit a real ID or invent a convincing one. [FinCEN](https://www.fincen.gov/sites/default/files/shared/FinCEN-Alert-DeepFakes-Alert508FINAL.pdf) says the deepfake schemes it sees often involve altered or made-up identity documents.
 
-*What stops it:* Document forensics, plus a check of the details against the issuing government's records.
+*What stops it:* Document forensics, plus checking the details against the issuer's own records.
 
-## What the testing standards cover
+## What the testing standards actually cover
 
-When a vendor says its liveness is “certified”, ask which standard, which lab, which level and when. Two documents matter.
+When a vendor says its liveness is “certified”, it's fair to ask: certified against what, by which lab, at what level, and when? Two documents matter.
 
 ### ISO/IEC 30107-3:2023 (Presentation attacks)
 
-The international standard for testing and reporting on biometric presentation attack detection.
+The international standard for testing and reporting biometric presentation attack detection.
 
-- **What it covers:** Principles and methods for assessing presentation attack detection, how results are reported, and a classification of known attack types ([ISO](https://www.iso.org/standard/79520.html)).
-- **Its limit:** The attacks it considers take place at the capture device during presentation; anything else is out of scope ([IEC](https://webstore.iec.ch/publication/81714)).
-- **How it's tested:** Labs such as iBeta test to it at graded levels. iBeta added a Level 3 for face biometrics in 2025 to cover more sophisticated, targeted attacks ([Biometric Update](https://www.biometricupdate.com/202506/ibetas-biometric-presentation-attack-detection-testing-levels-up)).
+- **What it covers:** How to assess presentation attack detection, how to report the results, and how known attack types are classified ([ISO](https://www.iso.org/standard/79520.html)).
+- **Where it stops:** It looks at attacks on the capture device during the presentation. Other attacks are out of scope ([IEC](https://webstore.iec.ch/publication/81714)).
+- **How labs use it:** Labs such as iBeta test in levels. In 2025 iBeta added a Level 3 for face biometrics, aimed at more sophisticated, targeted attacks ([Biometric Update](https://www.biometricupdate.com/202506/ibetas-biometric-presentation-attack-detection-testing-levels-up)).
 
 ### CEN/TS 18099:2024 (Injection attacks)
 
-A European technical specification for biometric data injection attack detection.
+A European technical specification for detecting injection attacks on biometric data.
 
-- **What it covers:** Definitions and use cases for injection attacks, the instruments used, and how to build a test plan for an injection-attack detection system ([EVS](https://www.evs.ee/en/cen-ts-18099-2024)).
-- **Status:** Approved by CEN on 13 October 2024 for provisional application and published in November 2024 ([specification text](https://normy.normoff.gov.sk/norma/139936/nahlad)). Its editor describes it as the basis for a future ISO/IEC 25456 ([NIST IFPC 2025](https://pages.nist.gov/ifpc/2025/presentations/09.pdf)).
-- **Example defences it describes:** Camera anti-tampering, session metadata analysis, code obfuscation, runtime application self-protection and mobile-device emulator detection ([NIST IFPC 2025](https://pages.nist.gov/ifpc/2025/presentations/09.pdf)).
+- **What it covers:** What injection attacks are, the tools used, and how to build a test plan for detecting them ([EVS](https://www.evs.ee/en/cen-ts-18099-2024)).
+- **Status:** Approved by CEN on 13 October 2024 for provisional use and published in November 2024 ([specification text](https://normy.normoff.gov.sk/norma/139936/nahlad)). Its editor describes it as the basis for a future ISO/IEC 25456 ([NIST IFPC 2025](https://pages.nist.gov/ifpc/2025/presentations/09.pdf)).
+- **Typical defences:** Camera anti-tamper, session metadata analysis, code obfuscation, runtime app protection and emulator detection ([NIST IFPC 2025](https://pages.nist.gov/ifpc/2025/presentations/09.pdf)).
 
-**The takeaway:** a presentation-attack test result on its own doesn't show that a system resists injection attacks. Ask for evidence on both.
+**In short:** a pass on presentation-attack testing tells you nothing about injection attacks. Ask for evidence on both.
 
-## What regulators and police are reporting
+## This isn't hypothetical any more
 
-Deepfakes have moved from demonstration to casework.
+Regulators and police are now describing real cases.
 
-### Nov 2024 · FinCEN alert to US financial institutions
+### Nov 2024 · FinCEN warns US banks
 
-FinCEN issued [FIN-2024-Alert004](https://www.fincen.gov/sites/default/files/shared/FinCEN-Alert-DeepFakes-Alert508FINAL.pdf) after a rise in suspicious-activity reports describing deepfake media. The reports show fraudsters using GenAI to open accounts and then funnel money through them in check fraud, credit card fraud, authorised push payment fraud and loan fraud ([summary](https://www.consumerfinancemonitor.com/2024/11/20/fincen-alert-fraud-schemes-using-generative-artificial-intelligence-to-circumvent-financial-institutions-identity-verification-authentication-and-due-diligence-controls/)).
+FinCEN issued [FIN-2024-Alert004](https://www.fincen.gov/sites/default/files/shared/FinCEN-Alert-DeepFakes-Alert508FINAL.pdf) after a rise in suspicious activity reports describing deepfake media. The reports show criminals using generative AI to open accounts and then move money through them ([summary](https://www.consumerfinancemonitor.com/2024/11/20/fincen-alert-fraud-schemes-using-generative-artificial-intelligence-to-circumvent-financial-institutions-identity-verification-authentication-and-due-diligence-controls/)).
 
-### Feb 2024 · HK$200 million deepfake video call
+### Feb 2024 · A HK$200 million video call
 
-Hong Kong police reported that an employee of a multinational, later confirmed as Arup, made 15 transfers totalling HK$200 million after a video conference in which the “CFO” and colleagues were all deepfakes ([SCMP](https://scmp.com/news/hong-kong/law-and-crime/article/3263151/uk-multinational-arup-confirmed-victim-hk200-million-deepfake-scam-used-digital-version-cfo-dupe)). It was not an eKYC case, but it shows a live face on video can no longer be taken at face value.
+Hong Kong police reported that an employee at a multinational, later confirmed as Arup, made 15 transfers totalling HK$200 million after a video meeting in which the “CFO” and colleagues were all deepfakes ([SCMP](https://scmp.com/news/hong-kong/law-and-crime/article/3263151/uk-multinational-arup-confirmed-victim-hk200-million-deepfake-scam-used-digital-version-cfo-dupe)). It wasn't an eKYC case, but it shows a face on video can no longer be taken at face value.
 
-### Apr 2024 · Liveness is a required module in Malaysia
+### Apr 2024 · Malaysia makes liveness a required module
 
-Bank Negara Malaysia's revised e-KYC Policy Document requires liveness detection as one of three modules, alongside document verification and biometric matching, and cites ISO/IEC 30107-3 for assessing it. See our [BNM e-KYC guide](https://idmetagroup.com/ekyc-malaysia).
+Bank Negara Malaysia's revised e-KYC Policy Document lists liveness detection as one of three required modules and points to ISO/IEC 30107-3 for assessing it. See our [BNM e-KYC guide](https://idmetagroup.com/ekyc-malaysia).
 
-## Controls that hold up against deepfakes
+## The checks that still hold up
 
-Each layer catches what the one before it can miss.
+Each layer catches what could slip past the one before.
 
-1. **Check the document itself.** Look for tampering and forgery, template and font inconsistencies, expiry and MRZ errors, not just whether a photo is present.
-2. **Confirm the details with the issuer.** Where a government source exists (DVS in Australia, PhilSys and other registries in the Philippines, Dukcapil in Indonesia), a forged document with made-up details fails. One carrying real stolen details can pass, which is why the face checks below still matter. See [stolen ID documents](https://idmetagroup.com/stolen-id-documents-data-breach).
-3. **Use passive liveness with test evidence.** Ask for the lab, the standard, the level and the date of the most recent test.
-4. **Detect injection, not just spoofing.** Use device and session signals that show whether the video really came from a camera.
-5. **Match the selfie to the ID photo.** Liveness proves a live person is present; the face match proves it's the person on the document.
-6. **Keep watching after onboarding.** AML screening, transaction monitoring and checks for the same face appearing under several identities catch what slips through.
-7. **Give reviewers the evidence.** Route edge cases to a person, with the signals that triggered the review.
+1. **Look hard at the document.** Check for edits and forgery, template and font mismatches, and expiry problems, not just whether there's a photo.
+2. **Ask the issuer.** Checking details against the issuing agency's records (the DVS in Australia, PhilSys in the Philippines, Dukcapil in Indonesia where authorised) means an AI-invented ID with made-up details fails. Stolen real details can still pass, which is why the face checks below matter. See [stolen ID documents](https://idmetagroup.com/stolen-id-documents-data-breach).
+3. **Use passive liveness with test evidence.** Ask for the lab, the standard, the level and the date of the last test.
+4. **Detect injection, not just spoofing.** Use device and session signals that tell you whether the video really came from a camera.
+5. **Match the selfie to the ID photo.** Liveness proves someone real is there. The face match proves it's the person on the document.
+6. **Keep watching after onboarding.** AML screening, transaction monitoring and spotting the same face under different names catch what got through.
+7. **Give reviewers the full picture.** Send borderline cases to a person, along with the signals that flagged them.
 
 ## Questions to ask an eKYC vendor about deepfakes
 
-- Has your presentation attack detection been tested to ISO/IEC 30107-3? By which lab, at what level, and when?
+- Has your presentation attack detection been tested against ISO/IEC 30107-3? Which lab, what level, and when?
 - How do you detect injection attacks such as virtual cameras and emulators? Has that been tested, for example against CEN/TS 18099?
-- Which document forensics do you run, and can you check the details against the issuing government's records in each market we operate in?
-- What do you return when a check fails: a reason we can act on and audit, or just a score?
-- How do you update defences as new deepfake tools appear, and how will we be told?
+- What document forensics do you run, and can you check data against government records in each of our markets?
+- When a check fails, what do we get back: a reason we can act on and audit, or just a score?
+- How do you keep up as new deepfake tools appear, and how will you tell us?
 - Where is biometric data processed and stored, and for how long?
 
 ## How IDmeta helps
 
-IDmeta is among the providers with accredited or authorised access to government verification services across markets including Australia, Indonesia and the Philippines.
+IDmeta is among the providers with accredited or authorised access to government verification services across markets including Australia, Indonesia and the Philippines, and runs these checks in one configurable Trust Flow by API, SDK or no-code Direct Link.
 
-- **Document verification:** OCR, tampering and forgery detection, expiry and MRZ checks.
-- **Biometrics:** Passive liveness with deepfake and injection-attack signals, and selfie-to-ID face match.
-- **Government-source validation:** PhilSys, NBI, PRC, TIN and LTO in the Philippines; Dukcapil NIK in Indonesia; DVS via IDmatch in Australia.
+- **Document verification:** OCR, tamper and forgery detection, expiry and MRZ checks.
+- **Biometrics:** Passive liveness with deepfake and injection-attack signals, plus selfie-to-ID face match.
+- **Government-source checks:** PhilSys and other registries in the Philippines; Dukcapil in Indonesia where authorised; the DVS in Australia.
 - **AML screening:** AML, PEP and sanctions screening with ongoing monitoring.
-- **Transaction monitoring:** [IDmeta KYT](https://idmetagroup.com/kyt) for activity after onboarding.
+- **Transaction monitoring:** [IDmeta KYT](https://idmetagroup.com/kyt) for what happens after onboarding.
 
 Status:
 - Certified: ISO/IEC 27001
@@ -107,34 +114,34 @@ Status:
 
 ## Frequently asked questions
 
-### What is a deepfake KYC attack?
+### What is a deepfake attack on KYC?
 
-It is an attempt to pass remote identity verification using AI-generated or AI-altered media: a synthetic face or video in place of the real customer, or a forged identity document. The goal is usually to open an account in someone else's name or a made-up name, then use it for fraud or to move money.
+It's an attempt to get through remote identity checks using AI-made or AI-edited media: a synthetic face or video in place of the real customer, or a fake ID. The aim is usually to open an account in someone else's name, or an invented one, and use it for fraud or to move money.
 
-### What is the difference between a presentation attack and an injection attack?
+### What's the difference between a presentation attack and an injection attack?
 
-A presentation attack shows something fake to the real camera, such as a printed photo, a screen replay or a mask. An injection attack bypasses the camera and feeds synthetic or pre-recorded video into the app as if it were the camera feed. They need different defences.
+A presentation attack shows something fake to a real camera, such as a printed photo, a video on a screen or a mask. An injection attack bypasses the camera and feeds synthetic or recorded video into the app as if it came from the camera. They need different defences.
 
 ### Does ISO/IEC 30107-3 certification cover injection attacks?
 
-No. ISO/IEC 30107-3 covers attacks at the capture device during presentation, and other attacks are outside its scope. CEN/TS 18099, published in November 2024, addresses biometric data injection attack detection.
+No. ISO/IEC 30107-3 covers attacks on the capture device during presentation; other attacks are out of scope. CEN/TS 18099, published in November 2024, deals with injection attacks on biometric data.
 
 ### Is liveness detection enough on its own?
 
-No. Liveness shows a live person is in front of a genuine camera. You also need injection-attack detection, document forensics, a face match to the ID, and, where possible, a check against government records.
+No. Liveness shows a living person is in front of a real camera. You also need injection detection, document forensics, a face match to the ID and, where you can, a check against government records.
 
 ### Can a government database check stop deepfakes?
 
-Partly. A check against the issuing government's records stops forged documents with invented details. It cannot tell whether the person presenting real, stolen details is their owner, so it must be paired with liveness and a face match.
+Partly. A check against the issuer's records stops fake IDs with invented details. It can't tell you that the person using stolen real details is their owner, so pair it with liveness and a face match.
 
-### Is IDmeta's liveness iBeta certified?
+### Is IDmeta's liveness iBeta-certified?
 
-Not yet. IDmeta is ISO/IEC 27001 certified, and its iBeta ISO/IEC 30107-3 presentation attack detection certification is in progress and not yet issued. We will publish the result when it is.
+Not yet. IDmeta is ISO/IEC 27001 certified, and its iBeta ISO/IEC 30107-3 presentation attack detection certification is in progress and not yet issued. We'll publish the result when it is.
 
 ## Sources
 
 1. [FinCEN, Alert on Fraud Schemes Involving Deepfake Media Targeting Financial Institutions, FIN-2024-Alert004, 13 November 2024](https://www.fincen.gov/sites/default/files/shared/FinCEN-Alert-DeepFakes-Alert508FINAL.pdf)
-2. [ISO, ISO/IEC 30107-3:2023 Biometric presentation attack detection — Part 3: Testing and reporting](https://www.iso.org/standard/79520.html)
+2. [ISO, ISO/IEC 30107-3:2023 Biometric presentation attack detection, Part 3: Testing and reporting](https://www.iso.org/standard/79520.html)
 3. [EVS, CEN/TS 18099:2024 Biometric data injection attack detection](https://www.evs.ee/en/cen-ts-18099-2024)
 4. [NIST IFPC 2025, presentation on CEN/TS 18099 and ISO/IEC 25456](https://pages.nist.gov/ifpc/2025/presentations/09.pdf)
 5. [Biometric Update, iBeta's biometric presentation attack detection testing levels up, June 2025](https://www.biometricupdate.com/202506/ibetas-biometric-presentation-attack-detection-testing-levels-up)
@@ -145,7 +152,7 @@ Not yet. IDmeta is ISO/IEC 27001 certified, and its iBeta ISO/IEC 30107-3 presen
 
 - [Stolen ID documents](https://idmetagroup.com/stolen-id-documents-data-breach.md)
 - [Account takeover](https://idmetagroup.com/account-takeover-sim-swap-fraud.md)
-- [eKYC Malaysia](https://idmetagroup.com/ekyc-malaysia.md)
-- [Buyer's guide](https://idmetagroup.com/apac-identity-verification-guide.md)
+- [Fraudphishing](https://idmetagroup.com/fraudphishing.md)
+- [APAC buyer's guide](https://idmetagroup.com/apac-identity-verification-guide.md)
 
 Contact: verify@idmetagroup.com · https://idmetagroup.com/contact

@@ -81,6 +81,7 @@ export default async function handler(request) {
   const phone = String(body.phone || '').trim();
   const message = String(body.message || '').trim();
   const turnstileToken = String(body.turnstileToken || '').trim();
+  const source = String(body.source || '').trim().replace(/[^a-z0-9/_-]/gi, '').slice(0, 40);
 
   if (!name || !company || !email || !phone) return json({ error: 'Missing required fields.' }, 400);
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return json({ error: 'Invalid email address.' }, 400);
@@ -88,10 +89,10 @@ export default async function handler(request) {
   if (!await verifyTurnstile(turnstileToken, ip)) return json({ error: 'Verification failed. Please try again.' }, 403);
 
   const text = [
-    `Name: ${name}`, `Company: ${company}`, `Email: ${email}`, phone ? `Phone: ${phone}` : '', '',
+    `Name: ${name}`, `Company: ${company}`, `Email: ${email}`, phone ? `Phone: ${phone}` : '', source ? `Source: ${source}` : '', '',
     'Message:', message || '(no message provided)',
   ].filter(Boolean).join('\n');
-  const html = `<p><strong>Name:</strong> ${escapeHtml(name)}</p><p><strong>Company:</strong> ${escapeHtml(company)}</p><p><strong>Email:</strong> ${escapeHtml(email)}</p>${phone ? `<p><strong>Phone:</strong> ${escapeHtml(phone)}</p>` : ''}<p><strong>Message:</strong><br>${escapeHtml(message || '(no message provided)').replace(/\n/g, '<br>')}</p>`;
+  const html = `<p><strong>Name:</strong> ${escapeHtml(name)}</p><p><strong>Company:</strong> ${escapeHtml(company)}</p><p><strong>Email:</strong> ${escapeHtml(email)}</p>${phone ? `<p><strong>Phone:</strong> ${escapeHtml(phone)}</p>` : ''}${source ? `<p><strong>Source:</strong> ${escapeHtml(source)}</p>` : ''}<p><strong>Message:</strong><br>${escapeHtml(message || '(no message provided)').replace(/\n/g, '<br>')}</p>`;
 
   try {
     const emailResponse = await fetch('https://api.resend.com/emails', {
@@ -102,7 +103,7 @@ export default async function handler(request) {
       },
       body: JSON.stringify({
         from: contactFrom, to: contactTo, reply_to: email,
-        subject: 'New Website Contact Form Submission', text, html,
+        subject: source ? `New Website Contact Form Submission [${source}]` : 'New Website Contact Form Submission', text, html,
       }),
     });
     if (!emailResponse.ok) {
