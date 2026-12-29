@@ -12,8 +12,8 @@
 </script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Fraudphishing: Phishing, Scam and Impersonation Takedown for APAC | IDmeta</title>
-<meta name="description" content="Fraudphishing finds and takes down phishing sites, lookalike domains, fake apps, scam ads and impersonating accounts targeting your customers across Australia and Southeast Asia.">
+<title>Fraudphishing: Phishing, Fake App and Scam Ad Takedown | IDmeta</title>
+<meta name="description" content="Fraudphishing finds and takes down phishing sites, lookalike domains, fake apps, scam ads and impersonation accounts targeting your customers, and links what it finds to identity checks.">
 <link rel="canonical" href="https://idmetagroup.com/fraudphishing">
 <link rel="alternate" hreflang="en" href="https://idmetagroup.com/fraudphishing">
 <link rel="alternate" hreflang="id" href="https://idmetagroup.com/id/fraudphishing">
@@ -22,24 +22,23 @@
 <meta property="og:site_name" content="IDmeta">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://idmetagroup.com/fraudphishing">
-<meta property="og:title" content="Fraudphishing: Phishing, Scam and Impersonation Takedown for APAC | IDmeta">
-<meta property="og:description" content="Fraudphishing finds and takes down phishing sites, lookalike domains, fake apps, scam ads and impersonating accounts targeting your customers across Australia and Southeast Asia.">
+<meta property="og:title" content="Fraudphishing: Phishing, Fake App and Scam Ad Takedown | IDmeta">
+<meta property="og:description" content="Fraudphishing finds and takes down phishing sites, lookalike domains, fake apps, scam ads and impersonation accounts targeting your customers, and links what it finds to identity checks.">
 <meta property="og:image" content="https://idmetagroup.com/brand_assets/forensic/og-fraudphishing.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="A radar sweep over thousands of domains, with lookalikes marked and crossed out.">
 <meta property="og:locale" content="en_AU">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Fraudphishing: Phishing, Scam and Impersonation Takedown for APAC | IDmeta">
-<meta name="twitter:description" content="Fraudphishing finds and takes down phishing sites, lookalike domains, fake apps, scam ads and impersonating accounts targeting your customers across Australia and Southeast Asia.">
+<meta name="twitter:title" content="Fraudphishing: Phishing, Fake App and Scam Ad Takedown | IDmeta">
+<meta name="twitter:description" content="Fraudphishing finds and takes down phishing sites, lookalike domains, fake apps, scam ads and impersonation accounts targeting your customers, and links what it finds to identity checks.">
 <meta name="twitter:image" content="https://idmetagroup.com/brand_assets/forensic/og-fraudphishing.jpg">
 <link rel="alternate" type="text/markdown" href="/fraudphishing.md">
 <link rel="icon" href="/favicon/favicon.ico" sizes="any">
 <link rel="icon" type="image/svg+xml" href="/favicon/favicon.svg">
 <link rel="apple-touch-icon" href="/favicon/apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" href="/fonts/URWGothic-Book.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/URWGothic-Demi.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" as="image" href="/brand_assets/forensic/hero-fraudphishing.jpg" imagesrcset="/brand_assets/forensic/hero-fraudphishing-1200.jpg 1200w, /brand_assets/forensic/hero-fraudphishing.jpg 2400w" imagesizes="100vw">
 <link rel="stylesheet" href="/styles.css">
 <link rel="stylesheet" href="/forensic.css">
@@ -53,13 +52,39 @@
    "@id": "https://idmetagroup.com/#organization",
    "name": "IDmeta",
    "legalName": "IDmeta Pty Ltd",
-   "url": "https://idmetagroup.com/"
+   "identifier": [
+    {
+     "@type": "PropertyValue",
+     "propertyID": "ABN",
+     "value": "60 656 509 992"
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "ACN",
+     "value": "656 509 992"
+    }
+   ],
+   "alternateName": [
+    "IDmeta Group",
+    "IDMETA"
+   ],
+   "url": "https://idmetagroup.com/",
+   "logo": {
+    "@type": "ImageObject",
+    "url": "https://idmetagroup.com/brand_assets/primary-logo.png"
+   },
+   "email": "verify@idmetagroup.com",
+   "sameAs": [
+    "https://www.linkedin.com/company/idmeta-group",
+    "https://www.wikidata.org/wiki/Q142568099",
+    "https://docs.idmetagroup.com"
+   ]
   },
   {
    "@type": "Article",
    "@id": "https://idmetagroup.com/fraudphishing#article",
-   "headline": "Fraudphishing: phishing and scam takedown for Australia and Southeast Asia",
-   "description": "Fraudphishing finds and takes down phishing sites, lookalike domains, fake apps, scam ads and impersonating accounts targeting your customers across Australia and Southeast Asia.",
+   "headline": "Fraudphishing: find the scams using your name, and take them down",
+   "description": "Fraudphishing finds and takes down phishing sites, lookalike domains, fake apps, scam ads and impersonation accounts targeting your customers, and links what it finds to identity checks.",
    "datePublished": "2026-12-29",
    "dateModified": "2026-12-29",
    "inLanguage": "en",
@@ -72,23 +97,33 @@
    "publisher": {
     "@id": "https://idmetagroup.com/#organization"
    },
-   "image": "https://idmetagroup.com/brand_assets/forensic/og-fraudphishing.jpg"
+   "image": "https://idmetagroup.com/brand_assets/forensic/og-fraudphishing.jpg",
+   "workTranslation": {
+    "@id": "https://idmetagroup.com/id/fraudphishing#article"
+   }
   },
   {
    "@type": "WebPage",
    "@id": "https://idmetagroup.com/fraudphishing#webpage",
    "url": "https://idmetagroup.com/fraudphishing",
-   "name": "Fraudphishing: Phishing, Scam and Impersonation Takedown for APAC | IDmeta",
-   "description": "Fraudphishing finds and takes down phishing sites, lookalike domains, fake apps, scam ads and impersonating accounts targeting your customers across Australia and Southeast Asia.",
+   "name": "Fraudphishing: Phishing, Fake App and Scam Ad Takedown | IDmeta",
+   "description": "Fraudphishing finds and takes down phishing sites, lookalike domains, fake apps, scam ads and impersonation accounts targeting your customers, and links what it finds to identity checks.",
+   "inLanguage": "en",
    "isPartOf": {
     "@type": "WebSite",
-    "@id": "https://idmetagroup.com/#website"
+    "@id": "https://idmetagroup.com/#website",
+    "url": "https://idmetagroup.com/",
+    "name": "IDmeta"
    },
    "about": {
     "@id": "https://idmetagroup.com/#organization"
    },
    "publisher": {
     "@id": "https://idmetagroup.com/#organization"
+   },
+   "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "url": "https://idmetagroup.com/brand_assets/forensic/og-fraudphishing.jpg"
    },
    "breadcrumb": {
     "@id": "https://idmetagroup.com/fraudphishing#breadcrumb"
@@ -121,39 +156,39 @@
      "name": "What is digital risk protection?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Digital risk protection monitors the internet outside your own systems for threats that use your brand: phishing sites, lookalike domains, fake apps, impersonating social accounts, scam ads and leaked data. It then has them removed and keeps watching for their return."
+      "text": "It's watching the internet outside your own systems for threats that use your brand (phishing sites, lookalike domains, fake apps, impersonation accounts, scam ads and leaked data), then getting them taken down and keeping an eye out for their return."
      }
     },
     {
      "@type": "Question",
-     "name": "How does a phishing takedown work?",
+     "name": "How does phishing site takedown work?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Fraudphishing confirms the page is fake, builds an evidence package against your registered rights, and sends takedown requests to the hosting provider, domain registrar or platform involved, under your written authorisation. It then tracks the case until the content is gone and keeps monitoring it."
+      "text": "Fraudphishing confirms the page is fake, builds an evidence pack from your registered rights, and sends a takedown request to the host, registrar or platform under your written authorisation. The case is tracked until the content is gone and monitored afterwards."
      }
     },
     {
      "@type": "Question",
-     "name": "Do I need to authorise IDmeta to act for my brand?",
+     "name": "Do I need to authorise IDmeta?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Yes. Takedowns are made on your behalf, so each engagement starts with a letter of authorisation and evidence of your rights, such as trademarks, official domains and official accounts."
+      "text": "Yes. Takedowns are filed on your behalf, so each engagement starts with a letter of authorisation and proof of your rights, such as trademarks, official domains and official accounts."
      }
     },
     {
      "@type": "Question",
-     "name": "Does Fraudphishing find fake mobile apps?",
+     "name": "Does Fraudphishing find fake apps?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Yes. It scans official and third-party app stores, and links shared on social and messaging channels, for apps that copy your name or logo, compares them with your official app, and requests their removal."
+      "text": "Yes. Official and third-party app stores, plus links shared on social and messaging apps, are scanned for apps using your name or logo, compared with your official app and submitted for takedown."
      }
     },
     {
      "@type": "Question",
-     "name": "Does it cover Southeast Asian languages and platforms?",
+     "name": "Which markets and languages does it cover?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Yes. Detection and analyst review are configured per market, in English, Bahasa Indonesia, Bahasa Malaysia, Filipino and Chinese, so scam wording is caught as well as lookalike domains."
+      "text": "Australia, Singapore, Malaysia, the Philippines and Indonesia. Detection and analyst review are set up per market, in English, Bahasa Indonesia, Bahasa Melayu, Filipino and Chinese, so scam wording gets caught as well as lookalike domains."
      }
     },
     {
@@ -161,7 +196,7 @@
      "name": "How does Fraudphishing connect to identity verification?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "When Fraudphishing finds a signal that affects a specific customer or applicant, such as their details on a phishing page or a link to a mule account, the IDmeta platform can run a step-up Trust Flow with document, liveness, face match and government-source checks where available. Integration is configured per customer and market."
+      "text": "When it finds a signal that affects a particular customer or applicant, such as their details on a phishing site or a link to a mule account, the IDmeta platform can run an extra Trust Flow with document checks, liveness, face match and government sources where available. The integration is configured per customer and market."
      }
     }
    ]
@@ -178,10 +213,10 @@
   <img class="fx-hero-art" src="/brand_assets/forensic/hero-fraudphishing.jpg" srcset="/brand_assets/forensic/hero-fraudphishing-1200.jpg 1200w, /brand_assets/forensic/hero-fraudphishing.jpg 2400w" sizes="100vw" width="2400" height="1100" alt="A radar sweep over thousands of domains, with lookalikes marked and crossed out." fetchpriority="high">
   <div class="fx-hero-body"><div class="fx-wrap"><div class="fx-hero-col">
     <span class="fx-plate-no">Plate 04 · Pursuit</span>
-    <h1><em>Fraudphishing</em>: phishing and scam takedown for Australia and Southeast Asia</h1>
-    <p>IDmeta&#x27;s digital risk protection service. Fraudphishing watches for the phishing pages, fake apps, scam ads and impersonating accounts that target your customers, has them taken down, and connects what it finds to identity checks inside the IDmeta platform.</p>
+    <h1><em>Fraudphishing</em>: find the scams using your name, and take them down</h1>
+    <p>Somewhere right now there&#x27;s probably a fake login page, app or ad wearing your brand. Fraudphishing finds them, gets them taken down, keeps watching, and tells your identity checks which customers may have been caught.</p>
     <div class="fx-ctas"><a class="fx-btn fx-btn--solid" href="/contact">Book a demo <span aria-hidden="true">→</span></a><a class="fx-btn fx-btn--line" href="https://docs.idmetagroup.com">Developer docs</a></div>
-    <span class="fx-meta">Published 29 December 2026 · IDmeta</span>
+    <span class="fx-meta">Updated 29 December 2026 · IDmeta · <a href="/id/fraudphishing" hreflang="id" lang="id">Baca dalam Bahasa Indonesia</a></span>
   </div></div></div>
 </header>
 
@@ -192,8 +227,8 @@
     <div>
       <h2 class="fx-h2" id="short-answer">The short answer</h2>
       <div class="fx-answer">
-        <p class="fx-lede">Fraudphishing is IDmeta's digital risk protection service. It monitors the web, app stores, social media and search for <b>phishing pages, lookalike domains, fake apps, scam ads</b> and accounts impersonating your brand or your executives. Each finding is confirmed with visual matching and analyst review, then taken down through the hosts, registrars and platforms involved, under your written authorisation. It keeps watching in case the same scam comes back. Because it sits alongside IDmeta's identity platform, an external signal, such as a customer's details turning up on a phishing page, can lead to a step-up identity check before that account is used.</p>
-        <aside class="fx-glance" aria-label="At a glance"><p class="fx-glance-k"><span>At a glance</span><span>Plate 04</span></p><dl><div><dt>Service</dt><dd>Managed, 24/7 monitoring</dd></div><div><dt>Watches</dt><dd><span class="fx-chip">Web</span><span class="fx-chip">Apps</span><span class="fx-chip">Social</span><span class="fx-chip">Search</span></dd></div><div><dt>Markets</dt><dd>AU · SG · MY · PH · ID</dd></div><div><dt>Languages</dt><dd>English, Bahasa Indonesia, Bahasa Malaysia, Filipino, Chinese</dd></div></dl></aside>
+        <p class="fx-lede">Fraudphishing is IDmeta's digital risk protection service. It watches the web, app stores, social media and search engines for <b>phishing sites, lookalike domains, fake apps and scam ads</b>, and for accounts pretending to be your brand or your executives. Each find is confirmed by visual matching and an analyst, then taken down through the host, registrar or platform, under a written authorisation from you. Monitoring continues in case the same scam pops up again. Because it sits alongside IDmeta's identity platform, outside signals, such as a customer's details turning up on a phishing site, can trigger an extra identity check before that account is used.</p>
+        <aside class="fx-glance" aria-label="At a glance"><p class="fx-glance-k"><span>At a glance</span><span>Plate 04</span></p><dl><div><dt>Service</dt><dd>Managed, monitored 24/7</dd></div><div><dt>Watches</dt><dd><span class="fx-chip">Web</span><span class="fx-chip">Apps</span><span class="fx-chip">Social</span><span class="fx-chip">Search</span></dd></div><div><dt>Markets</dt><dd>AU · SG · MY · PH · ID</dd></div><div><dt>Languages</dt><dd>English, Bahasa Indonesia, Bahasa Melayu, Filipino, Chinese</dd></div></dl></aside>
       </div>
     </div>
   </div>
@@ -202,9 +237,9 @@
   <div class="fx-wrap fx-grid">
     <div class="fx-margin"><div class="fx-margin-in"><span class="fx-num"><sup>§</sup>01</span><span class="fx-k">Coverage</span></div></div>
     <div>
-      <h2 class="fx-h2" id="s1-title">What Fraudphishing protects against</h2>
-      <p class="fx-lead">Every digital channel your customers use to find you is a channel scammers can copy.</p>
-      <div class="fx-cards"><article class="fx-card"><div class="fx-tag"><span>01</span><i></i></div><h3>Phishing pages</h3><p>Fake login and payment pages that copy your site to capture usernames, passwords, one-time codes and card details.</p></article><article class="fx-card"><div class="fx-tag"><span>02</span><i></i></div><h3>Lookalike domains and brand abuse</h3><p>Domains and sites that borrow your name or logo, from counterfeit stores to fake investment platforms.</p></article><article class="fx-card"><div class="fx-tag"><span>03</span><i></i></div><h3>Fake and cloned apps</h3><p>Malicious or copied versions of your app on unofficial stores or shared as download links, built to steal data or credentials.</p></article><article class="fx-card"><div class="fx-tag"><span>04</span><i></i></div><h3>Social media and executive impersonation</h3><p>Fake support accounts and duplicate profiles of your executives, used to win trust and run scams.</p></article><article class="fx-card"><div class="fx-tag"><span>05</span><i></i></div><h3>Scam ads</h3><p>Ads on social, search and video platforms that use your brand, or well-known people and media brands, to promote fake opportunities.</p></article><article class="fx-card"><div class="fx-tag"><span>06</span><i></i></div><h3>Data leakage</h3><p>Exposed code, credentials and customer data online, found so it can be removed and the accounts affected protected.</p></article></div>
+      <h2 class="fx-h2" id="s1-title">What Fraudphishing protects</h2>
+      <p class="fx-lead">Every place your customers go to find you is a place someone can pretend to be you.</p>
+      <div class="fx-cards"><article class="fx-card"><div class="fx-tag"><span>01</span><i></i></div><h3>Phishing sites</h3><p>Fake login and payment pages that copy yours to steal usernames, passwords, OTPs and card details.</p></article><article class="fx-card"><div class="fx-tag"><span>02</span><i></i></div><h3>Lookalike domains and brand abuse</h3><p>Domains and sites using your name or logo, from fake shops to fake investment platforms.</p></article><article class="fx-card"><div class="fx-tag"><span>03</span><i></i></div><h3>Fake and cloned apps</h3><p>Malicious or copied versions of your app on unofficial stores or shared as download links, built to steal data or logins.</p></article><article class="fx-card"><div class="fx-tag"><span>04</span><i></i></div><h3>Fake social and executive accounts</h3><p>Bogus customer-service accounts and copies of your executives' profiles, used to build trust and then scam.</p></article><article class="fx-card"><div class="fx-tag"><span>05</span><i></i></div><h3>Scam ads</h3><p>Ads on social media, search and video platforms that use your brand, a celebrity or a news masthead to push fake opportunities.</p></article><article class="fx-card"><div class="fx-tag"><span>06</span><i></i></div><h3>Leaked data</h3><p>Code, credentials and customer data exposed online, found so it can be removed and the affected accounts protected.</p></article></div>
     </div>
   </div>
 </section>
@@ -212,9 +247,9 @@
   <div class="fx-wrap fx-grid">
     <div class="fx-margin"><div class="fx-margin-in"><span class="fx-num"><sup>§</sup>02</span><span class="fx-k">How it works</span></div></div>
     <div>
-      <h2 class="fx-h2" id="s2-title">From detection to takedown, then monitoring</h2>
-      <p class="fx-lead">Automated detection finds candidates; analysts confirm them; takedowns go through the right channel with evidence.</p>
-      <ol class="fx-steps"><li class="fx-step"><span class="fx-num">01</span><div><h3>Detect</h3><p>Newly registered domains are risk-scored, distributed crawlers screen the web, and search engines, app stores and social platforms are scanned for your brand and its lookalikes.</p></div></li><li class="fx-step"><span class="fx-num">02</span><div><h3>Verify</h3><p>Screenshots are compared with your genuine pages and assets using image recognition, alongside source code and domain registration data. An analyst signs off before any action.</p></div></li><li class="fx-step"><span class="fx-num">03</span><div><h3>Start from your rights</h3><p>Each case is checked against your trademarks, official domains, brand assets and official accounts, and you authorise IDmeta in writing to act on your behalf.</p></div></li><li class="fx-step"><span class="fx-num">04</span><div><h3>Remove</h3><p>Takedown requests go to hosting abuse desks, domain registrars, app stores, social and messaging platforms and search engines, with regional law enforcement or court orders where needed.</p></div></li><li class="fx-step"><span class="fx-num">05</span><div><h3>Monitor</h3><p>Removed sites, apps and accounts are watched in case they come back, and rotated domains are picked up again.</p></div></li><li class="fx-step"><span class="fx-num">06</span><div><h3>Report</h3><p>Every case is tracked in a ticket with timestamps and an evidence package, for your fraud, compliance and audit teams.</p></div></li></ol>
+      <h2 class="fx-h2" id="s2-title">From detection to takedown, and then watching</h2>
+      <p class="fx-lead">Automation finds candidates; analysts confirm them; takedowns go through the right channel with evidence attached.</p>
+      <ol class="fx-steps"><li class="fx-step"><span class="fx-num">01</span><div><h3>Detect</h3><p>Newly registered domains are risk-scored, distributed crawlers sweep the web, and search engines, app stores and social platforms are scanned for your brand and its imitations.</p></div></li><li class="fx-step"><span class="fx-num">02</span><div><h3>Verify</h3><p>Screenshots are compared with your real pages and assets using image recognition, along with source code and domain registration data. An analyst signs off before anything happens.</p></div></li><li class="fx-step"><span class="fx-num">03</span><div><h3>Start from your rights</h3><p>Each case is matched to your trademarks, official domains, brand assets and official accounts, and you give IDmeta written authorisation to act for you.</p></div></li><li class="fx-step"><span class="fx-num">04</span><div><h3>Take down</h3><p>Requests go to hosting providers, domain registrars, app stores, social and messaging platforms and search engines, backed by law enforcement or court orders where needed.</p></div></li><li class="fx-step"><span class="fx-num">05</span><div><h3>Keep watching</h3><p>Sites, apps and accounts that come down stay monitored, and replacement domains get caught too.</p></div></li><li class="fx-step"><span class="fx-num">06</span><div><h3>Report</h3><p>Every case is logged in a time-stamped ticket with an evidence pack, ready for your fraud, compliance and audit teams.</p></div></li></ol>
     </div>
   </div>
 </section>
@@ -223,8 +258,8 @@
     <div class="fx-margin"><div class="fx-margin-in"><span class="fx-num"><sup>§</sup>03</span><span class="fx-k">Services</span></div></div>
     <div>
       <h2 class="fx-h2" id="s3-title">Three ways to use Fraudphishing</h2>
-      <p class="fx-lead">Start with brand protection, and add the services that fit your fraud picture.</p>
-      <div class="fx-cards"><article class="fx-card fx-card--hi"><div class="fx-tag"><span>Core</span><i></i></div><h3>Fraudphishing Core</h3><p>Detection and removal of phishing, impersonation and brand abuse across web, social and mobile, with continuous monitoring.</p></article><article class="fx-card"><div class="fx-tag"><span>Check</span><i></i></div><h3>Fraudphishing Scam Check</h3><p>Lets people check a suspicious message or link, such as a text claiming to be from their bank, through an interactive assistant that explains the risk and what to do.</p></article><article class="fx-card"><div class="fx-tag"><span>Mules</span><i></i></div><h3>Fraudphishing Mule Intelligence</h3><p>Uncovers the accounts receiving money from scam campaigns, and the networks behind them, so you can act on the accounts that touch your institution.</p></article></div>
+      <p class="fx-lead">Start with brand protection, then add what fits your fraud patterns.</p>
+      <div class="fx-cards"><article class="fx-card fx-card--hi"><div class="fx-tag"><span>Core</span><i></i></div><h3>Fraudphishing Core</h3><p>Detection and takedown of phishing, impersonation and brand abuse across the web, social media and apps, with ongoing monitoring.</p></article><article class="fx-card"><div class="fx-tag"><span>Check</span><i></i></div><h3>Fraudphishing Scam Check</h3><p>Lets the public check a suspicious message or link, such as an SMS claiming to be from their bank, through an assistant that explains the risk and what to do.</p></article><article class="fx-card"><div class="fx-tag"><span>Mules</span><i></i></div><h3>Fraudphishing Mule Intelligence</h3><p>Uncovers the accounts that receive scam proceeds and the networks behind them, so you can act on accounts linked to your institution.</p></article></div>
     </div>
   </div>
 </section>
@@ -233,8 +268,8 @@
     <div class="fx-margin"><div class="fx-margin-in"><span class="fx-num"><sup>§</sup>04</span><span class="fx-k">Identity</span></div></div>
     <div>
       <h2 class="fx-h2" id="s4-title">Outside-in defence meets inside-out verification</h2>
-      <p class="fx-lead">Fraudphishing sees the scam from the outside. The IDmeta platform checks the person on the inside.</p>
-      <div class="fx-figs"><div class="fx-fig"><span class="fx-tag">fig. a · Outside-in</span><h3>Fraudphishing finds the signal</h3><p>A phishing page capturing your customers' logins, a credential dump, a fake app or a mule account.</p><dl><dt>Signals</dt><dd>Phishing and lookalike domains, fake apps and impersonation, leaked data and credentials, scam ads and mule intelligence.</dd></dl></div><div class="fx-fig fx-fig--hi"><span class="fx-tag">fig. b · Inside-out</span><h3>IDmeta checks the person</h3><p>The signal is matched to a customer, account or applicant, and a Trust Flow runs only where the risk calls for it.</p><dl><dt>Checks</dt><dd>Document check, liveness and face match, and a government-source check where available; AML screening and <a href="/kyt">transaction monitoring</a> for mule-linked accounts.</dd><dt>Outcome</dt><dd>Allow, reset, restrict or send to an analyst, with reason codes and a single audit trail.</dd></dl></div></div><p class="fx-quote"><strong>Good customers aren't slowed down:</strong> the extra check is triggered by evidence of exposure, not applied to everyone. Integration is configured per customer and market.</p>
+      <p class="fx-lead">Fraudphishing sees the scam from the outside. The IDmeta platform checks the person from the inside.</p>
+      <div class="fx-figs"><div class="fx-fig"><span class="fx-tag">fig. a · From outside</span><h3>Fraudphishing spots the signal</h3><p>A phishing site capturing customer logins, a credential leak, a fake app, a mule account.</p><dl><dt>Signals</dt><dd>Phishing and lookalike domains, fake apps and impersonation, leaked data and credentials, scam ads, and mule account intelligence.</dd></dl></div><div class="fx-fig fx-fig--hi"><span class="fx-tag">fig. b · From inside</span><h3>IDmeta checks the person</h3><p>The signal is matched to a customer, account or applicant, and a Trust Flow runs only when the risk calls for it.</p><dl><dt>Checks</dt><dd>Document checks, liveness and face match, and government-source checks where available; AML screening and <a href="/kyt">transaction monitoring</a> for accounts linked to mules.</dd><dt>Outcome</dt><dd>Allow, reset, restrict or send to an analyst, with reason codes and one audit trail.</dd></dl></div></div><p class="fx-quote"><strong>Good customers aren't slowed down:</strong> extra checks are triggered by evidence of exposure, not applied to everyone. The integration is configured per customer and market.</p>
     </div>
   </div>
 </section>
@@ -244,7 +279,7 @@
     <div>
       <h2 class="fx-h2" id="s5-title">Who Fraudphishing protects</h2>
       
-      <p class="fx-access">IDmeta is among the providers with accredited or authorised access to government verification services across markets including Australia, Indonesia and the Philippines, and runs these checks in one configurable Trust Flow by API, SDK or no-code Direct Link.</p><div class="fx-mods"><div><div class="fx-mod"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18M5 21V10M9.5 21V10M14.5 21V10M19 21V10M12 3l9 5H3z"/></svg><div><b>Banks and digital banks</b><span>Phishing, fake apps, credential leaks and mule accounts.</span></div></div><div class="fx-mod"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M11 18h2"/></svg><div><b>E-wallets and payments</b><span>SMS phishing, account takeover and checkout scams.</span></div></div><div class="fx-mod"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V4M4 20h16M8 16l4-5 3 3 5-6"/></svg><div><b>Fintech, lending and crypto</b><span>Fake lender apps, impersonation and investment scam ads.</span></div></div><div class="fx-mod"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><div><b>Telcos</b><span>Sender spoofing, SIM-registration fraud and fake top-up pages.</span></div></div><div class="fx-mod"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4.5 6v6c0 4.5 3.2 7.8 7.5 9 4.3-1.2 7.5-4.5 7.5-9V6z"/><path d="m9 12 2 2 4-4"/></svg><div><b>Government</b><span>Fake service portals and login pages.</span></div></div><div class="fx-mod"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2"/><path d="M6.5 16c.5-1.3 1.4-2 2.5-2s2 .7 2.5 2M14 10h4M14 13.5h3"/></svg><div><b>Real estate, legal and accounting</b><span>Lookalike domains and payment-redirect fraud on settlements.</span></div></div></div><aside class="fx-stamp" aria-label="IDmeta status"><h3>Where we stand</h3><ul><li class="ok"><span>Certified</span><strong>ISO/IEC 27001</strong></li><li class="ok"><span>Service</span><strong>Managed, with 24/7 monitoring and response</strong></li></ul></aside></div>
+      <p class="fx-access">IDmeta is among the providers with accredited or authorised access to government verification services across markets including Australia, Indonesia and the Philippines, and runs these checks in one configurable Trust Flow by API, SDK or no-code Direct Link.</p><div class="fx-mods"><div><div class="fx-mod"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18M5 21V10M9.5 21V10M14.5 21V10M19 21V10M12 3l9 5H3z"/></svg><div><b>Banks and digital banks</b><span>Phishing, fake apps, credential leaks and mule accounts.</span></div></div><div class="fx-mod"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M11 18h2"/></svg><div><b>E-wallets and payments</b><span>SMS phishing, account takeover and scams on payment pages.</span></div></div><div class="fx-mod"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V4M4 20h16M8 16l4-5 3 3 5-6"/></svg><div><b>Fintech, lending and crypto</b><span>Fake loan apps, impersonation and investment scam ads.</span></div></div><div class="fx-mod"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><div><b>Telcos</b><span>Sender spoofing, SIM registration fraud and fake top-up pages.</span></div></div><div class="fx-mod"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4.5 6v6c0 4.5 3.2 7.8 7.5 9 4.3-1.2 7.5-4.5 7.5-9V6z"/><path d="m9 12 2 2 4-4"/></svg><div><b>Government</b><span>Fake service portals and login pages.</span></div></div></div><aside class="fx-stamp" aria-label="IDmeta status"><h3>Where we stand</h3><ul><li class="ok"><span>Certified</span><strong>ISO/IEC 27001</strong></li><li class="ok"><span>Service</span><strong>Managed, with 24/7 monitoring and response</strong></li></ul></aside></div>
     </div>
   </div>
 </section>
@@ -253,17 +288,17 @@
     <div class="fx-margin"><div class="fx-margin-in"><span class="fx-num"><sup>§</sup>06</span><span class="fx-k">Questions</span></div></div>
     <div>
       <h2 class="fx-h2" id="faq-title">Frequently asked questions</h2>
-      <div class="fx-faq"><details open><summary><span class="fx-label">Q.01</span>What is digital risk protection?</summary><p>Digital risk protection monitors the internet outside your own systems for threats that use your brand: phishing sites, lookalike domains, fake apps, impersonating social accounts, scam ads and leaked data. It then has them removed and keeps watching for their return.</p></details><details><summary><span class="fx-label">Q.02</span>How does a phishing takedown work?</summary><p>Fraudphishing confirms the page is fake, builds an evidence package against your registered rights, and sends takedown requests to the hosting provider, domain registrar or platform involved, under your written authorisation. It then tracks the case until the content is gone and keeps monitoring it.</p></details><details><summary><span class="fx-label">Q.03</span>Do I need to authorise IDmeta to act for my brand?</summary><p>Yes. Takedowns are made on your behalf, so each engagement starts with a letter of authorisation and evidence of your rights, such as trademarks, official domains and official accounts.</p></details><details><summary><span class="fx-label">Q.04</span>Does Fraudphishing find fake mobile apps?</summary><p>Yes. It scans official and third-party app stores, and links shared on social and messaging channels, for apps that copy your name or logo, compares them with your official app, and requests their removal.</p></details><details><summary><span class="fx-label">Q.05</span>Does it cover Southeast Asian languages and platforms?</summary><p>Yes. Detection and analyst review are configured per market, in English, Bahasa Indonesia, Bahasa Malaysia, Filipino and Chinese, so scam wording is caught as well as lookalike domains.</p></details><details><summary><span class="fx-label">Q.06</span>How does Fraudphishing connect to identity verification?</summary><p>When Fraudphishing finds a signal that affects a specific customer or applicant, such as their details on a phishing page or a link to a mule account, the IDmeta platform can run a step-up Trust Flow with document, liveness, face match and government-source checks where available. Integration is configured per customer and market.</p></details></div>
-      <div class="fx-ask">Still have a question? Talk to our team about your onboarding flow and the fraud you're seeing.
+      <div class="fx-faq"><details open><summary><span class="fx-label">Q.01</span>What is digital risk protection?</summary><p>It&#x27;s watching the internet outside your own systems for threats that use your brand (phishing sites, lookalike domains, fake apps, impersonation accounts, scam ads and leaked data), then getting them taken down and keeping an eye out for their return.</p></details><details><summary><span class="fx-label">Q.02</span>How does phishing site takedown work?</summary><p>Fraudphishing confirms the page is fake, builds an evidence pack from your registered rights, and sends a takedown request to the host, registrar or platform under your written authorisation. The case is tracked until the content is gone and monitored afterwards.</p></details><details><summary><span class="fx-label">Q.03</span>Do I need to authorise IDmeta?</summary><p>Yes. Takedowns are filed on your behalf, so each engagement starts with a letter of authorisation and proof of your rights, such as trademarks, official domains and official accounts.</p></details><details><summary><span class="fx-label">Q.04</span>Does Fraudphishing find fake apps?</summary><p>Yes. Official and third-party app stores, plus links shared on social and messaging apps, are scanned for apps using your name or logo, compared with your official app and submitted for takedown.</p></details><details><summary><span class="fx-label">Q.05</span>Which markets and languages does it cover?</summary><p>Australia, Singapore, Malaysia, the Philippines and Indonesia. Detection and analyst review are set up per market, in English, Bahasa Indonesia, Bahasa Melayu, Filipino and Chinese, so scam wording gets caught as well as lookalike domains.</p></details><details><summary><span class="fx-label">Q.06</span>How does Fraudphishing connect to identity verification?</summary><p>When it finds a signal that affects a particular customer or applicant, such as their details on a phishing site or a link to a mule account, the IDmeta platform can run an extra Trust Flow with document checks, liveness, face match and government sources where available. The integration is configured per customer and market.</p></details></div>
+      <div class="fx-ask">Still have a question? Talk it through with our team, using your own markets and use case.
         <div class="fx-ctas"><a class="fx-btn fx-btn--solid" href="/contact">Book a demo</a><a class="fx-btn fx-btn--line" href="mailto:verify@idmetagroup.com">Email us</a></div></div>
     </div>
   </div>
 </section>
 <section class="fx-sec fx-ink" aria-labelledby="more-title">
   <div class="fx-wrap">
-    <span class="fx-k">The series</span>
+    <span class="fx-k">Keep reading</span>
     <h2 class="fx-h2" id="more-title" style="margin-top:16px;margin-bottom:40px">Related guides</h2>
-    <div class="fx-related"><a class="fx-related-card" href="/account-takeover-sim-swap-fraud"><img src="/brand_assets/forensic/thumb-account-takeover-sim-swap-fraud.jpg" width="720" height="405" alt="" loading="lazy"><div class="fx-rc"><h3>Account takeover</h3><p>SIM swaps, SMS codes and what BNM, BSP and ACMA now require.</p></div></a><a class="fx-related-card" href="/stolen-id-documents-data-breach"><img src="/brand_assets/forensic/thumb-stolen-id-documents-data-breach.jpg" width="720" height="405" alt="" loading="lazy"><div class="fx-rc"><h3>Stolen ID documents</h3><p>Why matching details aren&#x27;t proof after a breach, and Australia&#x27;s block register.</p></div></a><a class="fx-related-card" href="/deepfake-kyc-attacks"><img src="/brand_assets/forensic/thumb-deepfake-kyc-attacks.jpg" width="720" height="405" alt="" loading="lazy"><div class="fx-rc"><h3>Deepfake attacks on eKYC</h3><p>Presentation, injection and forged-ID attacks, and the controls that stop them.</p></div></a><a class="fx-related-card" href="/kyt"><div class="fx-noimg">KYT</div><div class="fx-rc"><h3>IDmeta KYT</h3><p>Explainable transaction monitoring for banks.</p></div></a></div>
+    <div class="fx-related"><a class="fx-related-card" href="/account-takeover-sim-swap-fraud"><img src="/brand_assets/forensic/thumb-account-takeover-sim-swap-fraud.jpg" width="720" height="405" alt="" loading="lazy"><div class="fx-rc"><h3>Account takeover</h3><p>SIM swaps, SMS codes and what BNM, BSP and ACMA now require.</p></div></a><a class="fx-related-card" href="/deepfake-kyc-attacks"><img src="/brand_assets/forensic/thumb-deepfake-kyc-attacks.jpg" width="720" height="405" alt="" loading="lazy"><div class="fx-rc"><h3>Deepfake attacks on eKYC</h3><p>Presentation, injection and fake-ID attacks, and the checks that stop them.</p></div></a><a class="fx-related-card" href="/stolen-id-documents-data-breach"><img src="/brand_assets/forensic/thumb-stolen-id-documents-data-breach.jpg" width="720" height="405" alt="" loading="lazy"><div class="fx-rc"><h3>Stolen ID documents</h3><p>Why matching details aren&#x27;t proof after a breach.</p></div></a><a class="fx-related-card" href="/kyt"><div class="fx-noimg">KYT</div><div class="fx-rc"><h3>IDmeta KYT</h3><p>Explainable transaction monitoring for banks.</p></div></a></div>
   </div>
 </section>
 </main>
@@ -271,13 +306,13 @@
 <section class="fx-cta" aria-label="Book a demo">
   <div class="fx-wrap">
     <span class="fx-k">Plate 04 · Pursuit</span>
-    <h2>Choose one scam scenario and see the evidence and the response</h2>
-    <p>Twenty minutes with our team, using your markets and the fraud you're seeing.</p>
+    <h2>Pick one scam scenario and see the evidence and the response</h2>
+    <p>Twenty minutes with our team, using your markets and your onboarding requirements.</p>
     <div class="fx-ctas"><a class="fx-btn fx-btn--solid" href="/contact">Book a demo <span aria-hidden="true">→</span></a><a class="fx-btn fx-btn--line" href="https://docs.idmetagroup.com">Developer docs</a></div>
     <span class="fx-meta">AU · SG · MY · PH · ID &nbsp;|&nbsp; <a href="mailto:verify@idmetagroup.com">verify@idmetagroup.com</a></span>
   </div>
 </section>
 
-<footer><div class="container footer-static"><a href="/">Home</a><a href="/ekyc-philippines">eKYC Philippines</a><a href="/ekyc-indonesia">eKYC Indonesia</a><a href="/identity-verification-australia">Identity verification Australia</a><a href="/ekyc-malaysia">eKYC Malaysia</a><a href="/apac-identity-verification-guide">APAC identity verification buyer's guide</a><a href="/fraudphishing">Fraudphishing</a><a href="/deepfake-kyc-attacks">Deepfake attacks on eKYC</a><a href="/stolen-id-documents-data-breach">Stolen ID documents</a><a href="/account-takeover-sim-swap-fraud">Account takeover and SIM-swap fraud</a><a href="/greenid-alternative">IDmeta vs greenID</a><a href="/first-aml-alternative">IDmeta vs First AML</a><a href="/jumio-alternative-southeast-asia">IDmeta vs Jumio</a><a href="/onfido-alternative-southeast-asia">IDmeta vs Onfido (Entrust)</a><a href="/partners-delphix">Perforce Delphix partnership</a><a href="/contact">Contact</a><a href="/privacy">Privacy Policy</a><a href="https://docs.idmetagroup.com">Developer docs</a></div></footer>
+<footer><div class="container footer-static"><a href="/">Home</a><a href="/ekyc-philippines">eKYC Philippines</a><a href="/id/ekyc-indonesia" hreflang="id" lang="id">Bahasa Indonesia</a><a href="/ekyc-indonesia">eKYC Indonesia</a><a href="/identity-verification-australia">Identity verification Australia</a><a href="/ekyc-malaysia">eKYC Malaysia</a><a href="/apac-identity-verification-guide">APAC identity verification buyer's guide</a><a href="/fraudphishing">Fraudphishing</a><a href="/deepfake-kyc-attacks">Deepfake attacks on eKYC</a><a href="/stolen-id-documents-data-breach">Stolen ID documents</a><a href="/account-takeover-sim-swap-fraud">Account takeover and SIM-swap fraud</a><a href="/greenid-alternative">IDmeta vs greenID</a><a href="/first-aml-alternative">IDmeta vs First AML</a><a href="/jumio-alternative-southeast-asia">IDmeta vs Jumio</a><a href="/onfido-alternative-southeast-asia">IDmeta vs Onfido (Entrust)</a><a href="/partners-delphix">Perforce Delphix partnership</a><a href="/contact">Contact</a><a href="/privacy">Privacy Policy</a><a href="https://docs.idmetagroup.com">Developer docs</a></div></footer>
 </body>
 </html>

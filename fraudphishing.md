@@ -1,99 +1,105 @@
-# Fraudphishing: phishing and scam takedown for Australia and Southeast Asia
+# Fraudphishing: find the scams using your name, and take them down
 
 Canonical page: https://idmetagroup.com/fraudphishing  
+Bahasa Indonesia version: https://idmetagroup.com/id/fraudphishing  
 Publisher: IDmeta (IDmeta Pty Ltd, Melbourne, Australia)  
-Published: 2026-12-29
+Updated: 2026-12-29
 
-IDmeta's digital risk protection service. Fraudphishing watches for the phishing pages, fake apps, scam ads and impersonating accounts that target your customers, has them taken down, and connects what it finds to identity checks inside the IDmeta platform.
+Somewhere right now there's probably a fake login page, app or ad wearing your brand. Fraudphishing finds them, gets them taken down, keeps watching, and tells your identity checks which customers may have been caught.
 
 ## The short answer
 
-Fraudphishing is IDmeta's digital risk protection service. It monitors the web, app stores, social media and search for **phishing pages, lookalike domains, fake apps, scam ads** and accounts impersonating your brand or your executives. Each finding is confirmed with visual matching and analyst review, then taken down through the hosts, registrars and platforms involved, under your written authorisation. It keeps watching in case the same scam comes back. Because it sits alongside IDmeta's identity platform, an external signal, such as a customer's details turning up on a phishing page, can lead to a step-up identity check before that account is used.
+Fraudphishing is IDmeta's digital risk protection service. It watches the web, app stores, social media and search engines for **phishing sites, lookalike domains, fake apps and scam ads**, and for accounts pretending to be your brand or your executives. Each find is confirmed by visual matching and an analyst, then taken down through the host, registrar or platform, under a written authorisation from you. Monitoring continues in case the same scam pops up again. Because it sits alongside IDmeta's identity platform, outside signals, such as a customer's details turning up on a phishing site, can trigger an extra identity check before that account is used.
 
-## What Fraudphishing protects against
+At a glance:
+- Service: Managed, monitored 24/7
+- Watches: Web, Apps, Social, Search
+- Markets: AU · SG · MY · PH · ID
+- Languages: English, Bahasa Indonesia, Bahasa Melayu, Filipino, Chinese
 
-Every digital channel your customers use to find you is a channel scammers can copy.
+## What Fraudphishing protects
 
-### 01 · Phishing pages
+Every place your customers go to find you is a place someone can pretend to be you.
 
-Fake login and payment pages that copy your site to capture usernames, passwords, one-time codes and card details.
+### 01 · Phishing sites
+
+Fake login and payment pages that copy yours to steal usernames, passwords, OTPs and card details.
 
 ### 02 · Lookalike domains and brand abuse
 
-Domains and sites that borrow your name or logo, from counterfeit stores to fake investment platforms.
+Domains and sites using your name or logo, from fake shops to fake investment platforms.
 
 ### 03 · Fake and cloned apps
 
-Malicious or copied versions of your app on unofficial stores or shared as download links, built to steal data or credentials.
+Malicious or copied versions of your app on unofficial stores or shared as download links, built to steal data or logins.
 
-### 04 · Social media and executive impersonation
+### 04 · Fake social and executive accounts
 
-Fake support accounts and duplicate profiles of your executives, used to win trust and run scams.
+Bogus customer-service accounts and copies of your executives' profiles, used to build trust and then scam.
 
 ### 05 · Scam ads
 
-Ads on social, search and video platforms that use your brand, or well-known people and media brands, to promote fake opportunities.
+Ads on social media, search and video platforms that use your brand, a celebrity or a news masthead to push fake opportunities.
 
-### 06 · Data leakage
+### 06 · Leaked data
 
-Exposed code, credentials and customer data online, found so it can be removed and the accounts affected protected.
+Code, credentials and customer data exposed online, found so it can be removed and the affected accounts protected.
 
-## From detection to takedown, then monitoring
+## From detection to takedown, and then watching
 
-Automated detection finds candidates; analysts confirm them; takedowns go through the right channel with evidence.
+Automation finds candidates; analysts confirm them; takedowns go through the right channel with evidence attached.
 
-1. **Detect.** Newly registered domains are risk-scored, distributed crawlers screen the web, and search engines, app stores and social platforms are scanned for your brand and its lookalikes.
-2. **Verify.** Screenshots are compared with your genuine pages and assets using image recognition, alongside source code and domain registration data. An analyst signs off before any action.
-3. **Start from your rights.** Each case is checked against your trademarks, official domains, brand assets and official accounts, and you authorise IDmeta in writing to act on your behalf.
-4. **Remove.** Takedown requests go to hosting abuse desks, domain registrars, app stores, social and messaging platforms and search engines, with regional law enforcement or court orders where needed.
-5. **Monitor.** Removed sites, apps and accounts are watched in case they come back, and rotated domains are picked up again.
-6. **Report.** Every case is tracked in a ticket with timestamps and an evidence package, for your fraud, compliance and audit teams.
+1. **Detect.** Newly registered domains are risk-scored, distributed crawlers sweep the web, and search engines, app stores and social platforms are scanned for your brand and its imitations.
+2. **Verify.** Screenshots are compared with your real pages and assets using image recognition, along with source code and domain registration data. An analyst signs off before anything happens.
+3. **Start from your rights.** Each case is matched to your trademarks, official domains, brand assets and official accounts, and you give IDmeta written authorisation to act for you.
+4. **Take down.** Requests go to hosting providers, domain registrars, app stores, social and messaging platforms and search engines, backed by law enforcement or court orders where needed.
+5. **Keep watching.** Sites, apps and accounts that come down stay monitored, and replacement domains get caught too.
+6. **Report.** Every case is logged in a time-stamped ticket with an evidence pack, ready for your fraud, compliance and audit teams.
 
 ## Three ways to use Fraudphishing
 
-Start with brand protection, and add the services that fit your fraud picture.
+Start with brand protection, then add what fits your fraud patterns.
 
 ### Core · Fraudphishing Core
 
-Detection and removal of phishing, impersonation and brand abuse across web, social and mobile, with continuous monitoring.
+Detection and takedown of phishing, impersonation and brand abuse across the web, social media and apps, with ongoing monitoring.
 
 ### Check · Fraudphishing Scam Check
 
-Lets people check a suspicious message or link, such as a text claiming to be from their bank, through an interactive assistant that explains the risk and what to do.
+Lets the public check a suspicious message or link, such as an SMS claiming to be from their bank, through an assistant that explains the risk and what to do.
 
 ### Mules · Fraudphishing Mule Intelligence
 
-Uncovers the accounts receiving money from scam campaigns, and the networks behind them, so you can act on the accounts that touch your institution.
+Uncovers the accounts that receive scam proceeds and the networks behind them, so you can act on accounts linked to your institution.
 
 ## Outside-in defence meets inside-out verification
 
-Fraudphishing sees the scam from the outside. The IDmeta platform checks the person on the inside.
+Fraudphishing sees the scam from the outside. The IDmeta platform checks the person from the inside.
 
-### Fraudphishing finds the signal (Outside-in)
+### Fraudphishing spots the signal (From outside)
 
-A phishing page capturing your customers' logins, a credential dump, a fake app or a mule account.
+A phishing site capturing customer logins, a credential leak, a fake app, a mule account.
 
-- **Signals:** Phishing and lookalike domains, fake apps and impersonation, leaked data and credentials, scam ads and mule intelligence.
+- **Signals:** Phishing and lookalike domains, fake apps and impersonation, leaked data and credentials, scam ads, and mule account intelligence.
 
-### IDmeta checks the person (Inside-out)
+### IDmeta checks the person (From inside)
 
-The signal is matched to a customer, account or applicant, and a Trust Flow runs only where the risk calls for it.
+The signal is matched to a customer, account or applicant, and a Trust Flow runs only when the risk calls for it.
 
-- **Checks:** Document check, liveness and face match, and a government-source check where available; AML screening and [transaction monitoring](https://idmetagroup.com/kyt) for mule-linked accounts.
-- **Outcome:** Allow, reset, restrict or send to an analyst, with reason codes and a single audit trail.
+- **Checks:** Document checks, liveness and face match, and government-source checks where available; AML screening and [transaction monitoring](https://idmetagroup.com/kyt) for accounts linked to mules.
+- **Outcome:** Allow, reset, restrict or send to an analyst, with reason codes and one audit trail.
 
-**Good customers aren't slowed down:** the extra check is triggered by evidence of exposure, not applied to everyone. Integration is configured per customer and market.
+**Good customers aren't slowed down:** extra checks are triggered by evidence of exposure, not applied to everyone. The integration is configured per customer and market.
 
 ## Who Fraudphishing protects
 
-IDmeta is among the providers with accredited or authorised access to government verification services across markets including Australia, Indonesia and the Philippines.
+IDmeta is among the providers with accredited or authorised access to government verification services across markets including Australia, Indonesia and the Philippines, and runs these checks in one configurable Trust Flow by API, SDK or no-code Direct Link.
 
 - **Banks and digital banks:** Phishing, fake apps, credential leaks and mule accounts.
-- **E-wallets and payments:** SMS phishing, account takeover and checkout scams.
-- **Fintech, lending and crypto:** Fake lender apps, impersonation and investment scam ads.
-- **Telcos:** Sender spoofing, SIM-registration fraud and fake top-up pages.
+- **E-wallets and payments:** SMS phishing, account takeover and scams on payment pages.
+- **Fintech, lending and crypto:** Fake loan apps, impersonation and investment scam ads.
+- **Telcos:** Sender spoofing, SIM registration fraud and fake top-up pages.
 - **Government:** Fake service portals and login pages.
-- **Real estate, legal and accounting:** Lookalike domains and payment-redirect fraud on settlements.
 
 Status:
 - Certified: ISO/IEC 27001
@@ -103,33 +109,33 @@ Status:
 
 ### What is digital risk protection?
 
-Digital risk protection monitors the internet outside your own systems for threats that use your brand: phishing sites, lookalike domains, fake apps, impersonating social accounts, scam ads and leaked data. It then has them removed and keeps watching for their return.
+It's watching the internet outside your own systems for threats that use your brand (phishing sites, lookalike domains, fake apps, impersonation accounts, scam ads and leaked data), then getting them taken down and keeping an eye out for their return.
 
-### How does a phishing takedown work?
+### How does phishing site takedown work?
 
-Fraudphishing confirms the page is fake, builds an evidence package against your registered rights, and sends takedown requests to the hosting provider, domain registrar or platform involved, under your written authorisation. It then tracks the case until the content is gone and keeps monitoring it.
+Fraudphishing confirms the page is fake, builds an evidence pack from your registered rights, and sends a takedown request to the host, registrar or platform under your written authorisation. The case is tracked until the content is gone and monitored afterwards.
 
-### Do I need to authorise IDmeta to act for my brand?
+### Do I need to authorise IDmeta?
 
-Yes. Takedowns are made on your behalf, so each engagement starts with a letter of authorisation and evidence of your rights, such as trademarks, official domains and official accounts.
+Yes. Takedowns are filed on your behalf, so each engagement starts with a letter of authorisation and proof of your rights, such as trademarks, official domains and official accounts.
 
-### Does Fraudphishing find fake mobile apps?
+### Does Fraudphishing find fake apps?
 
-Yes. It scans official and third-party app stores, and links shared on social and messaging channels, for apps that copy your name or logo, compares them with your official app, and requests their removal.
+Yes. Official and third-party app stores, plus links shared on social and messaging apps, are scanned for apps using your name or logo, compared with your official app and submitted for takedown.
 
-### Does it cover Southeast Asian languages and platforms?
+### Which markets and languages does it cover?
 
-Yes. Detection and analyst review are configured per market, in English, Bahasa Indonesia, Bahasa Malaysia, Filipino and Chinese, so scam wording is caught as well as lookalike domains.
+Australia, Singapore, Malaysia, the Philippines and Indonesia. Detection and analyst review are set up per market, in English, Bahasa Indonesia, Bahasa Melayu, Filipino and Chinese, so scam wording gets caught as well as lookalike domains.
 
 ### How does Fraudphishing connect to identity verification?
 
-When Fraudphishing finds a signal that affects a specific customer or applicant, such as their details on a phishing page or a link to a mule account, the IDmeta platform can run a step-up Trust Flow with document, liveness, face match and government-source checks where available. Integration is configured per customer and market.
+When it finds a signal that affects a particular customer or applicant, such as their details on a phishing site or a link to a mule account, the IDmeta platform can run an extra Trust Flow with document checks, liveness, face match and government sources where available. The integration is configured per customer and market.
 
 ## Related guides
 
 - [Account takeover](https://idmetagroup.com/account-takeover-sim-swap-fraud.md)
-- [Stolen ID documents](https://idmetagroup.com/stolen-id-documents-data-breach.md)
 - [Deepfake attacks on eKYC](https://idmetagroup.com/deepfake-kyc-attacks.md)
+- [Stolen ID documents](https://idmetagroup.com/stolen-id-documents-data-breach.md)
 - [IDmeta KYT](https://idmetagroup.com/kyt)
 
 Contact: verify@idmetagroup.com · https://idmetagroup.com/contact
