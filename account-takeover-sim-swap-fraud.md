@@ -57,6 +57,7 @@ A takeover has to pass through a few predictable moments. Put a check on the per
 
 IDmeta is among the providers with accredited or authorised access to government verification services across markets including Australia, Indonesia and the Philippines.
 
+- **Fraudphishing:** IDmeta's anti-phishing fraud detection.
 - **Biometric re-verification:** Passive liveness and selfie-to-ID face match, which can be added to any step of a Trust Flow and called by API.
 - **Phone and email risk:** Signals on the phone number and email address a customer gives you.
 - **Government-source validation:** PhilSys, NBI, PRC, TIN and LTO in the Philippines; Dukcapil NIK in Indonesia; DVS via IDmatch in Australia.
