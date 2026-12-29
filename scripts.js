@@ -18,7 +18,6 @@
     ]],
     ['Resources', [
       ['/apac-identity-verification-guide', '', 'APAC Buyer\'s Guide'],
-      ['/id/ekyc-indonesia', 'id', 'Bahasa Indonesia'],
       ['/deepfake-kyc-attacks', '', 'Deepfake Attacks on eKYC'],
       ['/stolen-id-documents-data-breach', '', 'Stolen ID Documents'],
       ['/account-takeover-sim-swap-fraud', '', 'Account Takeover & SIM Swaps'],
@@ -26,15 +25,24 @@
       ['https://docs.idmetagroup.com/api-reference/introduction', '', 'API Reference']
     ]]
   ];
+  const bahasa = ['Bahasa', [
+      ['/id/ekyc-indonesia', '', 'e-KYC Indonesia'],
+      ['/id/uu-pdp-ekyc', '', 'UU PDP untuk e-KYC'],
+      ['/id/strategi-anti-fraud-ojk', '', 'Strategi anti fraud OJK'],
+      ['/id/serangan-deepfake-ekyc', '', 'Serangan deepfake pada e-KYC'],
+      ['/id/fraudphishing', '', 'Fraudphishing'],
+      ['/id/panduan-memilih-penyedia-ekyc', '', 'Panduan memilih penyedia e-KYC'],
+      ['/id/kontak', '', 'Kontak']
+    ], 'id'];
   const ext = href => /^https?:/.test(href) ? ' target="_blank" rel="noopener noreferrer"' : '';
-  const ddHtml = ([label, items]) => `
-          <div class="nav-dd">
-            <button type="button" class="nav-dd-btn${items.some(([href]) => href === path) ? ' active' : ''}" aria-haspopup="true" aria-expanded="false">${label}<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+  const ddHtml = ([label, items, lang]) => `
+          <div class="nav-dd${lang ? ' nav-dd--lang' : ''}"${lang ? ` lang="${lang}"` : ''}>
+            <button type="button" class="nav-dd-btn${items.some(([href]) => href === path) ? ' active' : ''}" aria-haspopup="true" aria-expanded="false">${lang ? `<img class="nav-flag" src="/brand_assets/flags/${lang}.svg" alt="" width="24" height="16">` : ''}${label}<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
             <div class="nav-dd-menu" role="menu" aria-label="${label}">${items.map(([href, flag, text]) =>
               `<a href="${href}" role="menuitem"${ext(href)}${href === path ? ' class="active" aria-current="page"' : ''}>${flag ? `<img class="nav-flag" src="/brand_assets/flags/${flag}.svg" alt="" width="24" height="16">` : ''}${text}</a>`).join('')}</div>
           </div>`;
-  const mobileHtml = ([label, items]) => `
-          <span class="mobile-group">${label}</span>${items.map(([href, , text]) =>
+  const mobileHtml = ([label, items, lang]) => `
+          <span class="mobile-group"${lang ? ` lang="${lang}"` : ''}>${lang ? `<img class="nav-flag" src="/brand_assets/flags/${lang}.svg" alt="" width="24" height="16">` : ''}${label}</span>${items.map(([href, , text]) =>
             `<a href="${href}" class="mobile-sub${href === path ? ' active' : ''}"${ext(href)}>${text}</a>`).join('')}`;
   nav.innerHTML = `
     <div class="container">
@@ -45,6 +53,7 @@
           <a href="${platform}">Products</a>
           ${menus.map(ddHtml).join('')}
           <a href="/contact"${page === 'contact' ? ' class="active"' : ''}>Contact</a>
+          ${ddHtml(bahasa)}
         </div>
         <div class="nav-actions">
           <a href="/contact" class="btn-primary">Book a demo</a>
@@ -56,6 +65,7 @@
           <a href="${platform}">Products</a>
           ${menus.map(mobileHtml).join('')}
           <a href="/contact">Contact Us</a>
+          ${mobileHtml(bahasa)}
         </div>
       </div>
     </div>`;
