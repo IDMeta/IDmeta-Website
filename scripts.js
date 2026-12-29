@@ -169,26 +169,26 @@
 })();
 
 const markets = {
-  ph:{title:'Philippines',desc:'BSP Circulars 950, 1122 &amp; 1170 set strict eKYC rules; AFASA mandates fraud controls by June 2026. IDmeta meets all of it out of the box.',
-    idsys:'PhilSys / PSA, plus NBI, PRC and TIN/BIR',quirk:'AFASA fraud controls due June 2026',
+  ph:{title:'Philippines',desc:'BSP Circular 1170 sets the rules for eKYC with PhilSys, and AFASA (RA 12010) adds anti-scam duties for banks and e-wallets. IDmeta checks PhilSys, NBI, PRC and TIN at the source, in one flow. <a href="/ekyc-philippines">Read our Philippines guide</a>.',
+    idsys:'PhilSys / PSA, plus NBI, PRC and TIN/BIR',quirk:'AFASA anti-scam duties; SMS OTPs replaced by June 2026 (BSP Circular 1213)',
     miss:'OCR-only checks — no PhilSys, NBI or PRC validation',
-    win:'PhilSys at source, plus NBI, PRC and TIN — one API',regs:['Real-time PhilSys / PSA validation','NBI clearance — criminal record check','PRC professional licence verification','TIN / BIR tax identity check','AMLC screening per BSP Circular 1122','AFASA-ready fraud controls']},
-  id:{title:'Indonesia',desc:'OJK POJK 12/2017 mandates eKYC. IDmeta\u2019s licensed Dukcapil integration cross-checks the national registry — 280M+ citizens — in real time.',
-    idsys:'KTP — NIK validated against Dukcapil',quirk:'eKYC mandated; rural users on low-bandwidth 3G',
-    miss:'No Dukcapil licence — no registry cross-check',
-    win:'Licensed Dukcapil API, real-time NIK validation',regs:['Live Dukcapil cross-check via API','Real-time NIK validation','OJK POJK 12/2017 compliant','UU PDP data protection aligned','Works on low-bandwidth 3G']},
+    win:'PhilSys at source, plus NBI, PRC and TIN — one API',regs:['PhilSys / PSA validation','NBI clearance check','PRC professional licence verification','TIN / BIR tax identity check','AML, PEP and sanctions screening','Selfie re-checks at high-risk moments']},
+  id:{title:'Indonesia',desc:'OJK\u2019s POJK 8/2023 sets customer due diligence rules, including electronic verification. IDmeta checks NIK and KTP details against Dukcapil where authorised for your use case. <a href="/ekyc-indonesia">Read our Indonesia guide</a>.',
+    idsys:'KTP — NIK checked against Dukcapil where authorised',quirk:'Many customers sign up on low-end phones and patchy mobile data',
+    miss:'Only a photo of the KTP — no registry check',
+    win:'Dukcapil NIK checks where authorised, plus liveness and face match',regs:['Dukcapil NIK check where authorised','Passive liveness and face match','Built around POJK 8/2023 due diligence','Data handling designed for UU PDP','Works on low-bandwidth connections']},
   au:{title:'Australia',desc:'IDmeta is an approved gateway service provider for the Australian Government\u2019s Document Verification Service (DVS), listed on the IVS agreements register. <a href="/identity-verification-australia">Read our Australia guide</a>.',
-    idsys:'No national ID — government DVS checks via IDmatch',quirk:'Tranche 2 AML/CTF obligations from 1 July 2026',
+    idsys:'No national ID — government DVS checks via IDmatch',quirk:'Tranche 2 AML/CTF obligations in force since 1 July 2026',
     miss:'No DVS authorisation — no government source checks',
-    win:'Licence, passport, Medicare verified at source',regs:['Approved DVS gateway service provider','Licence, passport, Medicare, birth certificate','AUSTRAC AML/CTF compliant','Privacy Act 1988 / APPs aligned','OCR + biometrics + government source in one call']},
+    win:'Licence, passport, Medicare verified at source',regs:['Approved DVS gateway service provider','Licence, passport, Medicare, birth certificate','Designed for AUSTRAC AML/CTF obligations','Privacy Act 1988 / APPs aligned','OCR + biometrics + government source in one call']},
   my:{title:'Malaysia',desc:'BNM\u2019s e-KYC Policy Document (BNM/RH/PD 030-16) requires document verification, biometric matching and liveness, monthly FAR monitoring, and an independently assessed technology provider. <a href="/ekyc-malaysia">Read our BNM e-KYC guide</a>.',
     idsys:'MyKad, MyPR and passports — document and biometric checks',quirk:'FAR above 3% needs Board action; above 5% in two of four months must be reported to BNM',
     miss:'Separate vendors for eKYC, KYB and screening',
     win:'MyKad checks, liveness, AML screening and Malaysia KYB/UBO in one flow',regs:['MyKad document and tampering checks','Passive liveness and face match','AML, PEP and sanctions screening','Malaysia KYB and UBO checks','Designed to the BNM e-KYC Policy Document (2024)']},
-  sg:{title:'Singapore',desc:'MAS Notice 626 sets strict KYC rules. Singpass/MyInfo integration pulls consented citizen data for instant onboarding.',
-    idsys:'NRIC — Singpass / MyInfo consented data',quirk:'MAS Notice 626 plus strict PDPA consent rules',
-    miss:'No MyInfo — manual document upload instead',
-    win:'MyInfo data pull, Notice 626 screening built in',regs:['Singpass / MyInfo consent-based data pull','MAS Notice 626 AML/CFT satisfied','PDPA aligned','MAS AMLD 01/2022 built-in','Liveness meets MAS tech-risk guidelines']}
+  sg:{title:'Singapore',desc:'MAS Notice 626 sets customer due diligence and AML/CFT expectations for banks. IDmeta runs document, biometric and screening checks for Singapore customers in one flow.',
+    idsys:'NRIC and passports — document and biometric checks',quirk:'MAS Notice 626 plus PDPA consent rules',
+    miss:'Separate vendors for document checks and screening',
+    win:'Document checks, liveness and AML screening in one flow',regs:['NRIC and passport document checks','Passive liveness and face match','AML, PEP and sanctions screening','Designed with MAS Notice 626 in mind','Data handling designed for the PDPA']}
 };
 /* ── Hero: split-screen verification simulation ── */
 (function(){
