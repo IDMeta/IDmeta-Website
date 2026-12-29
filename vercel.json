@@ -11,6 +11,156 @@
       ],
       "destination": "https://idmetagroup.com/:path*",
       "permanent": true
+    },
+    {
+      "source": "/login",
+      "destination": "/contact",
+      "permanent": true
+    },
+    {
+      "source": "/login/",
+      "destination": "/contact",
+      "permanent": true
+    },
+    {
+      "source": "/contact-us",
+      "destination": "/contact",
+      "permanent": true
+    },
+    {
+      "source": "/contact-us/",
+      "destination": "/contact",
+      "permanent": true
+    },
+    {
+      "source": "/pricing",
+      "destination": "/contact",
+      "permanent": true
+    },
+    {
+      "source": "/pricing/",
+      "destination": "/contact",
+      "permanent": true
+    },
+    {
+      "source": "/privacy-policy",
+      "destination": "/privacy",
+      "permanent": true
+    },
+    {
+      "source": "/privacy-policy/",
+      "destination": "/privacy",
+      "permanent": true
+    },
+    {
+      "source": "/about-us",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/about-us/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/about-us-2",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/about-us-2/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/about-the-team",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/about-the-team/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/solutions",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/solutions/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/finance",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/finance/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/lending",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/lending/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/remittance",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/remittance/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/gaming",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/gaming/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/education",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/education/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/real-estate",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/real-estate/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/professional-service",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/professional-service/",
+      "destination": "/",
+      "permanent": true
     }
   ],
   "headers": [
