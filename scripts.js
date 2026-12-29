@@ -17,6 +17,9 @@
     ]],
     ['Resources', [
       ['/apac-identity-verification-guide', '', 'APAC Buyer\'s Guide'],
+      ['/deepfake-kyc-attacks', '', 'Deepfake Attacks on eKYC'],
+      ['/stolen-id-documents-data-breach', '', 'Stolen ID Documents'],
+      ['/account-takeover-sim-swap-fraud', '', 'Account Takeover & SIM Swaps'],
       ['https://docs.idmetagroup.com/welcome', '', 'Documentation'],
       ['https://docs.idmetagroup.com/api-reference/introduction', '', 'API Reference']
     ]]
@@ -151,6 +154,9 @@
         <div class="footer-col">
           <h4>Resources</h4>
           <a href="/apac-identity-verification-guide">APAC buyer's guide</a>
+          <a href="/deepfake-kyc-attacks">Deepfake attacks on eKYC</a>
+          <a href="/stolen-id-documents-data-breach">Stolen ID documents</a>
+          <a href="/account-takeover-sim-swap-fraud">Account takeover &amp; SIM swaps</a>
           <a href="https://docs.idmetagroup.com/integration-overview" target="_blank" rel="noopener noreferrer">Integration</a>
           <a href="https://docs.idmetagroup.com/resources/data-handling-privacy" target="_blank" rel="noopener noreferrer">Data Handling &amp; Privacy</a>
           <a href="https://docs.idmetagroup.com/account/overview" target="_blank" rel="noopener noreferrer">Accounts</a>
