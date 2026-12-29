@@ -38,9 +38,8 @@
 <link rel="icon" href="/favicon/favicon.ico" sizes="any">
 <link rel="icon" type="image/svg+xml" href="/favicon/favicon.svg">
 <link rel="apple-touch-icon" href="/favicon/apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" href="/fonts/URWGothic-Book.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/URWGothic-Demi.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" as="image" href="/brand_assets/forensic/hero-deepfake-kyc-attacks.jpg" imagesrcset="/brand_assets/forensic/hero-deepfake-kyc-attacks-1200.jpg 1200w, /brand_assets/forensic/hero-deepfake-kyc-attacks.jpg 2400w" imagesizes="100vw">
 <link rel="stylesheet" href="/styles.css">
 <link rel="stylesheet" href="/forensic.css">
@@ -54,7 +53,33 @@
    "@id": "https://idmetagroup.com/#organization",
    "name": "IDmeta",
    "legalName": "IDmeta Pty Ltd",
-   "url": "https://idmetagroup.com/"
+   "identifier": [
+    {
+     "@type": "PropertyValue",
+     "propertyID": "ABN",
+     "value": "60 656 509 992"
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "ACN",
+     "value": "656 509 992"
+    }
+   ],
+   "alternateName": [
+    "IDmeta Group",
+    "IDMETA"
+   ],
+   "url": "https://idmetagroup.com/",
+   "logo": {
+    "@type": "ImageObject",
+    "url": "https://idmetagroup.com/brand_assets/primary-logo.png"
+   },
+   "email": "verify@idmetagroup.com",
+   "sameAs": [
+    "https://www.linkedin.com/company/idmeta-group",
+    "https://www.wikidata.org/wiki/Q142568099",
+    "https://docs.idmetagroup.com"
+   ]
   },
   {
    "@type": "Article",
@@ -96,7 +121,9 @@
    "inLanguage": "id",
    "isPartOf": {
     "@type": "WebSite",
-    "@id": "https://idmetagroup.com/#website"
+    "@id": "https://idmetagroup.com/#website",
+    "url": "https://idmetagroup.com/",
+    "name": "IDmeta"
    },
    "about": {
     "@id": "https://idmetagroup.com/#organization"
@@ -200,7 +227,7 @@
   <div class="fx-hero-body"><div class="fx-wrap"><div class="fx-hero-col">
     <span class="fx-plate-no">Plat 01 · Kehadiran</span>
     <h1>Serangan deepfake pada <em>e-KYC</em>: cara kerja dan cara menghentikannya</h1>
-    <p>Panduan untuk tim kepatuhan, fraud, dan produk di Indonesia: tiga cara penipu memakai AI untuk menembus onboarding jarak jauh, apa yang dicakup standar pengujian, dan kendali yang terbukti bertahan.</p>
+    <p>Dulu, wajah di layar adalah bukti yang cukup kuat. Sekarang tidak lagi. Begini cara penipu memakai AI untuk menembus onboarding jarak jauh, apa yang sebenarnya diuji oleh standar, dan pengecekan mana yang masih bertahan.</p>
     <div class="fx-ctas"><a class="fx-btn fx-btn--solid" href="/id/kontak">Jadwalkan demo <span aria-hidden="true">→</span></a><a class="fx-btn fx-btn--line" href="https://docs.idmetagroup.com">Dokumentasi developer</a></div>
     <span class="fx-meta">Terbit 29 Desember 2026 · 7 sumber · IDmeta · <a href="/deepfake-kyc-attacks" hreflang="en" lang="en">Read in English</a></span>
   </div></div></div>
@@ -315,6 +342,6 @@
   </div>
 </section>
 
-<footer><div class="container footer-static"><a href="/">Home</a><a href="/ekyc-philippines">eKYC Philippines</a><a href="/ekyc-indonesia">eKYC Indonesia</a><a href="/identity-verification-australia">Identity verification Australia</a><a href="/ekyc-malaysia">eKYC Malaysia</a><a href="/apac-identity-verification-guide">APAC identity verification buyer's guide</a><a href="/fraudphishing">Fraudphishing</a><a href="/deepfake-kyc-attacks">Deepfake attacks on eKYC</a><a href="/stolen-id-documents-data-breach">Stolen ID documents</a><a href="/account-takeover-sim-swap-fraud">Account takeover and SIM-swap fraud</a><a href="/greenid-alternative">IDmeta vs greenID</a><a href="/first-aml-alternative">IDmeta vs First AML</a><a href="/jumio-alternative-southeast-asia">IDmeta vs Jumio</a><a href="/onfido-alternative-southeast-asia">IDmeta vs Onfido (Entrust)</a><a href="/partners-delphix">Perforce Delphix partnership</a><a href="/contact">Contact</a><a href="/privacy">Privacy Policy</a><a href="https://docs.idmetagroup.com">Developer docs</a></div></footer>
+<footer><div class="container footer-static"><a href="/">Home</a><a href="/ekyc-philippines">eKYC Philippines</a><a href="/id/ekyc-indonesia" hreflang="id" lang="id">Bahasa Indonesia</a><a href="/ekyc-indonesia">eKYC Indonesia</a><a href="/identity-verification-australia">Identity verification Australia</a><a href="/ekyc-malaysia">eKYC Malaysia</a><a href="/apac-identity-verification-guide">APAC identity verification buyer's guide</a><a href="/fraudphishing">Fraudphishing</a><a href="/deepfake-kyc-attacks">Deepfake attacks on eKYC</a><a href="/stolen-id-documents-data-breach">Stolen ID documents</a><a href="/account-takeover-sim-swap-fraud">Account takeover and SIM-swap fraud</a><a href="/greenid-alternative">IDmeta vs greenID</a><a href="/first-aml-alternative">IDmeta vs First AML</a><a href="/jumio-alternative-southeast-asia">IDmeta vs Jumio</a><a href="/onfido-alternative-southeast-asia">IDmeta vs Onfido (Entrust)</a><a href="/partners-delphix">Perforce Delphix partnership</a><a href="/contact">Contact</a><a href="/privacy">Privacy Policy</a><a href="https://docs.idmetagroup.com">Developer docs</a></div></footer>
 </body>
 </html>

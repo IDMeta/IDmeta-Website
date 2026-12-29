@@ -6,7 +6,7 @@ Versi bahasa Inggris: https://idmetagroup.com/fraudphishing
 Penerbit: IDmeta (IDmeta Pty Ltd, Melbourne, Australia; kantor Jakarta)  
 Terbit: 2026-12-29
 
-Layanan perlindungan risiko digital dari IDmeta. Fraudphishing memantau situs phishing, aplikasi palsu, iklan scam, dan akun peniru yang menyasar nasabah Anda, menurunkannya, dan menghubungkan temuannya dengan verifikasi identitas di platform IDmeta.
+Kemungkinan besar, saat ini ada halaman login, aplikasi, atau iklan palsu yang memakai nama merek Anda. Fraudphishing menemukannya, menurunkannya, terus memantau, dan memberi tahu alur verifikasi identitas Anda nasabah mana yang mungkin terdampak.
 
 ## Jawaban singkat
 

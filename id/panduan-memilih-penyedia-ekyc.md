@@ -5,7 +5,7 @@ Bahasa: Indonesia
 Penerbit: IDmeta (IDmeta Pty Ltd, Melbourne, Australia; kantor Jakarta)  
 Terbit: 2026-12-29
 
-Sepuluh pertanyaan yang memisahkan klaim pemasaran dari kemampuan yang bisa dibuktikan, untuk tim produk, kepatuhan, dan pengadaan.
+Setiap demo vendor terlihat meyakinkan. Sepuluh pertanyaan ini membantu Anda melihat lebih jauh dari demo, dan bisa langsung dipakai dalam RFP atau uji coba.
 
 ## Jawaban singkat
 

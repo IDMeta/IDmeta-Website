@@ -6,7 +6,7 @@ Versi bahasa Inggris: https://idmetagroup.com/ekyc-indonesia
 Penerbit: IDmeta (IDmeta Pty Ltd, Melbourne, Australia; kantor Jakarta)  
 Terbit: 2026-12-29
 
-Untuk bank, multifinance, fintech lending, dompet digital, dan aset kripto: memverifikasi NIK, memastikan orangnya benar-benar hadir, dan mencocokkan wajahnya, dalam satu alur onboarding.
+Banyak nasabah Indonesia mendaftar dari ponsel Android lama dengan sinyal yang naik-turun. Mereka tetap perlu membuktikan siapa dirinya. Begini cara memverifikasi NIK, memastikan orangnya benar-benar hadir, dan mencocokkan wajahnya, dalam satu alur yang tetap jalan di koneksi lemah.
 
 ## Jawaban singkat
 

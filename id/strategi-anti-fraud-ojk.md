@@ -5,7 +5,7 @@ Bahasa: Indonesia
 Penerbit: IDmeta (IDmeta Pty Ltd, Melbourne, Australia; kantor Jakarta)  
 Terbit: 2026-12-29
 
-Ringkasan untuk tim fraud, risiko, dan kepatuhan di bank, multifinance, asuransi, fintech, dan lembaga jasa keuangan lainnya.
+OJK kini meminta setiap lembaga jasa keuangan punya strategi anti fraud yang benar-benar berjalan, bukan sekadar dokumen. Berikut isi POJK 12/2024 secara ringkas, dan di mana verifikasi identitas berperan.
 
 ## Jawaban singkat
 

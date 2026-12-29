@@ -5,7 +5,7 @@ Bahasa: Indonesia
 Penerbit: IDmeta (IDmeta Pty Ltd, Melbourne, Australia; kantor Jakarta)  
 Terbit: 2026-12-29
 
-Panduan ringkas untuk tim kepatuhan, risiko, dan produk: apa yang diminta UU Pelindungan Data Pribadi dan aturan pelaksananya saat Anda mengumpulkan foto KTP-el dan selfie nasabah.
+Setiap kali nasabah mengirim foto KTP-el dan selfie, Anda memegang data yang oleh hukum termasuk paling sensitif. Inilah yang diminta UU PDP dan aturan pelaksananya, dijelaskan dengan bahasa yang mudah dipahami tim kepatuhan, risiko, dan produk.
 
 ## Jawaban singkat
 

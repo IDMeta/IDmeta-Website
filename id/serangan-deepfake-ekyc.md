@@ -6,7 +6,7 @@ Versi bahasa Inggris: https://idmetagroup.com/deepfake-kyc-attacks
 Penerbit: IDmeta (IDmeta Pty Ltd, Melbourne, Australia; kantor Jakarta)  
 Terbit: 2026-12-29
 
-Panduan untuk tim kepatuhan, fraud, dan produk di Indonesia: tiga cara penipu memakai AI untuk menembus onboarding jarak jauh, apa yang dicakup standar pengujian, dan kendali yang terbukti bertahan.
+Dulu, wajah di layar adalah bukti yang cukup kuat. Sekarang tidak lagi. Begini cara penipu memakai AI untuk menembus onboarding jarak jauh, apa yang sebenarnya diuji oleh standar, dan pengecekan mana yang masih bertahan.
 
 ## Jawaban singkat
 
