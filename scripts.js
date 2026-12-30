@@ -290,7 +290,7 @@ const markets = {
   if(!grid) return;
   const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const cards = [...grid.querySelectorAll('.case-card')];
-  const heroes = [...grid.querySelectorAll('.case-hero .val')];
+  const heroes = [...grid.querySelectorAll('.case-hero .val[data-target]')];
   if(!reduced){
     grid.classList.add('case-reveal');
     cards.forEach((c,k)=>c.style.setProperty('--d',(k*130)+'ms'));
