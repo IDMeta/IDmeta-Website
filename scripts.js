@@ -15,6 +15,7 @@
       ['/ekyc-malaysia', 'my', 'eKYC Malaysia'],
       ['/identity-verification-australia', 'au', 'eKYC Australia'],
       ['hr'],
+      ['/kyt', '', 'Transaction Monitoring'],
       ['/fraudphishing', '', 'Fraudphishing - Scam Takedown']
     ]],
     ['Resources', [
@@ -34,8 +35,9 @@
               href === 'hr' ? '<hr class="nav-sep">' : `<a href="${href}" role="menuitem"${ext(href)}${href === path ? ' class="active" aria-current="page"' : ''}>${flag ? `<img class="nav-flag" src="/brand_assets/flags/${flag}.svg" alt="" width="24" height="16">` : ''}${text}</a>`).join('')}</div>
           </div>`;
   const mobileHtml = ([label, items]) => `
-          <span class="mobile-group">${label}</span>${items.map(([href, , text]) =>
-            href === 'hr' ? '<hr class="nav-sep">' : `<a href="${href}" class="mobile-sub${href === path ? ' active' : ''}"${ext(href)}>${text}</a>`).join('')}`;
+          <button type="button" class="mobile-group${items.some(([href]) => href === path) ? ' active' : ''}" aria-expanded="false" aria-controls="mobile-${label.toLowerCase()}">${label}<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+          <div class="mobile-panel" id="mobile-${label.toLowerCase()}"><div>${items.map(([href, , text]) =>
+            href === 'hr' ? '<hr class="nav-sep">' : `<a href="${href}" class="mobile-sub${href === path ? ' active" aria-current="page' : ''}"${ext(href)}>${text}</a>`).join('')}</div></div>`;
   nav.innerHTML = `
     <div class="container">
       <div class="nav-inner">
@@ -60,14 +62,31 @@
     </div>`;
 
   const toggle = nav.querySelector('.nav-toggle');
-  const setMenu = open => toggle.setAttribute('aria-expanded', String(open));
+  const groups = nav.querySelectorAll('.mobile-group');
+  let resetGroups;
+  const setMenu = open => {
+    toggle.setAttribute('aria-expanded', String(open));
+    document.documentElement.classList.toggle('menu-open', open);
+    // Collapse the groups once the panel has slid away, so it doesn't shrink on its way out.
+    clearTimeout(resetGroups);
+    if(!open) resetGroups = setTimeout(() => groups.forEach(g => g.setAttribute('aria-expanded', 'false')), 300);
+  };
+  // Blurs and dims the page behind the open mobile menu; tapping it closes the menu.
+  const scrim = document.createElement('div');
+  scrim.className = 'nav-scrim';
+  scrim.addEventListener('click', () => setMenu(false));
+  nav.after(scrim);
+  nav.addEventListener('focusout', e => {
+    if(e.relatedTarget && !nav.contains(e.relatedTarget)) setMenu(false);
+  });
+  groups.forEach(g => g.addEventListener('click', () => g.setAttribute('aria-expanded', String(g.getAttribute('aria-expanded') !== 'true'))));
   toggle.addEventListener('click', () => setMenu(toggle.getAttribute('aria-expanded') !== 'true'));
   nav.querySelectorAll('.mobile-menu a').forEach(a => a.addEventListener('click', () => setMenu(false)));
   nav.addEventListener('keydown', e => {
     if(e.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true'){ setMenu(false); toggle.focus(); }
   });
 
-  const content = document.querySelector('main') || nav.nextElementSibling;
+  const content = document.querySelector('main') || scrim.nextElementSibling;
   if(content){
     if(!content.id) content.id = 'main-content';
     const skip = document.createElement('a');

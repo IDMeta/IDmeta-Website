@@ -62,23 +62,46 @@ body[data-page="contact"] nav{background:#00004a}
 .nav-links .nav-dd-menu a:hover{color:#fff;background:rgba(255,255,255,.07)}
 .nav-links .nav-dd-menu a.active{color:var(--sky);background:rgba(0,178,250,.08)}
 .nav-flag{width:24px;height:16px;flex-shrink:0;border-radius:3px;object-fit:cover;object-position:left center;box-shadow:0 0 0 1px rgba(255,255,255,.14)}
-.mobile-menu .mobile-group{display:block;padding:16px 24px 6px;font-family:'Sora',sans-serif;font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.45);border-top:1px solid rgba(255,255,255,.06)}
+.mobile-menu .mobile-group{display:flex;align-items:center;justify-content:space-between !important;gap:12px;width:100%;min-height:48px;padding:14px 24px;font-family:'Sora',sans-serif;font-size:14px;font-weight:500;text-align:left;color:rgba(255,255,255,.78);background:none;border:0;border-top:1px solid rgba(255,255,255,.06);border-radius:0;cursor:pointer;transition:color .2s,background-color .2s}
+.mobile-group svg{flex:none;width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;transition:transform .25s}
+.mobile-menu .mobile-group.active{color:var(--sky)}
+.mobile-menu .mobile-group:focus-visible{background:rgba(255,255,255,.06)}
+@media(hover:hover){.mobile-menu .mobile-group:hover{background:rgba(255,255,255,.06)}.mobile-menu .mobile-group:not(.active):hover{color:#fff}}
+.mobile-menu .mobile-group:not(.active):is(:focus-visible,[aria-expanded="true"]){color:#fff}
+.mobile-menu .mobile-group:focus-visible{outline:2px solid var(--sky);outline-offset:-3px}
+.mobile-group[aria-expanded="true"] svg{transform:rotate(180deg)}
+.mobile-panel{display:grid;grid-template-rows:0fr;visibility:hidden;transition:grid-template-rows .28s cubic-bezier(.22,1,.36,1),visibility 0s .28s}
+.mobile-panel>div{min-height:0;overflow:hidden}
+.mobile-panel>div::after{content:'';display:block;height:8px}
+.mobile-group[aria-expanded="true"]+.mobile-panel{grid-template-rows:1fr;visibility:visible;transition:grid-template-rows .28s cubic-bezier(.22,1,.36,1),visibility 0s}
 .mobile-menu a.mobile-sub{padding:11px 24px 11px 40px;font-size:13.5px;border-top:none}
 .mobile-menu a.mobile-sub.active{color:var(--sky)}
-@media(prefers-reduced-motion:reduce){.nav-dd-menu,.nav-dd-btn svg{transition:none}}
+@media(prefers-reduced-motion:reduce){.nav-dd-menu,.nav-dd-btn svg,.mobile-group svg,.mobile-panel,.mobile-group[aria-expanded="true"]+.mobile-panel{transition:none}}
 .nav-actions{display:flex;align-items:center;gap:8px}
 nav .nav-toggle{height:44px !important}
+nav .mobile-menu .mobile-group{height:48px !important}
 .nav-toggle{display:none;flex-direction:column;justify-content:center;gap:5px;width:44px;padding:0;border:0;background:transparent;cursor:pointer;border-radius:6px;transition:background-color .2s}
 .nav-toggle:focus-visible,.nav-logo:focus-visible,.footer-bottom-links a:focus-visible,.ft-col a:focus-visible,.ft-logo:focus-visible{outline:2px solid var(--sky);outline-offset:2px;border-radius:4px}
 .nav-toggle:hover{background:rgba(255,255,255,.08)}
 .nav-toggle span{display:block;width:20px;height:2px;margin:0 auto;background:rgba(255,255,255,.85);border-radius:2px;transition:transform .25s,opacity .2s}
 .mobile-menu{display:none;position:absolute;top:64px;left:0;right:0;max-height:calc(100vh - 64px);max-height:calc(100dvh - 64px);overflow-y:auto;overscroll-behavior:contain;flex-direction:column;padding:8px 0;background:var(--midnight);border-bottom:1px solid rgba(0,178,250,.15);box-shadow:0 24px 40px -24px rgba(0,0,20,.65)}
 .mobile-menu>*{flex-shrink:0}
+/* Mobile menu slides out from under the bar (the clip keeps it from covering the bar) while the page behind
+   gradually blurs, dims and holds still. Closing reverses both, faster. */
+.nav-scrim{display:none}
+@media(max-width:900px){
+.mobile-menu{display:flex;visibility:hidden;transform:translateY(-100%);clip-path:inset(100% 0 -60px 0);transition:transform .26s cubic-bezier(.4,0,.6,1),clip-path .26s cubic-bezier(.4,0,.6,1),visibility 0s .26s}
+.menu-open .mobile-menu{visibility:visible;transform:none;clip-path:inset(0 0 -60px 0);transition:transform .42s cubic-bezier(.22,1,.36,1),clip-path .42s cubic-bezier(.22,1,.36,1),visibility 0s}
+.nav-scrim{display:block;position:fixed;inset:0;z-index:998;visibility:hidden;background:rgba(2,4,24,0);-webkit-backdrop-filter:blur(0);backdrop-filter:blur(0);transition:background-color .28s ease-out,-webkit-backdrop-filter .28s ease-out,backdrop-filter .28s ease-out,visibility 0s .28s}
+.menu-open .nav-scrim{visibility:visible;background:rgba(2,4,24,.62);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);transition:background-color .55s ease-out,-webkit-backdrop-filter .55s ease-out,backdrop-filter .55s ease-out,visibility 0s}
+.menu-open{overflow:hidden}
+.menu-open body>nav{background:var(--midnight)}
+}
+@media(prefers-reduced-motion:reduce){.mobile-menu,.menu-open .mobile-menu,.nav-scrim,.menu-open .nav-scrim{transition:none}}
 .mobile-menu a:focus-visible{outline:2px solid var(--sky);outline-offset:-3px}
 .mobile-menu a{display:block;padding:14px 24px;font-family:'Sora',sans-serif;font-size:14px;font-weight:500;color:rgba(255,255,255,.78);border-top:1px solid rgba(255,255,255,.06);transition:color .2s,background-color .2s}
 .mobile-menu a:first-child{border-top:none}
 .mobile-menu a:hover,.mobile-menu a:focus-visible{color:#fff;background:rgba(255,255,255,.06)}
-.nav-toggle[aria-expanded="true"] ~ .mobile-menu{display:flex}
 .nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
 .nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
 .nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
