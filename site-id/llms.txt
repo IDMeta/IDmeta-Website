@@ -1,0 +1,32 @@
+# IDmeta Indonesia
+
+> IDmeta (IDmeta Pty Ltd, ABN 60 656 509 992) adalah platform verifikasi identitas dan kepatuhan untuk Asia Pasifik, dengan tim IDmeta Indonesia di Kuningan, Jakarta Selatan. IDmeta menyediakan e-KYC, verifikasi dokumen, liveness dan face match biometrik, deteksi deepfake, validasi identitas ke sumber pemerintah, screening APU PPT (sanksi, PEP, berita negatif), KYB/UBO, dan pemantauan transaksi melalui satu API, SDK, atau Direct Link tanpa kode.
+
+IDmeta termasuk di antara penyedia yang memiliki akses terakreditasi atau resmi ke layanan verifikasi pemerintah di berbagai pasar, termasuk Australia, Indonesia, dan Filipina. Di Indonesia, pengecekan NIK dan KTP-el ke Dukcapil dijalankan sejauh hak akses diotorisasi untuk kasus penggunaan pelanggan. IDmeta bersertifikat ISO/IEC 27001; sertifikasi iBeta ISO/IEC 30107-3 sedang berjalan.
+
+Situs ini adalah versi Bahasa Indonesia. Situs utama berbahasa Inggris: https://idmetagroup.com/ · Kontak: https://www.idmetagroup.id/kontak · verify@idmetagroup.com
+
+## Halaman utama
+
+- [IDmeta Indonesia](https://www.idmetagroup.id/): Verifikasi identitas dan e-KYC untuk Indonesia: cek dokumen, biometrik, NIK ke Dukcapil di mana diotorisasi, screening APU PPT dan KYB dalam satu API.
+- [e-KYC Indonesia: Verifikasi NIK Dukcapil, Liveness & Face Match](https://www.idmetagroup.id/ekyc-indonesia.md): Verifikasi nasabah Indonesia dengan pengecekan NIK dan KTP-el ke Dukcapil, liveness, face match, screening APU PPT, dan KYB dalam satu alur onboarding.
+- [IDmeta KYT](https://www.idmetagroup.id/kyt): IDmeta KYT: pemantauan transaksi APU PPT dengan segmentasi perilaku, analisis jaringan, dan alur investigasi yang mengurangi alert berlebih bagi bank.
+- [Fraudphishing: Penurunan Situs Phishing, Aplikasi Palsu & Scam di Indonesia](https://www.idmetagroup.id/fraudphishing.md): Fraudphishing menemukan dan menurunkan situs phishing, domain tiruan, aplikasi palsu, iklan scam, dan akun peniru yang menyasar nasabah Anda di Indonesia dan Asia Tenggara.
+- [IDmeta × Perforce Delphix](https://www.idmetagroup.id/kemitraan-delphix): IDmeta menghadirkan Perforce Delphix: virtualisasi database besar, lingkungan uji yang patuh dalam hitungan menit, dan masking data sensitif di sumbernya.
+
+## Panduan
+
+- [UU PDP dan e-KYC: Kewajiban untuk Data KTP-el dan Biometrik (2026)](https://www.idmetagroup.id/uu-pdp-ekyc.md): Arti UU PDP No. 27/2022 dan PP 33/2026 bagi e-KYC: data biometrik sebagai data spesifik, tujuan pemrosesan, hak nasabah, insiden, sanksi, dan pertanyaan untuk penyedia.
+- [POJK 12/2024 Strategi Anti Fraud: Ringkasan untuk Lembaga Jasa Keuangan](https://www.idmetagroup.id/strategi-anti-fraud-ojk.md): Yang diwajibkan POJK 12/2024: empat pilar strategi anti fraud, fraud detection system, laporan ke OJK, dan peran verifikasi identitas dalam pencegahan dan deteksi fraud.
+- [Serangan Deepfake pada e-KYC: Cara Kerja dan Cara Menghentikannya](https://www.idmetagroup.id/serangan-deepfake-ekyc.md): Bagaimana deepfake, serangan injeksi, dan dokumen palsu buatan AI menembus onboarding jarak jauh, apa yang diuji ISO/IEC 30107-3 dan CEN/TS 18099, dan kendali berlapis yang menghentikannya.
+- [Cara Memilih Penyedia e-KYC di Indonesia: 10 Pertanyaan Penting](https://www.idmetagroup.id/panduan-memilih-penyedia-ekyc.md): Daftar periksa untuk memilih penyedia e-KYC di Indonesia: dasar akses verifikasi Dukcapil, liveness dan deteksi injeksi, UU PDP, POJK 8/2023, integrasi, dan model harga.
+
+## Perbandingan
+
+- [Alternatif Jumio untuk Indonesia: Perbandingan yang Jujur](https://www.idmetagroup.id/alternatif-jumio.md): IDmeta vs Jumio untuk onboarding di Indonesia: pengecekan NIK ke Dukcapil di mana diotorisasi, liveness, screening APU PPT, KYB, formulir, dan tanda tangan elektronik.
+- [Alternatif Onfido (Entrust) untuk Indonesia](https://www.idmetagroup.id/alternatif-onfido.md): Onfido kini bagian dari Entrust Identity Verification. Perbandingan yang adil dengan IDmeta untuk Indonesia: Dukcapil di mana diotorisasi, screening APU PPT, KYB.
+
+## Perusahaan
+
+- [Hubungi IDmeta Indonesia](https://www.idmetagroup.id/kontak): Hubungi tim IDmeta di Jakarta. Jadwalkan demo e-KYC, verifikasi Dukcapil, screening APU PPT, KYB, dan Fraudphishing untuk lembaga Anda.
+- [Kebijakan Privasi](https://www.idmetagroup.id/kebijakan-privasi): Kebijakan privasi IDmeta: cara IDmeta Pty Ltd mengumpulkan, menyimpan, menggunakan, dan mengungkapkan informasi pribadi dalam layanan verifikasi digital.

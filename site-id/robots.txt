@@ -1,0 +1,8 @@
+# robots.txt untuk www.idmetagroup.id (IDmeta dalam Bahasa Indonesia)
+# Semua halaman publik boleh dirayapi mesin pencari dan asisten AI.
+# Versi Markdown dari panduan tercantum di /llms.txt.
+User-agent: *
+Allow: /
+Disallow: /api/
+
+Sitemap: https://www.idmetagroup.id/sitemap.xml

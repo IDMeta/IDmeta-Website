@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-DM2MBMFGW7"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-DM2MBMFGW7');
+</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Serangan Deepfake pada e-KYC: Cara Kerja dan Cara Menghentikannya | IDmeta</title>
+<meta name="description" content="Bagaimana deepfake, serangan injeksi, dan dokumen palsu buatan AI menembus onboarding jarak jauh, apa yang diuji ISO/IEC 30107-3 dan CEN/TS 18099, dan kendali berlapis yang menghentikannya.">
+<link rel="canonical" href="https://www.idmetagroup.id/serangan-deepfake-ekyc">
+<link rel="alternate" hreflang="id" href="https://www.idmetagroup.id/serangan-deepfake-ekyc">
+<link rel="alternate" hreflang="en" href="https://idmetagroup.com/deepfake-kyc-attacks">
+<link rel="alternate" hreflang="x-default" href="https://idmetagroup.com/deepfake-kyc-attacks">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta property="og:site_name" content="IDmeta Indonesia">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://www.idmetagroup.id/serangan-deepfake-ekyc">
+<meta property="og:locale" content="id_ID">
+<meta property="og:title" content="Serangan Deepfake pada e-KYC: Cara Kerja dan Cara Menghentikannya | IDmeta">
+<meta property="og:description" content="Bagaimana deepfake, serangan injeksi, dan dokumen palsu buatan AI menembus onboarding jarak jauh, apa yang diuji ISO/IEC 30107-3 dan CEN/TS 18099, dan kendali berlapis yang menghentikannya.">
+<meta property="og:image" content="https://idmetagroup.com/brand_assets/forensic/og-deepfake-kyc-attacks.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Medan lingkaran yang digambar tangan, satu di antaranya sempurna, ditandai sebagai sampel yang diinjeksi.">
+<meta property="og:locale" content="en_AU">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Serangan Deepfake pada e-KYC: Cara Kerja dan Cara Menghentikannya | IDmeta">
+<meta name="twitter:description" content="Bagaimana deepfake, serangan injeksi, dan dokumen palsu buatan AI menembus onboarding jarak jauh, apa yang diuji ISO/IEC 30107-3 dan CEN/TS 18099, dan kendali berlapis yang menghentikannya.">
+<meta name="twitter:image" content="https://idmetagroup.com/brand_assets/forensic/og-deepfake-kyc-attacks.jpg">
+<link rel="alternate" type="text/markdown" href="/serangan-deepfake-ekyc.md">
+<link rel="icon" href="/favicon/favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="/favicon/favicon.svg">
+<link rel="apple-touch-icon" href="/favicon/apple-touch-icon.png">
+<link rel="preload" href="/fonts/URWGothic-Book.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/URWGothic-Demi.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="/brand_assets/forensic/hero-deepfake-kyc-attacks.jpg" imagesrcset="/brand_assets/forensic/hero-deepfake-kyc-attacks-1200.jpg 1200w, /brand_assets/forensic/hero-deepfake-kyc-attacks.jpg 2400w" imagesizes="100vw">
+<link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/forensic.css">
+<script src="/scripts-id.js" defer></script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://idmetagroup.com/#organization",
+   "name": "IDmeta",
+   "legalName": "IDmeta Pty Ltd",
+   "identifier": [
+    {
+     "@type": "PropertyValue",
+     "propertyID": "ABN",
+     "value": "60 656 509 992"
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "ACN",
+     "value": "656 509 992"
+    }
+   ],
+   "alternateName": [
+    "IDmeta Group",
+    "IDMETA"
+   ],
+   "url": "https://idmetagroup.com/",
+   "logo": {
+    "@type": "ImageObject",
+    "url": "https://idmetagroup.com/brand_assets/primary-logo.png"
+   },
+   "email": "verify@idmetagroup.com",
+   "sameAs": [
+    "https://www.linkedin.com/company/idmeta-group",
+    "https://www.wikidata.org/wiki/Q142568099",
+    "https://docs.idmetagroup.com"
+   ]
+  },
+  {
+   "@type": "Article",
+   "@id": "https://www.idmetagroup.id/serangan-deepfake-ekyc#article",
+   "headline": "Serangan deepfake pada e-KYC: cara kerja dan cara menghentikannya",
+   "description": "Bagaimana deepfake, serangan injeksi, dan dokumen palsu buatan AI menembus onboarding jarak jauh, apa yang diuji ISO/IEC 30107-3 dan CEN/TS 18099, dan kendali berlapis yang menghentikannya.",
+   "datePublished": "2026-12-29",
+   "dateModified": "2026-12-29",
+   "inLanguage": "id",
+   "mainEntityOfPage": {
+    "@id": "https://www.idmetagroup.id/serangan-deepfake-ekyc#webpage"
+   },
+   "author": {
+    "@id": "https://idmetagroup.com/#organization"
+   },
+   "publisher": {
+    "@id": "https://idmetagroup.com/#organization"
+   },
+   "image": "https://idmetagroup.com/brand_assets/forensic/og-deepfake-kyc-attacks.jpg",
+   "citation": [
+    "https://www.fincen.gov/sites/default/files/shared/FinCEN-Alert-DeepFakes-Alert508FINAL.pdf",
+    "https://www.iso.org/standard/79520.html",
+    "https://www.evs.ee/en/cen-ts-18099-2024",
+    "https://pages.nist.gov/ifpc/2025/presentations/09.pdf",
+    "https://www.biometricupdate.com/202506/ibetas-biometric-presentation-attack-detection-testing-levels-up",
+    "https://scmp.com/news/hong-kong/law-and-crime/article/3263151/uk-multinational-arup-confirmed-victim-hk200-million-deepfake-scam-used-digital-version-cfo-dupe",
+    "https://www.bnm.gov.my/-/pd-ekyc-en"
+   ],
+   "translationOfWork": {
+    "@id": "https://idmetagroup.com/deepfake-kyc-attacks#article"
+   }
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://www.idmetagroup.id/serangan-deepfake-ekyc#webpage",
+   "url": "https://www.idmetagroup.id/serangan-deepfake-ekyc",
+   "name": "Serangan Deepfake pada e-KYC: Cara Kerja dan Cara Menghentikannya | IDmeta",
+   "description": "Bagaimana deepfake, serangan injeksi, dan dokumen palsu buatan AI menembus onboarding jarak jauh, apa yang diuji ISO/IEC 30107-3 dan CEN/TS 18099, dan kendali berlapis yang menghentikannya.",
+   "inLanguage": "id",
+   "isPartOf": {
+    "@type": "WebSite",
+    "@id": "https://www.idmetagroup.id/#website",
+    "url": "https://www.idmetagroup.id/",
+    "name": "IDmeta Indonesia"
+   },
+   "about": {
+    "@id": "https://idmetagroup.com/#organization"
+   },
+   "publisher": {
+    "@id": "https://idmetagroup.com/#organization"
+   },
+   "breadcrumb": {
+    "@id": "https://www.idmetagroup.id/serangan-deepfake-ekyc#breadcrumb"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://www.idmetagroup.id/serangan-deepfake-ekyc#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Beranda",
+     "item": "https://www.idmetagroup.id/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Serangan deepfake pada e-KYC",
+     "item": "https://www.idmetagroup.id/serangan-deepfake-ekyc"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://www.idmetagroup.id/serangan-deepfake-ekyc#faq",
+   "inLanguage": "id",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Apa itu serangan deepfake pada KYC?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Upaya melewati verifikasi identitas jarak jauh dengan media buatan atau olahan AI: wajah atau video sintetis menggantikan nasabah asli, atau dokumen identitas palsu. Tujuannya biasanya membuka rekening atas nama orang lain atau nama karangan, lalu memakainya untuk fraud atau memindahkan uang."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Apa beda serangan presentasi dan serangan injeksi?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Serangan presentasi menunjukkan sesuatu yang palsu ke kamera asli, seperti foto cetak, video di layar, atau topeng. Serangan injeksi melewati kamera dan memasukkan video sintetis atau rekaman ke aplikasi seolah-olah dari kamera. Keduanya butuh pertahanan yang berbeda."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Apakah sertifikasi ISO/IEC 30107-3 mencakup serangan injeksi?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Tidak. ISO/IEC 30107-3 mencakup serangan di perangkat pengambil gambar saat presentasi; serangan lain berada di luar cakupannya. CEN/TS 18099, terbit November 2024, membahas deteksi serangan injeksi data biometrik."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Apakah deteksi liveness saja sudah cukup?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Tidak. Liveness menunjukkan ada orang hidup di depan kamera asli. Anda juga perlu deteksi serangan injeksi, forensik dokumen, face match ke dokumen, dan bila memungkinkan, pengecekan ke data pemerintah."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Apakah pengecekan Dukcapil bisa menghentikan deepfake?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sebagian. Pengecekan ke data kependudukan menghentikan dokumen palsu dengan data karangan. Pengecekan itu tidak bisa memastikan bahwa orang yang memakai data asli curian adalah pemiliknya, sehingga harus dipasangkan dengan liveness dan face match."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Apakah liveness IDmeta sudah bersertifikat iBeta?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Belum. IDmeta bersertifikat ISO/IEC 27001, dan sertifikasi iBeta ISO/IEC 30107-3 untuk deteksi serangan presentasi sedang berjalan dan belum diterbitkan. Kami akan mengumumkan hasilnya setelah terbit."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body data-page="dossier">
+
+<nav></nav>
+
+<header class="fx-hero">
+  <img class="fx-hero-art" src="/brand_assets/forensic/hero-deepfake-kyc-attacks.jpg" srcset="/brand_assets/forensic/hero-deepfake-kyc-attacks-1200.jpg 1200w, /brand_assets/forensic/hero-deepfake-kyc-attacks.jpg 2400w" sizes="100vw" width="2400" height="1100" alt="Medan lingkaran yang digambar tangan, satu di antaranya sempurna, ditandai sebagai sampel yang diinjeksi." fetchpriority="high">
+  <div class="fx-hero-body"><div class="fx-wrap"><div class="fx-hero-col">
+    <span class="fx-plate-no">Plat 01 · Kehadiran</span>
+    <h1>Serangan deepfake pada <em>e-KYC</em>: cara kerja dan cara menghentikannya</h1>
+    <p>Dulu, wajah di layar adalah bukti yang cukup kuat. Sekarang tidak lagi. Begini cara penipu memakai AI untuk menembus onboarding jarak jauh, apa yang sebenarnya diuji oleh standar, dan pengecekan mana yang masih bertahan.</p>
+    <div class="fx-ctas"><a class="fx-btn fx-btn--solid" href="/kontak">Jadwalkan demo <span aria-hidden="true">→</span></a><a class="fx-btn fx-btn--line" href="https://docs.idmetagroup.com">Dokumentasi developer</a></div>
+    <span class="fx-meta">Terbit 29 Desember 2026 · 7 sumber · IDmeta · <a href="https://idmetagroup.com/deepfake-kyc-attacks" hreflang="en" lang="en">Read in English</a></span>
+  </div></div></div>
+</header>
+
+<main>
+<section class="fx-sec" aria-labelledby="short-answer">
+  <div class="fx-wrap fx-grid">
+    <div class="fx-margin"><div class="fx-margin-in"><span class="fx-num"><sup>§</sup>00</span><span class="fx-k">Ringkas</span></div></div>
+    <div>
+      <h2 class="fx-h2" id="short-answer">Jawaban singkat</h2>
+      <div class="fx-answer">
+        <p class="fx-lede">Penipu memakai AI generatif untuk menembus verifikasi identitas jarak jauh dengan tiga cara: menunjukkan wajah atau dokumen palsu ke kamera (<b>serangan presentasi</b>), memasukkan video sintetis langsung ke aplikasi sehingga kamera tidak pernah melihat orang sungguhan (<b>serangan injeksi</b>), dan mengirim <b>dokumen identitas palsu buatan AI</b>. Pada November 2024, FinCEN di Amerika Serikat memperingatkan lembaga keuangan tentang meningkatnya laporan transaksi mencurigakan yang menggambarkan media deepfake untuk mengelabui verifikasi identitas. Tidak ada satu pengecekan yang menghentikan ketiganya. Yang bertahan adalah lapisan: forensik dokumen, liveness pasif yang diuji pihak independen, deteksi serangan injeksi, face match, dan pengecekan ke data pemerintah, seperti Dukcapil, sejauh tersedia.</p>
+        <aside class="fx-glance" aria-label="Sekilas"><p class="fx-glance-k"><span>Sekilas</span><span>Plat 01</span></p><dl><div><dt>Jalur serangan</dt><dd><span class="fx-chip">Presentasi</span><span class="fx-chip">Injeksi</span><span class="fx-chip">Dokumen palsu</span></dd></div><div><dt>Standar liveness</dt><dd>ISO/IEC 30107-3</dd></div><div><dt>Standar injeksi</dt><dd>CEN/TS 18099 (Nov 2024)</dd></div><div><dt>Peringatan regulator</dt><dd>FinCEN FIN-2024-Alert004</dd></div></dl></aside>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="fx-sec " id="s1" aria-labelledby="s1-title">
+  <div class="fx-wrap fx-grid">
+    <div class="fx-margin"><div class="fx-margin-in"><span class="fx-num"><sup>§</sup>01</span><span class="fx-k">Serangan</span></div></div>
+    <div>
+      <h2 class="fx-h2" id="s1-title">Tiga cara AI dipakai untuk menembus e-KYC</h2>
+      <p class="fx-lead">Panduan ini menjelaskan setiap serangan sebatas yang Anda perlukan untuk menilai pertahanannya, bukan cara melakukannya.</p>
+      <div class="fx-cards"><article class="fx-card"><div class="fx-tag"><span>01</span><i></i></div><h3>Serangan presentasi</h3><p>Sesuatu yang palsu ditunjukkan ke kamera asli: foto cetak, video yang diputar di layar lain, atau topeng. Deteksi liveness dirancang untuk menangkapnya, dan ISO/IEC 30107-3 adalah standar pengujiannya.</p><div class="fx-stops"><small>Yang menghentikannya</small><span>Liveness pasif yang memastikan orang hidup ada di depan kamera, diuji oleh laboratorium independen.</span></div></article><article class="fx-card fx-card--hi"><div class="fx-tag"><span>02</span><i></i></div><h3>Serangan injeksi</h3><p>Kamera dilewati. Video rekaman atau buatan AI dimasukkan ke aplikasi atau browser seolah-olah berasal dari kamera, misalnya melalui perangkat lunak kamera virtual, emulator, atau aplikasi yang dimodifikasi. Karena gambarnya bisa sempurna, pengecekan yang hanya melihat wajah bisa kecolongan.</p><div class="fx-stops"><small>Yang menghentikannya</small><span>Sinyal perangkat dan sesi yang menunjukkan video tidak berasal dari kamera asli.</span></div></article><article class="fx-card"><div class="fx-tag"><span>03</span><i></i></div><h3>Dokumen palsu buatan AI</h3><p>AI generatif membuat pengeditan KTP asli atau pembuatan dokumen palsu menjadi murah. <a href="https://www.fincen.gov/sites/default/files/shared/FinCEN-Alert-DeepFakes-Alert508FINAL.pdf">FinCEN</a> melaporkan bahwa skema deepfake yang dilihatnya sering melibatkan pelaku yang mengubah atau membuat dokumen identitas palsu.</p><div class="fx-stops"><small>Yang menghentikannya</small><span>Forensik dokumen, ditambah pengecekan data ke catatan instansi penerbit.</span></div></article></div>
+    </div>
+  </div>
+</section>
+<section class="fx-sec fx-paper2" id="s2" aria-labelledby="s2-title">
+  <div class="fx-wrap fx-grid">
+    <div class="fx-margin"><div class="fx-margin-in"><span class="fx-num"><sup>§</sup>02</span><span class="fx-k">Pengujian</span></div></div>
+    <div>
+      <h2 class="fx-h2" id="s2-title">Apa yang dicakup standar pengujian</h2>
+      <p class="fx-lead">Saat penyedia mengatakan liveness-nya “bersertifikat”, tanyakan standar apa, laboratorium mana, level berapa, dan kapan. Ada dua dokumen yang penting.</p>
+      <div class="fx-figs"><div class="fx-fig"><span class="fx-tag">gbr. a · Serangan presentasi</span><h3>ISO/IEC 30107-3:2023</h3><p>Standar internasional untuk pengujian dan pelaporan deteksi serangan presentasi biometrik.</p><dl><dt>Cakupannya</dt><dd>Prinsip dan metode penilaian deteksi serangan presentasi, cara melaporkan hasil, dan klasifikasi jenis serangan yang dikenal (<a href="https://www.iso.org/standard/79520.html">ISO</a>).</dd><dt>Batasnya</dt><dd>Serangan yang dipertimbangkan terjadi di perangkat pengambil gambar saat presentasi; serangan lain berada di luar cakupannya (<a href="https://webstore.iec.ch/publication/81714">IEC</a>).</dd><dt>Cara pengujiannya</dt><dd>Laboratorium seperti iBeta menguji dengan level bertingkat. iBeta menambahkan Level 3 untuk biometrik wajah pada 2025 untuk serangan yang lebih canggih dan terarah (<a href="https://www.biometricupdate.com/202506/ibetas-biometric-presentation-attack-detection-testing-levels-up">Biometric Update</a>).</dd></dl></div><div class="fx-fig fx-fig--hi"><span class="fx-tag">gbr. b · Serangan injeksi</span><h3>CEN/TS 18099:2024</h3><p>Spesifikasi teknis Eropa untuk deteksi serangan injeksi data biometrik.</p><dl><dt>Cakupannya</dt><dd>Definisi dan kasus penggunaan serangan injeksi, alat yang dipakai, dan cara menyusun rencana pengujian sistem deteksinya (<a href="https://www.evs.ee/en/cen-ts-18099-2024">EVS</a>).</dd><dt>Status</dt><dd>Disetujui CEN pada 13 Oktober 2024 untuk penerapan sementara dan terbit November 2024 (<a href="https://normy.normoff.gov.sk/norma/139936/nahlad">teks spesifikasi</a>). Editornya menyebutnya sebagai dasar calon standar ISO/IEC 25456 (<a href="https://pages.nist.gov/ifpc/2025/presentations/09.pdf">NIST IFPC 2025</a>).</dd><dt>Contoh pertahanan</dt><dd>Anti-tamper kamera, analisis metadata sesi, obfuskasi kode, perlindungan aplikasi saat berjalan, dan deteksi emulator perangkat (<a href="https://pages.nist.gov/ifpc/2025/presentations/09.pdf">NIST IFPC 2025</a>).</dd></dl></div></div><p class="fx-quote"><strong>Intinya:</strong> hasil uji serangan presentasi saja tidak menunjukkan bahwa sistem tahan terhadap serangan injeksi. Mintalah bukti untuk keduanya.</p>
+    </div>
+  </div>
+</section>
+<section class="fx-sec fx-ink" id="s3" aria-labelledby="s3-title">
+  <div class="fx-wrap fx-grid">
+    <div class="fx-margin"><div class="fx-margin-in"><span class="fx-num"><sup>§</sup>03</span><span class="fx-k">Bukti</span></div></div>
+    <div>
+      <h2 class="fx-h2" id="s3-title">Apa yang dilaporkan regulator dan polisi</h2>
+      <p class="fx-lead">Deepfake sudah berpindah dari demonstrasi ke kasus nyata.</p>
+      <div class="fx-cards"><article class="fx-card"><div class="fx-tag"><span>Nov 2024</span><i></i></div><h3>Peringatan FinCEN untuk lembaga keuangan AS</h3><p>FinCEN menerbitkan <a href="https://www.fincen.gov/sites/default/files/shared/FinCEN-Alert-DeepFakes-Alert508FINAL.pdf">FIN-2024-Alert004</a> setelah meningkatnya laporan transaksi mencurigakan yang menggambarkan media deepfake. Laporan menunjukkan penipu memakai AI generatif untuk membuka rekening lalu mengalirkan dana melalui rekening itu (<a href="https://www.consumerfinancemonitor.com/2024/11/20/fincen-alert-fraud-schemes-using-generative-artificial-intelligence-to-circumvent-financial-institutions-identity-verification-authentication-and-due-diligence-controls/">ringkasan</a>).</p></article><article class="fx-card"><div class="fx-tag"><span>Feb 2024</span><i></i></div><h3>Panggilan video deepfake HK$200 juta</h3><p>Polisi Hong Kong melaporkan seorang karyawan perusahaan multinasional, yang kemudian dikonfirmasi sebagai Arup, melakukan 15 transfer senilai total HK$200 juta setelah rapat video di mana “CFO” dan rekan-rekannya semuanya deepfake (<a href="https://scmp.com/news/hong-kong/law-and-crime/article/3263151/uk-multinational-arup-confirmed-victim-hk200-million-deepfake-scam-used-digital-version-cfo-dupe">SCMP</a>). Ini bukan kasus e-KYC, tetapi menunjukkan wajah di video tidak bisa lagi diterima begitu saja.</p></article><article class="fx-card"><div class="fx-tag"><span>Apr 2024</span><i></i></div><h3>Liveness menjadi modul wajib di Malaysia</h3><p>Dokumen Kebijakan e-KYC Bank Negara Malaysia yang direvisi mewajibkan deteksi liveness sebagai salah satu dari tiga modul, dan merujuk ISO/IEC 30107-3 untuk menilainya. Lihat <a href="https://idmetagroup.com/ekyc-malaysia">panduan e-KYC BNM</a> (bahasa Inggris).</p></article></div>
+    </div>
+  </div>
+</section>
+<section class="fx-sec " id="s4" aria-labelledby="s4-title">
+  <div class="fx-wrap fx-grid">
+    <div class="fx-margin"><div class="fx-margin-in"><span class="fx-num"><sup>§</sup>04</span><span class="fx-k">Kendali</span></div></div>
+    <div>
+      <h2 class="fx-h2" id="s4-title">Kendali yang bertahan terhadap deepfake</h2>
+      <p class="fx-lead">Setiap lapisan menangkap apa yang bisa lolos dari lapisan sebelumnya.</p>
+      <ol class="fx-steps"><li class="fx-step"><span class="fx-num">01</span><div><h3>Periksa dokumennya</h3><p>Cari tanda editan dan pemalsuan, ketidaksesuaian templat dan huruf, serta kesalahan masa berlaku, bukan hanya ada atau tidaknya foto.</p></div></li><li class="fx-step"><span class="fx-num">02</span><div><h3>Konfirmasi data ke penerbitnya</h3><p>Di Indonesia, pengecekan ke Dukcapil sejauh hak akses tersedia membuat dokumen palsu dengan data karangan gagal. Dokumen yang memakai data asli curian bisa lolos, karena itu pengecekan wajah di bawah ini tetap penting. Lihat <a href="/ekyc-indonesia">e-KYC Indonesia</a>.</p></div></li><li class="fx-step"><span class="fx-num">03</span><div><h3>Gunakan liveness pasif dengan bukti pengujian</h3><p>Tanyakan laboratorium, standar, level, dan tanggal pengujian terakhir.</p></div></li><li class="fx-step"><span class="fx-num">04</span><div><h3>Deteksi injeksi, bukan hanya spoofing</h3><p>Gunakan sinyal perangkat dan sesi yang menunjukkan apakah video benar-benar berasal dari kamera.</p></div></li><li class="fx-step"><span class="fx-num">05</span><div><h3>Cocokkan selfie dengan foto dokumen</h3><p>Liveness membuktikan ada orang hidup; face match membuktikan dia adalah orang di dokumen.</p></div></li><li class="fx-step"><span class="fx-num">06</span><div><h3>Terus pantau setelah onboarding</h3><p>Screening APU PPT, pemantauan transaksi, dan pengecekan wajah yang sama di beberapa identitas menangkap yang sempat lolos.</p></div></li><li class="fx-step"><span class="fx-num">07</span><div><h3>Beri peninjau bukti yang cukup</h3><p>Teruskan kasus meragukan ke manusia, lengkap dengan sinyal yang memicu peninjauan.</p></div></li></ol>
+    </div>
+  </div>
+</section>
+<section class="fx-sec fx-paper2" id="s5" aria-labelledby="s5-title">
+  <div class="fx-wrap fx-grid">
+    <div class="fx-margin"><div class="fx-margin-in"><span class="fx-num"><sup>§</sup>05</span><span class="fx-k">Pengadaan</span></div></div>
+    <div>
+      <h2 class="fx-h2" id="s5-title">Pertanyaan tentang deepfake untuk penyedia e-KYC</h2>
+      
+      <ol class="fx-qs"><li>Apakah deteksi serangan presentasi Anda sudah diuji dengan ISO/IEC 30107-3? Oleh laboratorium mana, level berapa, dan kapan?</li><li>Bagaimana Anda mendeteksi serangan injeksi seperti kamera virtual dan emulator? Apakah sudah diuji, misalnya terhadap CEN/TS 18099?</li><li>Forensik dokumen apa yang Anda jalankan, dan bisakah data dicek ke catatan pemerintah di setiap pasar kami?</li><li>Apa yang Anda kembalikan saat pengecekan gagal: alasan yang bisa ditindaklanjuti dan diaudit, atau hanya skor?</li><li>Bagaimana Anda memperbarui pertahanan saat alat deepfake baru muncul, dan bagaimana kami diberi tahu?</li><li>Di mana data biometrik diproses dan disimpan, dan berapa lama?</li></ol>
+    </div>
+  </div>
+</section>
+<section class="fx-sec " id="s6" aria-labelledby="s6-title">
+  <div class="fx-wrap fx-grid">
+    <div class="fx-margin"><div class="fx-margin-in"><span class="fx-num"><sup>§</sup>06</span><span class="fx-k">IDmeta</span></div></div>
+    <div>
+      <h2 class="fx-h2" id="s6-title">Bagaimana IDmeta membantu</h2>
+      
+      <p class="fx-access">IDmeta termasuk di antara penyedia yang memiliki akses terakreditasi atau resmi ke layanan verifikasi pemerintah di berbagai pasar, termasuk Australia, Indonesia, dan Filipina, dan menjalankan pengecekan ini dalam satu Trust Flow yang dapat dikonfigurasi melalui API, SDK, atau Direct Link tanpa kode. Di Indonesia, pengecekan Dukcapil dijalankan sejauh hak akses diberikan untuk kasus penggunaan Anda.</p><div class="fx-mods"><div><div class="fx-mod"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2"/><path d="M6.5 16c.5-1.3 1.4-2 2.5-2s2 .7 2.5 2M14 10h4M14 13.5h3"/></svg><div><b>Verifikasi dokumen</b><span>OCR, deteksi editan dan pemalsuan, serta pemeriksaan masa berlaku.</span></div></div><div class="fx-mod"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8V6a2 2 0 0 1 2-2h2M16 4h2a2 2 0 0 1 2 2v2M20 16v2a2 2 0 0 1-2 2h-2M8 20H6a2 2 0 0 1-2-2v-2M9 10h.01M15 10h.01M9.5 15a3.5 3.5 0 0 0 5 0"/></svg><div><b>Biometrik</b><span>Liveness pasif dengan sinyal deepfake dan serangan injeksi, serta face match selfie ke dokumen.</span></div></div><div class="fx-mod"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18M5 21V10M9.5 21V10M14.5 21V10M19 21V10M12 3l9 5H3z"/></svg><div><b>Verifikasi ke sumber pemerintah</b><span>Dukcapil di Indonesia, sejauh hak akses diberikan; PhilSys dan registri lain di Filipina; DVS di Australia.</span></div></div><div class="fx-mod"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5M8 11h6"/></svg><div><b>Screening APU PPT</b><span>Sanksi, PEP, dan daftar pantauan, dengan pemantauan berkelanjutan.</span></div></div><div class="fx-mod"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V4M4 20h16M8 16l4-5 3 3 5-6"/></svg><div><b>Pemantauan transaksi</b><span><a href="/kyt">IDmeta KYT</a> untuk aktivitas setelah onboarding.</span></div></div></div><aside class="fx-stamp" aria-label="Status IDmeta"><h3>Status kami</h3><ul><li class="ok"><span>Bersertifikat</span><strong>ISO/IEC 27001</strong></li><li class="wait"><span>Sedang berjalan, belum diterbitkan</span><strong>iBeta ISO/IEC 30107-3 (deteksi serangan presentasi)</strong></li></ul></aside></div>
+    </div>
+  </div>
+</section>
+<section class="fx-sec fx-ink" id="faq" aria-labelledby="faq-title">
+  <div class="fx-wrap fx-grid">
+    <div class="fx-margin"><div class="fx-margin-in"><span class="fx-num"><sup>§</sup>07</span><span class="fx-k">Pertanyaan</span></div></div>
+    <div>
+      <h2 class="fx-h2" id="faq-title">Pertanyaan yang sering diajukan</h2>
+      <div class="fx-faq"><details open><summary><span class="fx-label">T.01</span>Apa itu serangan deepfake pada KYC?</summary><p>Upaya melewati verifikasi identitas jarak jauh dengan media buatan atau olahan AI: wajah atau video sintetis menggantikan nasabah asli, atau dokumen identitas palsu. Tujuannya biasanya membuka rekening atas nama orang lain atau nama karangan, lalu memakainya untuk fraud atau memindahkan uang.</p></details><details><summary><span class="fx-label">T.02</span>Apa beda serangan presentasi dan serangan injeksi?</summary><p>Serangan presentasi menunjukkan sesuatu yang palsu ke kamera asli, seperti foto cetak, video di layar, atau topeng. Serangan injeksi melewati kamera dan memasukkan video sintetis atau rekaman ke aplikasi seolah-olah dari kamera. Keduanya butuh pertahanan yang berbeda.</p></details><details><summary><span class="fx-label">T.03</span>Apakah sertifikasi ISO/IEC 30107-3 mencakup serangan injeksi?</summary><p>Tidak. ISO/IEC 30107-3 mencakup serangan di perangkat pengambil gambar saat presentasi; serangan lain berada di luar cakupannya. CEN/TS 18099, terbit November 2024, membahas deteksi serangan injeksi data biometrik.</p></details><details><summary><span class="fx-label">T.04</span>Apakah deteksi liveness saja sudah cukup?</summary><p>Tidak. Liveness menunjukkan ada orang hidup di depan kamera asli. Anda juga perlu deteksi serangan injeksi, forensik dokumen, face match ke dokumen, dan bila memungkinkan, pengecekan ke data pemerintah.</p></details><details><summary><span class="fx-label">T.05</span>Apakah pengecekan Dukcapil bisa menghentikan deepfake?</summary><p>Sebagian. Pengecekan ke data kependudukan menghentikan dokumen palsu dengan data karangan. Pengecekan itu tidak bisa memastikan bahwa orang yang memakai data asli curian adalah pemiliknya, sehingga harus dipasangkan dengan liveness dan face match.</p></details><details><summary><span class="fx-label">T.06</span>Apakah liveness IDmeta sudah bersertifikat iBeta?</summary><p>Belum. IDmeta bersertifikat ISO/IEC 27001, dan sertifikasi iBeta ISO/IEC 30107-3 untuk deteksi serangan presentasi sedang berjalan dan belum diterbitkan. Kami akan mengumumkan hasilnya setelah terbit.</p></details></div>
+      <div class="fx-ask">Masih ada pertanyaan? Bicarakan alur onboarding Anda dan fraud yang Anda hadapi dengan tim kami di Jakarta.
+        <div class="fx-ctas"><a class="fx-btn fx-btn--solid" href="/kontak">Jadwalkan demo</a><a class="fx-btn fx-btn--line" href="mailto:verify@idmetagroup.com">Kirim email</a></div></div>
+    </div>
+  </div>
+</section>
+<section class="fx-sec" id="sources" aria-labelledby="sources-title">
+  <div class="fx-wrap fx-grid">
+    <div class="fx-margin"><div class="fx-margin-in"><span class="fx-k">Referensi</span></div></div>
+    <div><h2 class="fx-h2" id="sources-title">Sumber</h2><ol class="fx-src"><li><a href="https://www.fincen.gov/sites/default/files/shared/FinCEN-Alert-DeepFakes-Alert508FINAL.pdf" rel="noopener">FinCEN, Alert on Fraud Schemes Involving Deepfake Media Targeting Financial Institutions, FIN-2024-Alert004, 13 November 2024</a></li><li><a href="https://www.iso.org/standard/79520.html" rel="noopener">ISO, ISO/IEC 30107-3:2023 Biometric presentation attack detection, Part 3: Testing and reporting</a></li><li><a href="https://www.evs.ee/en/cen-ts-18099-2024" rel="noopener">EVS, CEN/TS 18099:2024 Biometric data injection attack detection</a></li><li><a href="https://pages.nist.gov/ifpc/2025/presentations/09.pdf" rel="noopener">NIST IFPC 2025, presentasi tentang CEN/TS 18099 dan ISO/IEC 25456</a></li><li><a href="https://www.biometricupdate.com/202506/ibetas-biometric-presentation-attack-detection-testing-levels-up" rel="noopener">Biometric Update, iBeta&#x27;s biometric presentation attack detection testing levels up, Juni 2025</a></li><li><a href="https://scmp.com/news/hong-kong/law-and-crime/article/3263151/uk-multinational-arup-confirmed-victim-hk200-million-deepfake-scam-used-digital-version-cfo-dupe" rel="noopener">South China Morning Post, Arup confirmed as victim of HK$200 million deepfake scam, Mei 2024</a></li><li><a href="https://www.bnm.gov.my/-/pd-ekyc-en" rel="noopener">Bank Negara Malaysia, Policy Document on Electronic Know-Your-Customer (e-KYC), 15 April 2024</a></li></ol></div>
+  </div>
+</section>
+<section class="fx-sec fx-ink" aria-labelledby="more-title">
+  <div class="fx-wrap">
+    <span class="fx-k">Seri Bahasa Indonesia</span>
+    <h2 class="fx-h2" id="more-title" style="margin-top:16px;margin-bottom:40px">Panduan terkait</h2>
+    <div class="fx-related"><a class="fx-related-card" href="/ekyc-indonesia"><img src="/brand_assets/forensic/thumb-id-ekyc-indonesia.jpg" width="720" height="405" alt="" loading="lazy"><div class="fx-rc"><h3>e-KYC Indonesia</h3><p>Verifikasi nasabah Indonesia dengan pengecekan NIK dan KTP-el ke Dukcapil, liveness, face match, screening APU PPT, dan KYB dalam satu alur onboarding.</p></div></a><a class="fx-related-card" href="/panduan-memilih-penyedia-ekyc"><img src="/brand_assets/forensic/thumb-id-panduan-memilih-penyedia-ekyc.jpg" width="720" height="405" alt="" loading="lazy"><div class="fx-rc"><h3>Memilih penyedia e-KYC</h3><p>Daftar periksa untuk memilih penyedia e-KYC di Indonesia: dasar akses verifikasi Dukcapil, liveness dan deteksi injeksi, UU PDP, POJK 8/2023, integrasi, dan model harga.</p></div></a><a class="fx-related-card" href="/strategi-anti-fraud-ojk"><img src="/brand_assets/forensic/thumb-account-takeover-sim-swap-fraud.jpg" width="720" height="405" alt="" loading="lazy"><div class="fx-rc"><h3>Strategi anti fraud OJK</h3><p>Yang diwajibkan POJK 12/2024: empat pilar strategi anti fraud, fraud detection system, laporan ke OJK, dan peran verifikasi identitas dalam pencegahan dan deteksi fraud.</p></div></a><a class="fx-related-card" href="/uu-pdp-ekyc"><img src="/brand_assets/forensic/thumb-id-uu-pdp-ekyc.jpg" width="720" height="405" alt="" loading="lazy"><div class="fx-rc"><h3>UU PDP dan e-KYC</h3><p>Arti UU PDP No. 27/2022 dan PP 33/2026 bagi e-KYC: data biometrik sebagai data spesifik, tujuan pemrosesan, hak nasabah, insiden, sanksi, dan pertanyaan untuk penyedia.</p></div></a></div>
+  </div>
+</section>
+</main>
+
+<section class="fx-cta" aria-label="Jadwalkan demo">
+  <div class="fx-wrap">
+    <span class="fx-k">Plat 01 · Kehadiran</span>
+    <h2>Lihat bagaimana IDmeta melapisi liveness, sinyal injeksi, dan pengecekan pemerintah</h2>
+    <p>Dua puluh menit bersama tim kami, dengan pasar dan fraud yang Anda hadapi.</p>
+    <div class="fx-ctas"><a class="fx-btn fx-btn--solid" href="/kontak">Jadwalkan demo <span aria-hidden="true">→</span></a><a class="fx-btn fx-btn--line" href="https://docs.idmetagroup.com">Dokumentasi developer</a></div>
+    <span class="fx-meta">IDmeta Indonesia · Noble House lantai 30, Jl. Dr. Ide Anak Agung Gde Agung Kav E.4 No. 2, Kuningan, Jakarta Selatan 12950 &nbsp;|&nbsp; <a href="mailto:verify@idmetagroup.com">verify@idmetagroup.com</a></span>
+  </div>
+</section>
+
+<footer>
+    <div class="container">
+      <div class="ft-top">
+        <div class="ft-brand">
+          <a href="/" class="ft-logo"><img src="/brand_assets/IDmeta - Primary Logo Reverse.svg" alt="IDmeta" height="24"></a>
+          <p class="ft-tagline">Verifikasi identitas dan kepatuhan untuk Indonesia dan Asia Pasifik: e-KYC, KYB, screening APU PPT, dan pemantauan transaksi dalam satu platform dan satu API.</p>
+          <div class="ft-actions">
+            <a href="/kontak" class="btn-primary">Jadwalkan demo</a>
+            <a class="social-btn" href="https://www.linkedin.com/company/idmeta-group" target="_blank" rel="noopener noreferrer" aria-label="IDmeta di LinkedIn">in</a>
+          </div>
+        </div>
+        <div class="ft-cols" role="navigation" aria-label="Footer"><div class="ft-col"><h4>Solusi</h4><ul><li><a href="/ekyc-indonesia">e-KYC Indonesia</a></li><li><a href="/kyt">Pemantauan transaksi (KYT)</a></li><li><a href="/fraudphishing">Fraudphishing</a></li><li><a href="/kemitraan-delphix">Kemitraan Delphix</a></li></ul></div><div class="ft-col"><h4>Panduan</h4><ul><li><a href="/uu-pdp-ekyc">UU PDP untuk e-KYC</a></li><li><a href="/strategi-anti-fraud-ojk">Strategi anti fraud OJK</a></li><li><a href="/serangan-deepfake-ekyc">Serangan deepfake pada e-KYC</a></li><li><a href="/panduan-memilih-penyedia-ekyc">Memilih penyedia e-KYC</a></li></ul></div><div class="ft-col"><h4>Bandingkan</h4><ul><li><a href="/alternatif-jumio">IDmeta vs Jumio</a></li><li><a href="/alternatif-onfido">IDmeta vs Onfido</a></li></ul></div><div class="ft-col"><h4>Developer</h4><ul><li><a href="https://docs.idmetagroup.com/welcome" target="_blank" rel="noopener noreferrer" class="ft-ext">Dokumentasi</a></li><li><a href="https://docs.idmetagroup.com/api-reference/introduction" target="_blank" rel="noopener noreferrer" class="ft-ext">Referensi API</a></li><li><a href="https://docs.idmetagroup.com/integration-overview" target="_blank" rel="noopener noreferrer" class="ft-ext">Panduan integrasi</a></li><li><a href="https://docs.idmetagroup.com/verification-types" target="_blank" rel="noopener noreferrer" class="ft-ext">Katalog verifikasi</a></li><li><a href="https://docs.idmetagroup.com/resources/trust-flows/introduction" target="_blank" rel="noopener noreferrer" class="ft-ext">Trust Flows</a></li><li><a href="https://docs.idmetagroup.com/resources/data-handling-privacy" target="_blank" rel="noopener noreferrer" class="ft-ext">Penanganan data &amp; privasi</a></li></ul></div><div class="ft-col"><h4>Perusahaan</h4><ul><li><a href="https://www.linkedin.com/company/idmeta-group" target="_blank" rel="noopener noreferrer" class="ft-ext">Tentang IDmeta</a></li><li><a href="https://www.linkedin.com/company/idmeta-group" target="_blank" rel="noopener noreferrer" class="ft-ext">Karier</a></li><li><a href="/kontak">Hubungi kami</a></li><li><a href="https://idmetagroup.com/" target="_blank" rel="noopener noreferrer" class="ft-ext" lang="en" hreflang="en">English</a></li></ul></div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 IDmeta Pty Ltd · IDmeta Indonesia, Kuningan, Jakarta Selatan · Melbourne · Singapura · Kuala Lumpur · Manila</p>
+        <div class="footer-bottom-links">
+          <a href="/kebijakan-privasi">Kebijakan privasi</a>
+          <a href="mailto:verify@idmetagroup.com">verify@idmetagroup.com</a>
+        </div>
+      </div>
+    </div></footer>
+</body>
+</html>
