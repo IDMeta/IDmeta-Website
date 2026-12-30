@@ -34,11 +34,12 @@
 <link rel="icon" href="/favicon/favicon.ico" sizes="any">
 <link rel="icon" type="image/svg+xml" href="/favicon/favicon.svg">
 <link rel="apple-touch-icon" href="/favicon/apple-touch-icon.png">
-<link rel="preload" href="/fonts/URWGothic-Book.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/fonts/URWGothic-Demi.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" as="image" href="/brand_assets/forensic/hero-greenid-alternative.jpg" imagesrcset="/brand_assets/forensic/hero-greenid-alternative-1200.jpg 1200w, /brand_assets/forensic/hero-greenid-alternative.jpg 2400w" imagesizes="100vw">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/styles.css">
-<link rel="stylesheet" href="/forensic.css">
+<link rel="stylesheet" href="/guides.css">
+<link rel="stylesheet" href="/market.css">
 <script src="/scripts.js" defer></script>
 <script type="application/ld+json">
 {
@@ -190,117 +191,221 @@
 }
 </script>
 </head>
-<body data-page="dossier">
+<body data-page="guide">
 
 <nav></nav>
 
-<header class="fx-hero">
-  <img class="fx-hero-art" src="/brand_assets/forensic/hero-greenid-alternative.jpg" srcset="/brand_assets/forensic/hero-greenid-alternative-1200.jpg 1200w, /brand_assets/forensic/hero-greenid-alternative.jpg 2400w" sizes="100vw" width="2400" height="1100" alt="An ID card under a loupe beside the issuer&#x27;s register, with the matching record marked." fetchpriority="high">
-  <div class="fx-hero-body"><div class="fx-wrap"><div class="fx-hero-col">
-    <span class="fx-plate-no">Plate 12 · Parallax</span>
+<header class="g-hero">
+  <div class="container">
     <h1>Looking for a <em>greenID alternative</em>? Here's an honest comparison</h1>
     <p>GBG greenID is one of Australia&#x27;s best-known identity verification services, and for many businesses it&#x27;s the right choice. If your customers are spreading into Southeast Asia, here&#x27;s where IDmeta is different.</p>
-    <div class="fx-ctas"><a class="fx-btn fx-btn--solid" href="/contact">Book a demo <span aria-hidden="true">→</span></a><a class="fx-btn fx-btn--line" href="https://docs.idmetagroup.com">Developer docs</a></div>
-    <span class="fx-meta">Updated 29 December 2026 · 5 sources · IDmeta</span>
-  </div></div></div>
+    <div class="g-ctas"><a class="btn-primary-lg" href="/contact">Book a demo <span aria-hidden="true">→</span></a><a class="btn-outline-lg" href="https://docs.idmetagroup.com">Developer docs</a></div>
+    <span class="g-updated">Updated 29 December 2026 · 5 sources · IDmeta</span>
+  </div>
 </header>
 
-<main>
-<section class="fx-sec" aria-labelledby="short-answer">
-  <div class="fx-wrap fx-grid">
-    <div class="fx-margin"><div class="fx-margin-in"><span class="fx-num"><sup>§</sup>00</span><span class="fx-k">In brief</span></div></div>
+<main class="mk">
+
+<section class="mk-intro" aria-labelledby="short-answer">
+  <div class="container mk-intro-grid">
+    <div class="mk-answer">
+      <h2 class="mk-pill" id="short-answer"><span class="mk-pill-ic"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg></span>The short answer</h2>
+      <p>Choose <strong class="mk-hl">greenID</strong> if nearly all your customers are in Australia and New Zealand and you want broad local data-source matching from a long-established gateway provider. Choose <strong class="mk-hl">IDmeta</strong> if you need Australian DVS checks and also onboard customers in Southeast Asia: IDmeta runs DVS checks in Australia, PhilSys and other Philippine government checks, and Dukcapil checks in Indonesia where authorised, with biometrics, AML screening and KYB, through one API, SDK or no-code link.</p>
+    </div>
+    <aside class="mk-glance" aria-label="At a glance">
+      <p class="mk-glance-k">At a glance</p>
+      <dl>
+        <div class="mk-glance-row"><dt>Compared</dt><dd>IDmeta · GBG greenID</dd></div>
+        <div class="mk-glance-row"><dt>Both offer</dt><dd>Australian DVS checks</dd></div>
+        <div class="mk-glance-row"><dt>IDmeta adds</dt><dd class="mk-chips"><span>PhilSys</span><span>Dukcapil</span><span>KYB</span><span>e-Signature</span></dd></div>
+        <div class="mk-glance-row"><dt>Info as at</dt><dd>14 December 2026</dd></div>
+      </dl>
+    </aside>
+  </div>
+</section>
+
+<section class="mk-band mk-band--white mk-about" id="s1" aria-labelledby="s1-title">
+  <div class="container mk-about-grid">
     <div>
-      <h2 class="fx-h2" id="short-answer">The short answer</h2>
-      <div class="fx-answer">
-        <p class="fx-lede">Choose <b>greenID</b> if nearly all your customers are in Australia and New Zealand and you want broad local data-source matching from a long-established gateway provider. Choose <b>IDmeta</b> if you need Australian DVS checks and also onboard customers in Southeast Asia: IDmeta runs DVS checks in Australia, PhilSys and other Philippine government checks, and Dukcapil checks in Indonesia where authorised, with biometrics, AML screening and KYB, through one API, SDK or no-code link.</p>
-        <aside class="fx-glance" aria-label="At a glance"><p class="fx-glance-k"><span>At a glance</span><span>Plate 12</span></p><dl><div><dt>Compared</dt><dd>IDmeta · GBG greenID</dd></div><div><dt>Both offer</dt><dd>Australian DVS checks</dd></div><div><dt>IDmeta adds</dt><dd><span class="fx-chip">PhilSys</span><span class="fx-chip">Dukcapil</span><span class="fx-chip">KYB</span><span class="fx-chip">e-Signature</span></dd></div><div><dt>Info as at</dt><dd>14 December 2026</dd></div></dl></aside>
+      <span class="mk-kicker">About</span>
+      <h2 class="mk-h2 mk-h2--bal" id="s1-title">About greenID</h2>
+    </div>
+    <div class="mk-about-text">
+      <p>greenID is an identity verification service from GBG (GB Group). According to GBG, greenID started in Australia, has helped organisations in Australia and New Zealand with AML/CTF identity requirements since 2005, and was acquired by GBG in 2018 (<a href="https://www.gbg.com/au/news/greenid-offers-end-to-end-digital-identity-verification/">GBG press release</a>). Experian, which offers greenID in partnership with GBG, describes it as the largest approved Gateway Service Provider for Australia's DVS and New Zealand's Department of Internal Affairs (<a href="https://www.experian.com.au/business/solutions/identity-fraud/identity-verification">Experian</a>).</p>
+      <p>GBG highlights more than 24 datasets for Australian and New Zealand matching, a face-to-face option through Australia Post, and a ConnectID partnership for bank-backed digital identity (<a href="https://www.gbg.com/apac/identity-verification/10-reasons-to-choose-gbg-greenid/">GBG</a>, <a href="https://www.gbg.com/au/connectid-partnership/">GBG ConnectID</a>).</p>
+    </div>
+  </div>
+</section>
+
+<section class="mk-band mk-band--off" id="s2" aria-labelledby="s2-title">
+  <div class="container">
+    <div class="mk-head-split">
+      <div>
+        <span class="mk-kicker">At a glance</span>
+        <h2 class="mk-h2 mk-h2--bal" id="s2-title">Side by side</h2>
+      </div>
+      <p class="mk-lead">What each company says publicly, as at 14 December 2026.</p>
+    </div>
+    <div class="mk-tbl-wrap">
+      <table class="mk-tbl mk-tbl--two">
+        <thead><tr><td></td><th scope="col">IDmeta</th><th scope="col">GBG greenID (public information)</th></tr></thead>
+        <tbody>
+          <tr>
+            <th scope="row"><span class="mk-tbl-type"><span class="mk-ic-sq"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></span><span>Home market</span></span></th>
+            <td data-label="IDmeta">Asia-Pacific: Australia, Philippines, Indonesia, Malaysia, Singapore</td>
+            <td data-label="GBG greenID (public information)">Australia and New Zealand</td>
+          </tr>
+          <tr>
+            <th scope="row"><span class="mk-tbl-type"><span class="mk-ic-sq"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4.5 6v6c0 4.5 3.2 7.8 7.5 9 4.3-1.2 7.5-4.5 7.5-9V6z"/><path d="m9 12 2 2 4-4"/></svg></span><span>Australian DVS checks</span></span></th>
+            <td data-label="IDmeta">Yes, as an approved gateway service provider</td>
+            <td data-label="GBG greenID (public information)">Yes; described by Experian as the largest approved DVS gateway provider</td>
+          </tr>
+          <tr>
+            <th scope="row"><span class="mk-tbl-type"><span class="mk-ic-sq"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18M5 21V10M9.5 21V10M14.5 21V10M19 21V10M12 3l9 5H3z"/></svg></span><span>Southeast Asian government sources</span></span></th>
+            <td data-label="IDmeta">PhilSys, NBI, PRC, TIN/BIR, LTO (Philippines); Dukcapil where authorised (Indonesia)</td>
+            <td data-label="GBG greenID (public information)">Not described on greenID's Australian pages</td>
+          </tr>
+          <tr>
+            <th scope="row"><span class="mk-tbl-type"><span class="mk-ic-sq"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8V6a2 2 0 0 1 2-2h2M16 4h2a2 2 0 0 1 2 2v2M20 16v2a2 2 0 0 1-2 2h-2M8 20H6a2 2 0 0 1-2-2v-2M9 10h.01M15 10h.01M9.5 15a3.5 3.5 0 0 0 5 0"/></svg></span><span>Biometrics and liveness</span></span></th>
+            <td data-label="IDmeta">Passive liveness, face match, deepfake and injection-attack signals</td>
+            <td data-label="GBG greenID (public information)">Biometric and document verification, per GBG</td>
+          </tr>
+          <tr>
+            <th scope="row"><span class="mk-tbl-type"><span class="mk-ic-sq"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h4l2.5-6 5 12 2.5-6h4"/></svg></span><span>AML screening</span></span></th>
+            <td data-label="IDmeta">PEP, sanctions and adverse media with ongoing monitoring</td>
+            <td data-label="GBG greenID (public information)">PEP and sanctions checks, per GBG</td>
+          </tr>
+          <tr>
+            <th scope="row"><span class="mk-tbl-type"><span class="mk-ic-sq"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4.5 20.5c1-4 4-6 7.5-6s6.5 2 7.5 6"/></svg></span><span>KYB and UBO</span></span></th>
+            <td data-label="IDmeta">Australia, Philippines, Indonesia and Malaysia KYB; Australia and Malaysia UBO</td>
+            <td data-label="GBG greenID (public information)">Not compared here</td>
+          </tr>
+          <tr>
+            <th scope="row"><span class="mk-tbl-type"><span class="mk-ic-sq"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg></span><span>Extras</span></span></th>
+            <td data-label="IDmeta">Custom forms and e-signature in the same journey</td>
+            <td data-label="GBG greenID (public information)">Australia Post face-to-face option; ConnectID</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="mk-tbl-note">“Not compared here” means we didn't find a clear public statement to compare against. Ask them directly.</p>
+  </div>
+</section>
+
+<section class="mk-band mk-band--white mk-suits" id="s3" aria-labelledby="s3-title">
+  <div class="container">
+    <span class="mk-kicker">Honest fit</span>
+    <h2 class="mk-h2" id="s3-title">Which one fits you better</h2>
+    <div class="mk-duo mk-duo--even">
+      <article class="mk-party">
+        <h3>greenID may suit you better if</h3>
+        <ul class="mk-checks">
+          <li>Your customers are overwhelmingly Australian or New Zealand residents and you want the widest range of local matching datasets.</li>
+          <li>You need an in-person fallback through Australia Post.</li>
+          <li>You're already on GBG's global platform and want one vendor relationship.</li>
+        </ul>
+      </article>
+      <article class="mk-party mk-party--deep">
+        <h3>IDmeta may suit you better if</h3>
+        <ul class="mk-checks">
+          <li>You onboard customers in Australia and the Philippines or Indonesia, and want government-source checks in each without a second vendor.</li>
+          <li>You want identity checks, AML screening, KYB, custom forms and e-signature in one configurable journey.</li>
+          <li>You'd like a regional team with local entities in Melbourne, Manila, Jakarta, Kuala Lumpur and Singapore.</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="mk-band mk-band--deep" id="s4" aria-labelledby="s4-title">
+  <div class="container">
+    <span class="mk-kicker">Buying</span>
+    <h2 class="mk-h2" id="s4-title">Questions to ask any provider</h2>
+    <ol class="mk-qs">
+      <li><span class="mk-cl-n" aria-hidden="true">01</span><p>Which government sources are live today in each market we operate in, and is access authorised directly or through a third party?</p></li>
+      <li><span class="mk-cl-n" aria-hidden="true">02</span><p>Which checks run in one API call, and which need a separate contract or integration?</p></li>
+      <li><span class="mk-cl-n" aria-hidden="true">03</span><p>Is AML, PEP and sanctions screening built in, with ongoing monitoring?</p></li>
+      <li><span class="mk-cl-n" aria-hidden="true">04</span><p>Can we verify businesses, directors and beneficial owners on the same platform?</p></li>
+      <li><span class="mk-cl-n" aria-hidden="true">05</span><p>Where is personal data processed and stored for each market?</p></li>
+      <li><span class="mk-cl-n" aria-hidden="true">06</span><p>How does pricing change when we add a market or a check?</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="mk-band mk-band--off mk-about mk-about--sm" id="s5" aria-labelledby="s5-title">
+  <div class="container mk-about-grid">
+    <div>
+      <span class="mk-kicker">Fine print</span>
+      <h2 class="mk-h2 mk-h2--bal" id="s5-title">How we compiled this</h2>
+    </div>
+    <div class="mk-about-text">
+      <p>Competitor information comes from each company's public website and announcements as at 14 December 2026, and may have changed since. Product names and trademarks belong to their owners; IDmeta isn't affiliated with them. Spotted something out of date? Email verify@idmetagroup.com and we'll fix it.</p>
+    </div>
+  </div>
+</section>
+
+<section class="mk-band mk-band--white" id="faq" aria-labelledby="faq-title">
+  <div class="container mk-faq-grid">
+    <div class="mk-faq-side">
+      <span class="mk-kicker">FAQ</span>
+      <h2 class="mk-h2" id="faq-title">Frequently asked questions</h2>
+      <div class="mk-ask">
+        <h3>Still have a question?</h3>
+        <p>Talk it through with our team, using your own markets and use case.</p>
+        <div class="mk-ask-ctas"><a class="mk-btn" href="/contact">Book a demo</a><a class="mk-link" href="mailto:verify@idmetagroup.com">Email us <svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
       </div>
     </div>
-  </div>
-</section>
-<section class="fx-sec " id="s1" aria-labelledby="s1-title">
-  <div class="fx-wrap fx-grid">
-    <div class="fx-margin"><div class="fx-margin-in"><span class="fx-num"><sup>§</sup>01</span><span class="fx-k">About</span></div></div>
-    <div>
-      <h2 class="fx-h2" id="s1-title">About greenID</h2>
-      
-      <div class="fx-prose"><p>greenID is an identity verification service from GBG (GB Group). According to GBG, greenID started in Australia, has helped organisations in Australia and New Zealand with AML/CTF identity requirements since 2005, and was acquired by GBG in 2018 (<a href="https://www.gbg.com/au/news/greenid-offers-end-to-end-digital-identity-verification/">GBG press release</a>). Experian, which offers greenID in partnership with GBG, describes it as the largest approved Gateway Service Provider for Australia's DVS and New Zealand's Department of Internal Affairs (<a href="https://www.experian.com.au/business/solutions/identity-fraud/identity-verification">Experian</a>).</p><p>GBG highlights more than 24 datasets for Australian and New Zealand matching, a face-to-face option through Australia Post, and a ConnectID partnership for bank-backed digital identity (<a href="https://www.gbg.com/apac/identity-verification/10-reasons-to-choose-gbg-greenid/">GBG</a>, <a href="https://www.gbg.com/au/connectid-partnership/">GBG ConnectID</a>).</p></div>
+    <div class="mk-faq g-faq">
+      <details open><summary><span class="mk-faq-n" aria-hidden="true">01</span><span class="mk-faq-q">Is IDmeta a DVS provider like greenID?</span><span class="mk-faq-ic" aria-hidden="true"></span></summary><div class="mk-faq-a"><p>Yes. IDmeta is also an approved DVS gateway service provider (IVS agreements register, in force since 12 August 2025), so passports, driver licences, Medicare cards and birth certificates are checked against issuer records.</p></div></details>
+      <details><summary><span class="mk-faq-n" aria-hidden="true">02</span><span class="mk-faq-q">Can IDmeta verify customers outside Australia?</span><span class="mk-faq-ic" aria-hidden="true"></span></summary><div class="mk-faq-a"><p>Yes. IDmeta checks customers in the Philippines (PhilSys, NBI, PRC, TIN/BIR, LTO) and Indonesia (Dukcapil, where authorised), and runs document, biometric and AML checks in Malaysia and Singapore.</p></div></details>
+      <details><summary><span class="mk-faq-n" aria-hidden="true">03</span><span class="mk-faq-q">Does IDmeta support Tranche 2 firms?</span><span class="mk-faq-ic" aria-hidden="true"></span></summary><div class="mk-faq-a"><p>Yes. Identity verification, KYB and UBO checks and AML screening that Tranche 2 firms can use in customer due diligence, including through a no-code hosted link.</p></div></details>
+      <details><summary><span class="mk-faq-n" aria-hidden="true">04</span><span class="mk-faq-q">Can we run IDmeta alongside greenID?</span><span class="mk-faq-ic" aria-hidden="true"></span></summary><div class="mk-faq-a"><p>Yes. Some businesses keep their Australian provider and add IDmeta for Southeast Asia, or route by country through one API.</p></div></details>
     </div>
   </div>
 </section>
-<section class="fx-sec fx-paper2" id="s2" aria-labelledby="s2-title">
-  <div class="fx-wrap fx-grid">
-    <div class="fx-margin"><div class="fx-margin-in"><span class="fx-num"><sup>§</sup>02</span><span class="fx-k">At a glance</span></div></div>
+
+<section class="mk-refs" id="sources" aria-labelledby="sources-title">
+  <div class="container mk-refs-grid">
     <div>
-      <h2 class="fx-h2" id="s2-title">Side by side</h2>
-      <p class="fx-lead">What each company says publicly, as at 14 December 2026.</p>
-      <div class="fx-table-wrap"><table class="fx-table"><thead><tr><th scope="col"></th><th scope="col">IDmeta</th><th scope="col">GBG greenID (public information)</th></tr></thead><tbody><tr><td>Home market</td><td data-label="IDmeta">Asia-Pacific: Australia, Philippines, Indonesia, Malaysia, Singapore</td><td data-label="GBG greenID (public information)">Australia and New Zealand</td></tr><tr><td>Australian DVS checks</td><td data-label="IDmeta">Yes, as an approved gateway service provider</td><td data-label="GBG greenID (public information)">Yes; described by Experian as the largest approved DVS gateway provider</td></tr><tr><td>Southeast Asian government sources</td><td data-label="IDmeta">PhilSys, NBI, PRC, TIN/BIR, LTO (Philippines); Dukcapil where authorised (Indonesia)</td><td data-label="GBG greenID (public information)">Not described on greenID's Australian pages</td></tr><tr><td>Biometrics and liveness</td><td data-label="IDmeta">Passive liveness, face match, deepfake and injection-attack signals</td><td data-label="GBG greenID (public information)">Biometric and document verification, per GBG</td></tr><tr><td>AML screening</td><td data-label="IDmeta">PEP, sanctions and adverse media with ongoing monitoring</td><td data-label="GBG greenID (public information)">PEP and sanctions checks, per GBG</td></tr><tr><td>KYB and UBO</td><td data-label="IDmeta">Australia, Philippines, Indonesia and Malaysia KYB; Australia and Malaysia UBO</td><td data-label="GBG greenID (public information)">Not compared here</td></tr><tr><td>Extras</td><td data-label="IDmeta">Custom forms and e-signature in the same journey</td><td data-label="GBG greenID (public information)">Australia Post face-to-face option; ConnectID</td></tr></tbody></table></div><p class="fx-note">“Not compared here” means we didn't find a clear public statement to compare against. Ask them directly.</p>
+      <span class="mk-kicker">References</span>
+      <h2 class="mk-h2" id="sources-title">Sources</h2>
     </div>
+    <ol>
+      <li><a href="https://www.gbg.com/au/news/greenid-offers-end-to-end-digital-identity-verification/" rel="noopener">GBG, greenID offers end-to-end digital identity verification</a></li>
+      <li><a href="https://www.experian.com.au/business/solutions/identity-fraud/identity-verification" rel="noopener">Experian, Identity verification (greenID)</a></li>
+      <li><a href="https://www.gbg.com/apac/identity-verification/10-reasons-to-choose-gbg-greenid/" rel="noopener">GBG, 10 reasons to choose GBG greenID</a></li>
+      <li><a href="https://www.gbg.com/au/connectid-partnership/" rel="noopener">GBG, ConnectID partnership</a></li>
+      <li><a href="https://ivsregister.ag.gov.au/?query=60656509992" rel="noopener">Attorney-General&#x27;s Department, IVS agreements register (IDmeta Pty Ltd)</a></li>
+    </ol>
   </div>
 </section>
-<section class="fx-sec " id="s3" aria-labelledby="s3-title">
-  <div class="fx-wrap fx-grid">
-    <div class="fx-margin"><div class="fx-margin-in"><span class="fx-num"><sup>§</sup>03</span><span class="fx-k">Honest fit</span></div></div>
-    <div>
-      <h2 class="fx-h2" id="s3-title">Which one fits you better</h2>
-      
-      <div class="fx-fit"><div><h3>greenID may suit you better if</h3><ul><li>Your customers are overwhelmingly Australian or New Zealand residents and you want the widest range of local matching datasets.</li><li>You need an in-person fallback through Australia Post.</li><li>You're already on GBG's global platform and want one vendor relationship.</li></ul></div><div><h3>IDmeta may suit you better if</h3><ul><li>You onboard customers in Australia and the Philippines or Indonesia, and want government-source checks in each without a second vendor.</li><li>You want identity checks, AML screening, KYB, custom forms and e-signature in one configurable journey.</li><li>You'd like a regional team with local entities in Melbourne, Manila, Jakarta, Kuala Lumpur and Singapore.</li></ul></div></div>
+
+<section class="mk-more" aria-labelledby="more-title">
+  <div class="container">
+    <span class="mk-kicker">Keep reading</span>
+    <h2 class="mk-h2" id="more-title">Related guides</h2>
+    <div class="mk-more-grid mk-more-grid--ic">
+      <a class="mk-more-card" href="/identity-verification-australia"><span class="mk-ic-sq"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4.5 6v6c0 4.5 3.2 7.8 7.5 9 4.3-1.2 7.5-4.5 7.5-9V6z"/><path d="m9 12 2 2 4-4"/></svg></span><h3>Australia identity verification</h3><p>DVS checks and what Tranche 2 asks for.</p><span class="mk-link">Read guide <svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+      <a class="mk-more-card" href="/first-aml-alternative"><span class="mk-ic-sq"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg></span><h3>First AML alternative</h3><p>Workflow platform or verification layer: which you need.</p><span class="mk-link">Read guide <svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+      <a class="mk-more-card" href="/stolen-id-documents-data-breach"><span class="mk-ic-sq"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2"/><path d="M6.5 16c.5-1.3 1.4-2 2.5-2s2 .7 2.5 2M14 10h4M14 13.5h3"/></svg></span><h3>Stolen ID documents</h3><p>Why matching details aren&#x27;t proof after a breach.</p><span class="mk-link">Read guide <svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+      <a class="mk-more-card" href="/apac-identity-verification-guide"><span class="mk-ic-sq"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></span><h3>APAC buyer&#x27;s guide</h3><p>Five kinds of provider and twelve questions to ask.</p><span class="mk-link">Read guide <svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
     </div>
-  </div>
-</section>
-<section class="fx-sec fx-ink" id="s4" aria-labelledby="s4-title">
-  <div class="fx-wrap fx-grid">
-    <div class="fx-margin"><div class="fx-margin-in"><span class="fx-num"><sup>§</sup>04</span><span class="fx-k">Buying</span></div></div>
-    <div>
-      <h2 class="fx-h2" id="s4-title">Questions to ask any provider</h2>
-      
-      <ol class="fx-qs"><li>Which government sources are live today in each market we operate in, and is access authorised directly or through a third party?</li><li>Which checks run in one API call, and which need a separate contract or integration?</li><li>Is AML, PEP and sanctions screening built in, with ongoing monitoring?</li><li>Can we verify businesses, directors and beneficial owners on the same platform?</li><li>Where is personal data processed and stored for each market?</li><li>How does pricing change when we add a market or a check?</li></ol>
-    </div>
-  </div>
-</section>
-<section class="fx-sec fx-paper2" id="s5" aria-labelledby="s5-title">
-  <div class="fx-wrap fx-grid">
-    <div class="fx-margin"><div class="fx-margin-in"><span class="fx-num"><sup>§</sup>05</span><span class="fx-k">Fine print</span></div></div>
-    <div>
-      <h2 class="fx-h2" id="s5-title">How we compiled this</h2>
-      
-      <div class="fx-prose"><p>Competitor information comes from each company's public website and announcements as at 14 December 2026, and may have changed since. Product names and trademarks belong to their owners; IDmeta isn't affiliated with them. Spotted something out of date? Email verify@idmetagroup.com and we'll fix it.</p></div>
-    </div>
-  </div>
-</section>
-<section class="fx-sec fx-ink" id="faq" aria-labelledby="faq-title">
-  <div class="fx-wrap fx-grid">
-    <div class="fx-margin"><div class="fx-margin-in"><span class="fx-num"><sup>§</sup>06</span><span class="fx-k">Questions</span></div></div>
-    <div>
-      <h2 class="fx-h2" id="faq-title">Frequently asked questions</h2>
-      <div class="fx-faq"><details open><summary><span class="fx-label">Q.01</span>Is IDmeta a DVS provider like greenID?</summary><p>Yes. IDmeta is also an approved DVS gateway service provider (IVS agreements register, in force since 12 August 2025), so passports, driver licences, Medicare cards and birth certificates are checked against issuer records.</p></details><details><summary><span class="fx-label">Q.02</span>Can IDmeta verify customers outside Australia?</summary><p>Yes. IDmeta checks customers in the Philippines (PhilSys, NBI, PRC, TIN/BIR, LTO) and Indonesia (Dukcapil, where authorised), and runs document, biometric and AML checks in Malaysia and Singapore.</p></details><details><summary><span class="fx-label">Q.03</span>Does IDmeta support Tranche 2 firms?</summary><p>Yes. Identity verification, KYB and UBO checks and AML screening that Tranche 2 firms can use in customer due diligence, including through a no-code hosted link.</p></details><details><summary><span class="fx-label">Q.04</span>Can we run IDmeta alongside greenID?</summary><p>Yes. Some businesses keep their Australian provider and add IDmeta for Southeast Asia, or route by country through one API.</p></details></div>
-      <div class="fx-ask">Still have a question? Talk it through with our team, using your own markets and use case.
-        <div class="fx-ctas"><a class="fx-btn fx-btn--solid" href="/contact">Book a demo</a><a class="fx-btn fx-btn--line" href="mailto:verify@idmetagroup.com">Email us</a></div></div>
-    </div>
-  </div>
-</section>
-<section class="fx-sec" id="sources" aria-labelledby="sources-title">
-  <div class="fx-wrap fx-grid">
-    <div class="fx-margin"><div class="fx-margin-in"><span class="fx-k">References</span></div></div>
-    <div><h2 class="fx-h2" id="sources-title">Sources</h2><ol class="fx-src"><li><a href="https://www.gbg.com/au/news/greenid-offers-end-to-end-digital-identity-verification/" rel="noopener">GBG, greenID offers end-to-end digital identity verification</a></li><li><a href="https://www.experian.com.au/business/solutions/identity-fraud/identity-verification" rel="noopener">Experian, Identity verification (greenID)</a></li><li><a href="https://www.gbg.com/apac/identity-verification/10-reasons-to-choose-gbg-greenid/" rel="noopener">GBG, 10 reasons to choose GBG greenID</a></li><li><a href="https://www.gbg.com/au/connectid-partnership/" rel="noopener">GBG, ConnectID partnership</a></li><li><a href="https://ivsregister.ag.gov.au/?query=60656509992" rel="noopener">Attorney-General&#x27;s Department, IVS agreements register (IDmeta Pty Ltd)</a></li></ol></div>
-  </div>
-</section>
-<section class="fx-sec fx-ink" aria-labelledby="more-title">
-  <div class="fx-wrap">
-    <span class="fx-k">Keep reading</span>
-    <h2 class="fx-h2" id="more-title" style="margin-top:16px;margin-bottom:40px">Related guides</h2>
-    <div class="fx-related"><a class="fx-related-card" href="/identity-verification-australia"><img src="/brand_assets/forensic/thumb-identity-verification-australia.jpg" width="720" height="405" alt="" loading="lazy"><div class="fx-rc"><h3>Australia identity verification</h3><p>DVS checks and what Tranche 2 asks for.</p></div></a><a class="fx-related-card" href="/first-aml-alternative"><img src="/brand_assets/forensic/thumb-first-aml-alternative.jpg" width="720" height="405" alt="" loading="lazy"><div class="fx-rc"><h3>First AML alternative</h3><p>Workflow platform or verification layer: which you need.</p></div></a><a class="fx-related-card" href="/stolen-id-documents-data-breach"><img src="/brand_assets/forensic/thumb-stolen-id-documents-data-breach.jpg" width="720" height="405" alt="" loading="lazy"><div class="fx-rc"><h3>Stolen ID documents</h3><p>Why matching details aren&#x27;t proof after a breach.</p></div></a><a class="fx-related-card" href="/apac-identity-verification-guide"><img src="/brand_assets/forensic/thumb-apac-identity-verification-guide.jpg" width="720" height="405" alt="" loading="lazy"><div class="fx-rc"><h3>APAC buyer&#x27;s guide</h3><p>Five kinds of provider and twelve questions to ask.</p></div></a></div>
   </div>
 </section>
 </main>
 
-<section class="fx-cta" aria-label="Book a demo">
-  <div class="fx-wrap">
-    <span class="fx-k">Plate 12 · Parallax</span>
-    <h2>See a Trust Flow set up for your markets and use case</h2>
-    <p>Twenty minutes with our team, using your markets and your onboarding requirements.</p>
-    <div class="fx-ctas"><a class="fx-btn fx-btn--solid" href="/contact">Book a demo <span aria-hidden="true">→</span></a><a class="fx-btn fx-btn--line" href="https://docs.idmetagroup.com">Developer docs</a></div>
-    <span class="fx-meta">AU · SG · MY · PH · ID &nbsp;|&nbsp; <a href="mailto:verify@idmetagroup.com">verify@idmetagroup.com</a></span>
+<section class="cta-banner mk-cta" aria-label="Book a demo">
+  <div class="container">
+    <div class="cta-inner">
+      <img src="/brand_assets/IDmeta - Primary Logo Reverse.svg" alt="IDmeta">
+      <h2>See a Trust Flow set up for your markets and use case</h2>
+      <p>Twenty minutes with our team, using your markets and your onboarding requirements.</p>
+      <div class="cta-buttons">
+        <a href="/contact" class="btn-primary-lg">Book a demo <span aria-hidden="true">→</span></a>
+        <a href="https://docs.idmetagroup.com" class="btn-outline-lg">Developer docs</a>
+      </div>
+      <p class="mk-cta-meta">AU · SG · MY · PH · ID &nbsp;|&nbsp; <a href="mailto:verify@idmetagroup.com">verify@idmetagroup.com</a></p>
+    </div>
   </div>
 </section>
 

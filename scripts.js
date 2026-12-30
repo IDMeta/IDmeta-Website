@@ -14,7 +14,8 @@
       ['/ekyc-indonesia', 'id', 'eKYC Indonesia'],
       ['/ekyc-malaysia', 'my', 'eKYC Malaysia'],
       ['/identity-verification-australia', 'au', 'eKYC Australia'],
-      ['/fraudphishing', '', 'Fraudphishing (scam takedown)']
+      ['hr'],
+      ['/fraudphishing', '', 'Fraudphishing - Scam Takedown']
     ]],
     ['Resources', [
       ['/apac-identity-verification-guide', '', 'APAC Buyer\'s Guide'],
@@ -39,14 +40,15 @@
           <div class="nav-dd${lang ? ' nav-dd--lang' : ''}"${lang ? ` lang="${lang}"` : ''}>
             <button type="button" class="nav-dd-btn${items.some(([href]) => href === path) ? ' active' : ''}" aria-haspopup="true" aria-expanded="false">${lang ? `<img class="nav-flag" src="/brand_assets/flags/${lang}.svg" alt="" width="24" height="16">` : ''}${label}<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
             <div class="nav-dd-menu" role="menu" aria-label="${label}">${items.map(([href, flag, text]) =>
-              `<a href="${href}" role="menuitem"${ext(href)}${href === path ? ' class="active" aria-current="page"' : ''}>${flag ? `<img class="nav-flag" src="/brand_assets/flags/${flag}.svg" alt="" width="24" height="16">` : ''}${text}</a>`).join('')}</div>
+              href === 'hr' ? '<hr class="nav-sep">' : `<a href="${href}" role="menuitem"${ext(href)}${href === path ? ' class="active" aria-current="page"' : ''}>${flag ? `<img class="nav-flag" src="/brand_assets/flags/${flag}.svg" alt="" width="24" height="16">` : ''}${text}</a>`).join('')}</div>
           </div>`;
   const mobileHtml = ([label, items, lang]) => `
           <span class="mobile-group"${lang ? ` lang="${lang}"` : ''}>${lang ? `<img class="nav-flag" src="/brand_assets/flags/${lang}.svg" alt="" width="24" height="16">` : ''}${label}</span>${items.map(([href, , text]) =>
-            `<a href="${href}" class="mobile-sub${href === path ? ' active' : ''}"${ext(href)}>${text}</a>`).join('')}`;
+            href === 'hr' ? '<hr class="nav-sep">' : `<a href="${href}" class="mobile-sub${href === path ? ' active' : ''}"${ext(href)}>${text}</a>`).join('')}`;
   nav.innerHTML = `
     <div class="container">
       <div class="nav-inner">
+        <button type="button" class="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span><span></span></button>
         <a href="${home}" class="nav-logo"><img src="/brand_assets/IDmeta - Primary Logo Reverse.svg" alt="IDmeta"></a>
         <div class="nav-links">
           <a href="${home}"${isHome ? ' class="active"' : ''}>Home</a>
@@ -58,9 +60,7 @@
         <div class="nav-actions">
           <a href="/contact" class="btn-primary">Book a demo</a>
         </div>
-        <input type="checkbox" id="nav-toggle" class="nav-toggle-input">
-        <label for="nav-toggle" class="nav-toggle" aria-label="Toggle menu"><span></span><span></span><span></span></label>
-        <div class="mobile-menu">
+        <div class="mobile-menu" id="mobile-menu">
           <a href="/">Home</a>
           <a href="${platform}">Products</a>
           ${menus.map(mobileHtml).join('')}
@@ -70,8 +70,24 @@
       </div>
     </div>`;
 
-  const toggle = nav.querySelector('.nav-toggle-input');
-  nav.querySelectorAll('.mobile-menu a').forEach(a => a.addEventListener('click', () => { toggle.checked = false; }));
+  const toggle = nav.querySelector('.nav-toggle');
+  const setMenu = open => toggle.setAttribute('aria-expanded', String(open));
+  toggle.addEventListener('click', () => setMenu(toggle.getAttribute('aria-expanded') !== 'true'));
+  nav.querySelectorAll('.mobile-menu a').forEach(a => a.addEventListener('click', () => setMenu(false)));
+  nav.addEventListener('keydown', e => {
+    if(e.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true'){ setMenu(false); toggle.focus(); }
+  });
+
+  const content = document.querySelector('main') || nav.nextElementSibling;
+  if(content){
+    if(!content.id) content.id = 'main-content';
+    const skip = document.createElement('a');
+    skip.className = 'skip-link';
+    skip.href = '#' + content.id;
+    skip.textContent = document.documentElement.lang === 'id' ? 'Langsung ke konten' : 'Skip to content';
+    skip.addEventListener('click', () => { content.tabIndex = -1; content.focus({preventScroll: true}); });
+    document.body.prepend(skip);
+  }
 
   const dds = [...nav.querySelectorAll('.nav-dd')];
   const setDd = (dd, open) => {
@@ -107,6 +123,7 @@
       ['/ekyc-indonesia', 'eKYC Indonesia'],
       ['/ekyc-malaysia', 'eKYC Malaysia'],
       ['/identity-verification-australia', 'eKYC Australia'],
+      ['hr'],
       ['/kyt', 'Transaction monitoring'],
       ['/fraudphishing', 'Fraudphishing']
     ]],
@@ -140,6 +157,7 @@
   ];
   const esc = t => t.replace(/&/g, '&amp;');
   const link = ([href, text, lang]) => {
+    if(href === 'hr') return '<li><hr class="ft-sep"></li>';
     const ext = /^https?:/.test(href);
     return `<li><a href="${href}"${ext ? ' target="_blank" rel="noopener noreferrer" class="ft-ext"' : ''}${lang ? ` lang="${lang}" hreflang="${lang}"` : ''}>${esc(text)}</a></li>`;
   };
@@ -290,7 +308,7 @@ const markets = {
   if(!grid) return;
   const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const cards = [...grid.querySelectorAll('.case-card')];
-  const heroes = [...grid.querySelectorAll('.case-hero .val')];
+  const heroes = [...grid.querySelectorAll('.case-hero .val[data-target]')]; // text values such as "DVS" don't count up
   if(!reduced){
     grid.classList.add('case-reveal');
     cards.forEach((c,k)=>c.style.setProperty('--d',(k*130)+'ms'));

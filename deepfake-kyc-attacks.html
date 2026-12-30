@@ -37,11 +37,12 @@
 <link rel="icon" href="/favicon/favicon.ico" sizes="any">
 <link rel="icon" type="image/svg+xml" href="/favicon/favicon.svg">
 <link rel="apple-touch-icon" href="/favicon/apple-touch-icon.png">
-<link rel="preload" href="/fonts/URWGothic-Book.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/fonts/URWGothic-Demi.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" as="image" href="/brand_assets/forensic/hero-deepfake-kyc-attacks.jpg" imagesrcset="/brand_assets/forensic/hero-deepfake-kyc-attacks-1200.jpg 1200w, /brand_assets/forensic/hero-deepfake-kyc-attacks.jpg 2400w" imagesizes="100vw">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/styles.css">
-<link rel="stylesheet" href="/forensic.css">
+<link rel="stylesheet" href="/guides.css">
+<link rel="stylesheet" href="/market.css">
 <script src="/scripts.js" defer></script>
 <script type="application/ld+json">
 {
@@ -214,127 +215,307 @@
 }
 </script>
 </head>
-<body data-page="dossier">
+<body data-page="guide">
 
 <nav></nav>
 
-<header class="fx-hero">
-  <img class="fx-hero-art" src="/brand_assets/forensic/hero-deepfake-kyc-attacks.jpg" srcset="/brand_assets/forensic/hero-deepfake-kyc-attacks-1200.jpg 1200w, /brand_assets/forensic/hero-deepfake-kyc-attacks.jpg 2400w" sizes="100vw" width="2400" height="1100" alt="A field of hand-drawn rings, one of them perfectly regular, marked as the injected sample." fetchpriority="high">
-  <div class="fx-hero-body"><div class="fx-wrap"><div class="fx-hero-col">
-    <span class="fx-plate-no">Plate 01 · Presence</span>
+<header class="g-hero">
+  <div class="container">
     <h1>Deepfake attacks on <em>eKYC</em>: how they work, and how to stop them</h1>
     <p>A face on a screen used to be good evidence. Not any more. Here&#x27;s how fraudsters use AI to get past remote onboarding, what the testing standards really cover, and which checks still hold.</p>
-    <div class="fx-ctas"><a class="fx-btn fx-btn--solid" href="/contact">Book a demo <span aria-hidden="true">→</span></a><a class="fx-btn fx-btn--line" href="https://docs.idmetagroup.com">Developer docs</a></div>
-    <span class="fx-meta">Updated 29 December 2026 · 7 sources · IDmeta · <a href="/id/serangan-deepfake-ekyc" hreflang="id" lang="id">Baca dalam Bahasa Indonesia</a></span>
-  </div></div></div>
+    <div class="g-ctas"><a class="btn-primary-lg" href="/contact">Book a demo <span aria-hidden="true">→</span></a><a class="btn-outline-lg" href="https://docs.idmetagroup.com">Developer docs</a></div>
+  </div>
 </header>
 
-<main>
-<section class="fx-sec" aria-labelledby="short-answer">
-  <div class="fx-wrap fx-grid">
-    <div class="fx-margin"><div class="fx-margin-in"><span class="fx-num"><sup>§</sup>00</span><span class="fx-k">In brief</span></div></div>
-    <div>
-      <h2 class="fx-h2" id="short-answer">The short answer</h2>
-      <div class="fx-answer">
-        <p class="fx-lede">Fraudsters use AI in three ways to beat remote identity checks. They hold something fake up to the camera (a <b>presentation attack</b>). They feed a synthetic video straight into the app so the camera never sees a real person (an <b>injection attack</b>). Or they submit an <b>AI-made fake ID</b>. In November 2024 the US Treasury's FinCEN warned banks it was seeing more suspicious activity reports describing exactly this. No single check stops all three. What works is layers: document forensics, independently tested liveness, injection detection, a face match, and a check against government records, such as Dukcapil or the DVS, where it's available.</p>
-        <aside class="fx-glance" aria-label="At a glance"><p class="fx-glance-k"><span>At a glance</span><span>Plate 01</span></p><dl><div><dt>Attack routes</dt><dd><span class="fx-chip">Presentation</span><span class="fx-chip">Injection</span><span class="fx-chip">Fake ID</span></dd></div><div><dt>Liveness standard</dt><dd>ISO/IEC 30107-3</dd></div><div><dt>Injection standard</dt><dd>CEN/TS 18099 (Nov 2024)</dd></div><div><dt>Regulator warning</dt><dd>FinCEN FIN-2024-Alert004</dd></div></dl></aside>
+<main class="mk">
+
+<section class="mk-intro" aria-labelledby="short-answer">
+  <div class="container mk-intro-grid">
+    <div class="mk-answer">
+      <h2 class="mk-pill" id="short-answer"><span class="mk-pill-ic"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg></span>The short answer</h2>
+      <p>Fraudsters use AI in three ways to beat remote identity checks. They hold something fake up to the camera (a <strong class="mk-hl">presentation attack</strong>). They feed a synthetic video straight into the app so the camera never sees a real person (an <strong class="mk-hl">injection attack</strong>). Or they submit an <strong class="mk-hl">AI-made fake ID</strong>. In November 2024 the US Treasury's FinCEN warned banks it was seeing more suspicious activity reports describing exactly this. No single check stops all three. What works is layers: document forensics, independently tested liveness, injection detection, a face match, and a check against government records, such as Dukcapil or the DVS, where it's available.</p>
+    </div>
+    <aside class="mk-glance" aria-label="At a glance">
+      <p class="mk-glance-k">At a glance</p>
+      <dl>
+        <div class="mk-glance-row"><dt>Attack routes</dt><dd class="mk-chips"><span>Presentation</span><span>Injection</span><span>Fake ID</span></dd></div>
+        <div class="mk-glance-row"><dt>Liveness standard</dt><dd>ISO/IEC 30107-3</dd></div>
+        <div class="mk-glance-row"><dt>Injection standard</dt><dd>CEN/TS 18099 (Nov 2024)</dd></div>
+        <div class="mk-glance-row"><dt>Regulator warning</dt><dd>FinCEN FIN-2024-Alert004</dd></div>
+      </dl>
+    </aside>
+  </div>
+</section>
+
+<section class="mk-band mk-band--off" id="s1" aria-labelledby="s1-title">
+  <div class="container">
+    <div class="mk-head-split">
+      <div>
+        <span class="mk-kicker">The attacks</span>
+        <h2 class="mk-h2 mk-h2--bal" id="s1-title">Three ways AI gets used against eKYC</h2>
+      </div>
+      <p class="mk-lead">We explain each one only as far as you need to judge your defences, not how to do it.</p>
+    </div>
+    <div class="mk-reg-grid">
+      <article class="mk-reg-card mk-attack">
+        <div class="mk-reg-top"><span class="mk-ic-sq"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h11a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H4a1 1 0 0 1-1-1V8a1 1 0 0 1 1-1zM17 11l4-2.5v7L17 13"/></svg></span></div>
+        <h3>Presentation attacks</h3>
+        <p>Something fake is shown to a real camera: a printed photo, a video playing on another screen, a mask. Liveness detection exists to catch this, and <a href="https://www.iso.org/standard/79520.html">ISO/IEC 30107-3</a> is how it gets tested.</p>
+        <div class="mk-stops"><h4><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4.5 6v6c0 4.5 3.2 7.8 7.5 9 4.3-1.2 7.5-4.5 7.5-9V6z"/><path d="m9 12 2 2 4-4"/></svg>What stops it</h4><p>Passive liveness that confirms a living person is in front of the camera, tested by an independent lab.</p></div>
+      </article>
+      <article class="mk-reg-card mk-attack mk-attack--deep">
+        <div class="mk-reg-top"><span class="mk-ic-sq"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M12 8v7M9 12l3 3 3-3"/></svg></span></div>
+        <h3>Injection attacks</h3>
+        <p>Here the camera is skipped entirely. A recorded or AI-generated video is slipped into the app or browser as if it came from the camera, often through virtual-camera software, an emulator or a tampered app. Because the picture can be flawless, a check that only looks at the face can be fooled.</p>
+        <div class="mk-stops"><h4><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4.5 6v6c0 4.5 3.2 7.8 7.5 9 4.3-1.2 7.5-4.5 7.5-9V6z"/><path d="m9 12 2 2 4-4"/></svg>What stops it</h4><p>Device and session signals that show the video didn't come from a real camera.</p></div>
+      </article>
+      <article class="mk-reg-card mk-attack">
+        <div class="mk-reg-top"><span class="mk-ic-sq"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2"/><path d="M6.5 16c.5-1.3 1.4-2 2.5-2s2 .7 2.5 2M14 10h4M14 13.5h3"/></svg></span></div>
+        <h3>AI-made fake IDs</h3>
+        <p>Generative AI makes it cheap to edit a real ID or invent a convincing one. <a href="https://www.fincen.gov/sites/default/files/shared/FinCEN-Alert-DeepFakes-Alert508FINAL.pdf">FinCEN</a> says the deepfake schemes it sees often involve altered or made-up identity documents.</p>
+        <div class="mk-stops"><h4><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4.5 6v6c0 4.5 3.2 7.8 7.5 9 4.3-1.2 7.5-4.5 7.5-9V6z"/><path d="m9 12 2 2 4-4"/></svg>What stops it</h4><p>Document forensics, plus checking the details against the issuer's own records.</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="mk-band mk-band--white" id="s2" aria-labelledby="s2-title">
+  <div class="container">
+    <div class="mk-head-split">
+      <div>
+        <span class="mk-kicker">Testing</span>
+        <h2 class="mk-h2 mk-h2--bal" id="s2-title">What the testing standards actually cover</h2>
+      </div>
+      <p class="mk-lead">When a vendor says its liveness is “certified”, it's fair to ask: certified against what, by which lab, at what level, and when? Two documents matter.</p>
+    </div>
+    <div class="mk-duo mk-duo--even">
+      <article class="mk-party">
+        <span class="mk-party-tag">Presentation attacks</span>
+        <h3>ISO/IEC 30107-3:2023</h3>
+        <p>The international standard for testing and reporting biometric presentation attack detection.</p>
+        <dl class="mk-std">
+          <div><dt>What it covers</dt><dd>How to assess presentation attack detection, how to report the results, and how known attack types are classified (<a href="https://www.iso.org/standard/79520.html">ISO</a>).</dd></div>
+          <div><dt>Where it stops</dt><dd>It looks at attacks on the capture device during the presentation. Other attacks are out of scope (<a href="https://webstore.iec.ch/publication/81714">IEC</a>).</dd></div>
+          <div><dt>How labs use it</dt><dd>Labs such as iBeta test in levels. In 2025 iBeta added a Level 3 for face biometrics, aimed at more sophisticated, targeted attacks (<a href="https://www.biometricupdate.com/202506/ibetas-biometric-presentation-attack-detection-testing-levels-up">Biometric Update</a>).</dd></div>
+        </dl>
+      </article>
+      <article class="mk-party">
+        <span class="mk-party-tag">Injection attacks</span>
+        <h3>CEN/TS 18099:2024</h3>
+        <p>A European technical specification for detecting injection attacks on biometric data.</p>
+        <dl class="mk-std">
+          <div><dt>What it covers</dt><dd>What injection attacks are, the tools used, and how to build a test plan for detecting them (<a href="https://www.evs.ee/en/cen-ts-18099-2024">EVS</a>).</dd></div>
+          <div><dt>Status</dt><dd>Approved by CEN on 13 October 2024 for provisional use and published in November 2024 (<a href="https://normy.normoff.gov.sk/norma/139936/nahlad">specification text</a>). Its editor describes it as the basis for a future ISO/IEC 25456 (<a href="https://pages.nist.gov/ifpc/2025/presentations/09.pdf">NIST IFPC 2025</a>).</dd></div>
+          <div><dt>Typical defences</dt><dd>Camera anti-tamper, session metadata analysis, code obfuscation, runtime app protection and emulator detection (<a href="https://pages.nist.gov/ifpc/2025/presentations/09.pdf">NIST IFPC 2025</a>).</dd></div>
+        </dl>
+      </article>
+    </div>
+    <div class="mk-callout"><span class="mk-ic-sq"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/><path d="M12 9v4M12 17h.01"/></svg></span><p><strong>In short:</strong> a pass on presentation-attack testing tells you nothing about injection attacks. Ask for evidence on both.</p></div>
+  </div>
+</section>
+
+<section class="mk-band mk-band--off" id="s3" aria-labelledby="s3-title">
+  <div class="container">
+    <div class="mk-head-split">
+      <div>
+        <span class="mk-kicker">Evidence</span>
+        <h2 class="mk-h2 mk-h2--bal" id="s3-title">This isn&#x27;t hypothetical any more</h2>
+      </div>
+      <p class="mk-lead">Regulators and police are now describing real cases.</p>
+    </div>
+    <ul class="mk-cases">
+      <li class="mk-case">
+        <time datetime="2024-11">Nov 2024</time>
+        <h3>FinCEN warns US banks</h3>
+        <p>FinCEN issued <a href="https://www.fincen.gov/sites/default/files/shared/FinCEN-Alert-DeepFakes-Alert508FINAL.pdf">FIN-2024-Alert004</a> after a rise in suspicious activity reports describing deepfake media. The reports show criminals using generative AI to open accounts and then move money through them (<a href="https://www.consumerfinancemonitor.com/2024/11/20/fincen-alert-fraud-schemes-using-generative-artificial-intelligence-to-circumvent-financial-institutions-identity-verification-authentication-and-due-diligence-controls/">summary</a>).</p>
+      </li>
+      <li class="mk-case">
+        <time datetime="2024-02">Feb 2024</time>
+        <h3>A HK$200 million video call</h3>
+        <p>Hong Kong police reported that an employee at a multinational, later confirmed as Arup, made 15 transfers totalling HK$200 million after a video meeting in which the “CFO” and colleagues were all deepfakes (<a href="https://scmp.com/news/hong-kong/law-and-crime/article/3263151/uk-multinational-arup-confirmed-victim-hk200-million-deepfake-scam-used-digital-version-cfo-dupe">SCMP</a>). It wasn't an eKYC case, but it shows a face on video can no longer be taken at face value.</p>
+      </li>
+      <li class="mk-case">
+        <time datetime="2024-04">Apr 2024</time>
+        <h3>Malaysia makes liveness a required module</h3>
+        <p>Bank Negara Malaysia's revised e-KYC Policy Document lists liveness detection as one of three required modules and points to ISO/IEC 30107-3 for assessing it. See our <a href="/ekyc-malaysia">BNM e-KYC guide</a>.</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="mk-band mk-band--deep" id="s4" aria-labelledby="s4-title">
+  <div class="container mk-defence-grid">
+    <div class="mk-defence-head">
+      <span class="mk-kicker">Controls</span>
+      <h2 class="mk-h2 mk-h2--bal" id="s4-title">The checks that still hold up</h2>
+      <p class="mk-lead">Each layer catches what could slip past the one before.</p>
+    </div>
+    <ol class="mk-defence">
+      <li class="mk-defence-row">
+        <span class="mk-step-ic"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg></span>
+        <div>
+          <span class="mk-step-n" aria-hidden="true">01</span>
+          <h3>Look hard at the document</h3>
+          <p>Check for edits and forgery, template and font mismatches, and expiry problems, not just whether there's a photo.</p>
+        </div>
+      </li>
+      <li class="mk-defence-row">
+        <span class="mk-step-ic"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18M5 21V10M9.5 21V10M14.5 21V10M19 21V10M12 3l9 5H3z"/></svg></span>
+        <div>
+          <span class="mk-step-n" aria-hidden="true">02</span>
+          <h3>Ask the issuer</h3>
+          <p>Checking details against the issuing agency's records (the DVS in Australia, PhilSys in the Philippines, Dukcapil in Indonesia where authorised) means an AI-invented ID with made-up details fails. Stolen real details can still pass, which is why the face checks below matter. See <a href="/stolen-id-documents-data-breach">stolen ID documents</a>.</p>
+        </div>
+      </li>
+      <li class="mk-defence-row">
+        <span class="mk-step-ic"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8V6a2 2 0 0 1 2-2h2M16 4h2a2 2 0 0 1 2 2v2M20 16v2a2 2 0 0 1-2 2h-2M8 20H6a2 2 0 0 1-2-2v-2M9 10h.01M15 10h.01M9.5 15a3.5 3.5 0 0 0 5 0"/></svg></span>
+        <div>
+          <span class="mk-step-n" aria-hidden="true">03</span>
+          <h3>Use passive liveness with test evidence</h3>
+          <p>Ask for the lab, the standard, the level and the date of the last test.</p>
+        </div>
+      </li>
+      <li class="mk-defence-row">
+        <span class="mk-step-ic"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M12 8v7M9 12l3 3 3-3"/></svg></span>
+        <div>
+          <span class="mk-step-n" aria-hidden="true">04</span>
+          <h3>Detect injection, not just spoofing</h3>
+          <p>Use device and session signals that tell you whether the video really came from a camera.</p>
+        </div>
+      </li>
+      <li class="mk-defence-row">
+        <span class="mk-step-ic"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="9" r="3"/><path d="M2.5 19c.6-3 2.8-4.5 5.5-4.5M14 5h7v14h-7zM16.5 10h2M16.5 13.5h2"/></svg></span>
+        <div>
+          <span class="mk-step-n" aria-hidden="true">05</span>
+          <h3>Match the selfie to the ID photo</h3>
+          <p>Liveness proves someone real is there. The face match proves it's the person on the document.</p>
+        </div>
+      </li>
+      <li class="mk-defence-row">
+        <span class="mk-step-ic"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></span>
+        <div>
+          <span class="mk-step-n" aria-hidden="true">06</span>
+          <h3>Keep watching after onboarding</h3>
+          <p>AML screening, transaction monitoring and spotting the same face under different names catch what got through.</p>
+        </div>
+      </li>
+      <li class="mk-defence-row">
+        <span class="mk-step-ic"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4.5 20.5c1-4 4-6 7.5-6s6.5 2 7.5 6"/></svg></span>
+        <div>
+          <span class="mk-step-n" aria-hidden="true">07</span>
+          <h3>Give reviewers the full picture</h3>
+          <p>Send borderline cases to a person, along with the signals that flagged them.</p>
+        </div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section class="mk-band mk-band--white" id="s5" aria-labelledby="s5-title">
+  <div class="container">
+    <span class="mk-kicker">Buying</span>
+    <h2 class="mk-h2" id="s5-title">Questions to ask an eKYC vendor about deepfakes</h2>
+    <ol class="mk-qs">
+      <li><span class="mk-cl-n" aria-hidden="true">01</span><p>Has your presentation attack detection been tested against ISO/IEC 30107-3? Which lab, what level, and when?</p></li>
+      <li><span class="mk-cl-n" aria-hidden="true">02</span><p>How do you detect injection attacks such as virtual cameras and emulators? Has that been tested, for example against CEN/TS 18099?</p></li>
+      <li><span class="mk-cl-n" aria-hidden="true">03</span><p>What document forensics do you run, and can you check data against government records in each of our markets?</p></li>
+      <li><span class="mk-cl-n" aria-hidden="true">04</span><p>When a check fails, what do we get back: a reason we can act on and audit, or just a score?</p></li>
+      <li><span class="mk-cl-n" aria-hidden="true">05</span><p>How do you keep up as new deepfake tools appear, and how will you tell us?</p></li>
+      <li><span class="mk-cl-n" aria-hidden="true">06</span><p>Where is biometric data processed and stored, and for how long?</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="mk-band mk-band--off" id="s6" aria-labelledby="s6-title">
+  <div class="container">
+    <span class="mk-kicker">IDmeta</span>
+    <h2 class="mk-h2" id="s6-title">How IDmeta helps</h2>
+    <p class="mk-lead mk-lead--wide">IDmeta is among the providers with accredited or authorised access to government verification services across markets including Australia, Indonesia and the Philippines, and runs these checks in one configurable Trust Flow by API, SDK or no-code Direct Link.</p>
+    <div class="mk-who-grid">
+      <ul class="mk-inds mk-inds--odd">
+        <li class="mk-ind"><span class="mk-ic-sq"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2"/><path d="M6.5 16c.5-1.3 1.4-2 2.5-2s2 .7 2.5 2M14 10h4M14 13.5h3"/></svg></span><div><strong>Document verification</strong><span>OCR, tamper and forgery detection, expiry and MRZ checks.</span></div></li>
+        <li class="mk-ind"><span class="mk-ic-sq"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8V6a2 2 0 0 1 2-2h2M16 4h2a2 2 0 0 1 2 2v2M20 16v2a2 2 0 0 1-2 2h-2M8 20H6a2 2 0 0 1-2-2v-2M9 10h.01M15 10h.01M9.5 15a3.5 3.5 0 0 0 5 0"/></svg></span><div><strong>Biometrics</strong><span>Passive liveness with deepfake and injection-attack signals, plus selfie-to-ID face match.</span></div></li>
+        <li class="mk-ind"><span class="mk-ic-sq"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18M5 21V10M9.5 21V10M14.5 21V10M19 21V10M12 3l9 5H3z"/></svg></span><div><strong>Government-source checks</strong><span>PhilSys and other registries in the Philippines; Dukcapil in Indonesia where authorised; the DVS in Australia.</span></div></li>
+        <li class="mk-ind"><span class="mk-ic-sq"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5M8 11h6"/></svg></span><div><strong>AML screening</strong><span>AML, PEP and sanctions screening with ongoing monitoring.</span></div></li>
+        <li class="mk-ind"><span class="mk-ic-sq"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V4M4 20h16M8 16l4-5 3 3 5-6"/></svg></span><div><strong>Transaction monitoring</strong><span><a href="/kyt">IDmeta KYT</a> for what happens after onboarding.</span></div></li>
+      </ul>
+      <aside class="mk-local mk-local--tags" aria-labelledby="status-title">
+        <div class="mk-local-head"><span class="mk-ic-sq"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4.5 6v6c0 4.5 3.2 7.8 7.5 9 4.3-1.2 7.5-4.5 7.5-9V6z"/><path d="m9 12 2 2 4-4"/></svg></span><div><h3 id="status-title">Where we stand</h3></div></div>
+        <ul>
+          <li><span class="mk-dot"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg></span><div><span class="mk-status-k">Certified</span><strong>ISO/IEC 27001</strong></div></li>
+          <li><span class="mk-dot mk-dot--wait"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l2.5 2"/></svg></span><div><span class="mk-status-k mk-status-k--wait">In progress, not yet issued</span><strong>iBeta ISO/IEC 30107-3 presentation attack detection</strong></div></li>
+        </ul>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section class="mk-band mk-band--white" id="faq" aria-labelledby="faq-title">
+  <div class="container mk-faq-grid">
+    <div class="mk-faq-side">
+      <span class="mk-kicker">FAQ</span>
+      <h2 class="mk-h2" id="faq-title">Frequently asked questions</h2>
+      <div class="mk-ask">
+        <h3>Still have a question?</h3>
+        <p>Talk it through with our team, using your own markets and use case.</p>
+        <div class="mk-ask-ctas"><a class="mk-btn" href="/contact">Book a demo</a><a class="mk-link" href="mailto:verify@idmetagroup.com">Email us <svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
       </div>
     </div>
-  </div>
-</section>
-<section class="fx-sec " id="s1" aria-labelledby="s1-title">
-  <div class="fx-wrap fx-grid">
-    <div class="fx-margin"><div class="fx-margin-in"><span class="fx-num"><sup>§</sup>01</span><span class="fx-k">The attacks</span></div></div>
-    <div>
-      <h2 class="fx-h2" id="s1-title">Three ways AI gets used against eKYC</h2>
-      <p class="fx-lead">We explain each one only as far as you need to judge your defences, not how to do it.</p>
-      <div class="fx-cards"><article class="fx-card"><div class="fx-tag"><span>01</span><i></i></div><h3>Presentation attacks</h3><p>Something fake is shown to a real camera: a printed photo, a video playing on another screen, a mask. Liveness detection exists to catch this, and <a href="https://www.iso.org/standard/79520.html">ISO/IEC 30107-3</a> is how it gets tested.</p><div class="fx-stops"><small>What stops it</small><span>Passive liveness that confirms a living person is in front of the camera, tested by an independent lab.</span></div></article><article class="fx-card fx-card--hi"><div class="fx-tag"><span>02</span><i></i></div><h3>Injection attacks</h3><p>Here the camera is skipped entirely. A recorded or AI-generated video is slipped into the app or browser as if it came from the camera, often through virtual-camera software, an emulator or a tampered app. Because the picture can be flawless, a check that only looks at the face can be fooled.</p><div class="fx-stops"><small>What stops it</small><span>Device and session signals that show the video didn't come from a real camera.</span></div></article><article class="fx-card"><div class="fx-tag"><span>03</span><i></i></div><h3>AI-made fake IDs</h3><p>Generative AI makes it cheap to edit a real ID or invent a convincing one. <a href="https://www.fincen.gov/sites/default/files/shared/FinCEN-Alert-DeepFakes-Alert508FINAL.pdf">FinCEN</a> says the deepfake schemes it sees often involve altered or made-up identity documents.</p><div class="fx-stops"><small>What stops it</small><span>Document forensics, plus checking the details against the issuer's own records.</span></div></article></div>
+    <div class="mk-faq g-faq">
+      <details open><summary><span class="mk-faq-n" aria-hidden="true">01</span><span class="mk-faq-q">What is a deepfake attack on KYC?</span><span class="mk-faq-ic" aria-hidden="true"></span></summary><div class="mk-faq-a"><p>It&#x27;s an attempt to get through remote identity checks using AI-made or AI-edited media: a synthetic face or video in place of the real customer, or a fake ID. The aim is usually to open an account in someone else&#x27;s name, or an invented one, and use it for fraud or to move money.</p></div></details>
+      <details><summary><span class="mk-faq-n" aria-hidden="true">02</span><span class="mk-faq-q">What&#x27;s the difference between a presentation attack and an injection attack?</span><span class="mk-faq-ic" aria-hidden="true"></span></summary><div class="mk-faq-a"><p>A presentation attack shows something fake to a real camera, such as a printed photo, a video on a screen or a mask. An injection attack bypasses the camera and feeds synthetic or recorded video into the app as if it came from the camera. They need different defences.</p></div></details>
+      <details><summary><span class="mk-faq-n" aria-hidden="true">03</span><span class="mk-faq-q">Does ISO/IEC 30107-3 certification cover injection attacks?</span><span class="mk-faq-ic" aria-hidden="true"></span></summary><div class="mk-faq-a"><p>No. ISO/IEC 30107-3 covers attacks on the capture device during presentation; other attacks are out of scope. CEN/TS 18099, published in November 2024, deals with injection attacks on biometric data.</p></div></details>
+      <details><summary><span class="mk-faq-n" aria-hidden="true">04</span><span class="mk-faq-q">Is liveness detection enough on its own?</span><span class="mk-faq-ic" aria-hidden="true"></span></summary><div class="mk-faq-a"><p>No. Liveness shows a living person is in front of a real camera. You also need injection detection, document forensics, a face match to the ID and, where you can, a check against government records.</p></div></details>
+      <details><summary><span class="mk-faq-n" aria-hidden="true">05</span><span class="mk-faq-q">Can a government database check stop deepfakes?</span><span class="mk-faq-ic" aria-hidden="true"></span></summary><div class="mk-faq-a"><p>Partly. A check against the issuer&#x27;s records stops fake IDs with invented details. It can&#x27;t tell you that the person using stolen real details is their owner, so pair it with liveness and a face match.</p></div></details>
+      <details><summary><span class="mk-faq-n" aria-hidden="true">06</span><span class="mk-faq-q">Is IDmeta&#x27;s liveness iBeta-certified?</span><span class="mk-faq-ic" aria-hidden="true"></span></summary><div class="mk-faq-a"><p>Not yet. IDmeta is ISO/IEC 27001 certified, and its iBeta ISO/IEC 30107-3 presentation attack detection certification is in progress and not yet issued. We&#x27;ll publish the result when it is.</p></div></details>
     </div>
   </div>
 </section>
-<section class="fx-sec fx-paper2" id="s2" aria-labelledby="s2-title">
-  <div class="fx-wrap fx-grid">
-    <div class="fx-margin"><div class="fx-margin-in"><span class="fx-num"><sup>§</sup>02</span><span class="fx-k">Testing</span></div></div>
+
+<section class="mk-refs" id="sources" aria-labelledby="sources-title">
+  <div class="container mk-refs-grid">
     <div>
-      <h2 class="fx-h2" id="s2-title">What the testing standards actually cover</h2>
-      <p class="fx-lead">When a vendor says its liveness is “certified”, it's fair to ask: certified against what, by which lab, at what level, and when? Two documents matter.</p>
-      <div class="fx-figs"><div class="fx-fig"><span class="fx-tag">fig. a · Presentation attacks</span><h3>ISO/IEC 30107-3:2023</h3><p>The international standard for testing and reporting biometric presentation attack detection.</p><dl><dt>What it covers</dt><dd>How to assess presentation attack detection, how to report the results, and how known attack types are classified (<a href="https://www.iso.org/standard/79520.html">ISO</a>).</dd><dt>Where it stops</dt><dd>It looks at attacks on the capture device during the presentation. Other attacks are out of scope (<a href="https://webstore.iec.ch/publication/81714">IEC</a>).</dd><dt>How labs use it</dt><dd>Labs such as iBeta test in levels. In 2025 iBeta added a Level 3 for face biometrics, aimed at more sophisticated, targeted attacks (<a href="https://www.biometricupdate.com/202506/ibetas-biometric-presentation-attack-detection-testing-levels-up">Biometric Update</a>).</dd></dl></div><div class="fx-fig fx-fig--hi"><span class="fx-tag">fig. b · Injection attacks</span><h3>CEN/TS 18099:2024</h3><p>A European technical specification for detecting injection attacks on biometric data.</p><dl><dt>What it covers</dt><dd>What injection attacks are, the tools used, and how to build a test plan for detecting them (<a href="https://www.evs.ee/en/cen-ts-18099-2024">EVS</a>).</dd><dt>Status</dt><dd>Approved by CEN on 13 October 2024 for provisional use and published in November 2024 (<a href="https://normy.normoff.gov.sk/norma/139936/nahlad">specification text</a>). Its editor describes it as the basis for a future ISO/IEC 25456 (<a href="https://pages.nist.gov/ifpc/2025/presentations/09.pdf">NIST IFPC 2025</a>).</dd><dt>Typical defences</dt><dd>Camera anti-tamper, session metadata analysis, code obfuscation, runtime app protection and emulator detection (<a href="https://pages.nist.gov/ifpc/2025/presentations/09.pdf">NIST IFPC 2025</a>).</dd></dl></div></div><p class="fx-quote"><strong>In short:</strong> a pass on presentation-attack testing tells you nothing about injection attacks. Ask for evidence on both.</p>
+      <span class="mk-kicker">References</span>
+      <h2 class="mk-h2" id="sources-title">Sources</h2>
     </div>
+    <ol>
+      <li><a href="https://www.fincen.gov/sites/default/files/shared/FinCEN-Alert-DeepFakes-Alert508FINAL.pdf" rel="noopener">FinCEN, Alert on Fraud Schemes Involving Deepfake Media Targeting Financial Institutions, FIN-2024-Alert004, 13 November 2024</a></li>
+      <li><a href="https://www.iso.org/standard/79520.html" rel="noopener">ISO, ISO/IEC 30107-3:2023 Biometric presentation attack detection, Part 3: Testing and reporting</a></li>
+      <li><a href="https://www.evs.ee/en/cen-ts-18099-2024" rel="noopener">EVS, CEN/TS 18099:2024 Biometric data injection attack detection</a></li>
+      <li><a href="https://pages.nist.gov/ifpc/2025/presentations/09.pdf" rel="noopener">NIST IFPC 2025, presentation on CEN/TS 18099 and ISO/IEC 25456</a></li>
+      <li><a href="https://www.biometricupdate.com/202506/ibetas-biometric-presentation-attack-detection-testing-levels-up" rel="noopener">Biometric Update, iBeta&#x27;s biometric presentation attack detection testing levels up, June 2025</a></li>
+      <li><a href="https://scmp.com/news/hong-kong/law-and-crime/article/3263151/uk-multinational-arup-confirmed-victim-hk200-million-deepfake-scam-used-digital-version-cfo-dupe" rel="noopener">South China Morning Post, Arup confirmed as victim of HK$200 million deepfake scam, May 2024</a></li>
+      <li><a href="https://www.bnm.gov.my/-/pd-ekyc-en" rel="noopener">Bank Negara Malaysia, Policy Document on Electronic Know-Your-Customer (e-KYC), 15 April 2024</a></li>
+    </ol>
   </div>
 </section>
-<section class="fx-sec fx-ink" id="s3" aria-labelledby="s3-title">
-  <div class="fx-wrap fx-grid">
-    <div class="fx-margin"><div class="fx-margin-in"><span class="fx-num"><sup>§</sup>03</span><span class="fx-k">Evidence</span></div></div>
-    <div>
-      <h2 class="fx-h2" id="s3-title">This isn&#x27;t hypothetical any more</h2>
-      <p class="fx-lead">Regulators and police are now describing real cases.</p>
-      <div class="fx-cards"><article class="fx-card"><div class="fx-tag"><span>Nov 2024</span><i></i></div><h3>FinCEN warns US banks</h3><p>FinCEN issued <a href="https://www.fincen.gov/sites/default/files/shared/FinCEN-Alert-DeepFakes-Alert508FINAL.pdf">FIN-2024-Alert004</a> after a rise in suspicious activity reports describing deepfake media. The reports show criminals using generative AI to open accounts and then move money through them (<a href="https://www.consumerfinancemonitor.com/2024/11/20/fincen-alert-fraud-schemes-using-generative-artificial-intelligence-to-circumvent-financial-institutions-identity-verification-authentication-and-due-diligence-controls/">summary</a>).</p></article><article class="fx-card"><div class="fx-tag"><span>Feb 2024</span><i></i></div><h3>A HK$200 million video call</h3><p>Hong Kong police reported that an employee at a multinational, later confirmed as Arup, made 15 transfers totalling HK$200 million after a video meeting in which the “CFO” and colleagues were all deepfakes (<a href="https://scmp.com/news/hong-kong/law-and-crime/article/3263151/uk-multinational-arup-confirmed-victim-hk200-million-deepfake-scam-used-digital-version-cfo-dupe">SCMP</a>). It wasn't an eKYC case, but it shows a face on video can no longer be taken at face value.</p></article><article class="fx-card"><div class="fx-tag"><span>Apr 2024</span><i></i></div><h3>Malaysia makes liveness a required module</h3><p>Bank Negara Malaysia's revised e-KYC Policy Document lists liveness detection as one of three required modules and points to ISO/IEC 30107-3 for assessing it. See our <a href="/ekyc-malaysia">BNM e-KYC guide</a>.</p></article></div>
+
+<section class="mk-more" aria-labelledby="more-title">
+  <div class="container">
+    <span class="mk-kicker">Keep reading</span>
+    <h2 class="mk-h2" id="more-title">Related guides</h2>
+    <div class="mk-more-grid mk-more-grid--ic">
+      <a class="mk-more-card" href="/stolen-id-documents-data-breach"><span class="mk-ic-sq"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2"/><path d="M6.5 16c.5-1.3 1.4-2 2.5-2s2 .7 2.5 2M14 10h4M14 13.5h3"/></svg></span><h3>Stolen ID documents</h3><p>Why matching details aren&#x27;t proof after a breach.</p><span class="mk-link">Read guide <svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+      <a class="mk-more-card" href="/account-takeover-sim-swap-fraud"><span class="mk-ic-sq"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l4 4v14H7z"/><path d="M10 12h5v5h-5z"/></svg></span><h3>Account takeover</h3><p>SIM swaps, SMS codes and what BNM, BSP and ACMA now require.</p><span class="mk-link">Read guide <svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+      <a class="mk-more-card" href="/fraudphishing"><span class="mk-ic-sq"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4.5 6v6c0 4.5 3.2 7.8 7.5 9 4.3-1.2 7.5-4.5 7.5-9V6z"/><path d="m9 12 2 2 4-4"/></svg></span><h3>Fraudphishing</h3><p>Find and take down the scams using your name.</p><span class="mk-link">Read guide <svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+      <a class="mk-more-card" href="/apac-identity-verification-guide"><span class="mk-ic-sq"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></span><h3>APAC buyer&#x27;s guide</h3><p>Five kinds of provider and twelve questions to ask.</p><span class="mk-link">Read guide <svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
     </div>
-  </div>
-</section>
-<section class="fx-sec " id="s4" aria-labelledby="s4-title">
-  <div class="fx-wrap fx-grid">
-    <div class="fx-margin"><div class="fx-margin-in"><span class="fx-num"><sup>§</sup>04</span><span class="fx-k">Controls</span></div></div>
-    <div>
-      <h2 class="fx-h2" id="s4-title">The checks that still hold up</h2>
-      <p class="fx-lead">Each layer catches what could slip past the one before.</p>
-      <ol class="fx-steps"><li class="fx-step"><span class="fx-num">01</span><div><h3>Look hard at the document</h3><p>Check for edits and forgery, template and font mismatches, and expiry problems, not just whether there's a photo.</p></div></li><li class="fx-step"><span class="fx-num">02</span><div><h3>Ask the issuer</h3><p>Checking details against the issuing agency's records (the DVS in Australia, PhilSys in the Philippines, Dukcapil in Indonesia where authorised) means an AI-invented ID with made-up details fails. Stolen real details can still pass, which is why the face checks below matter. See <a href="/stolen-id-documents-data-breach">stolen ID documents</a>.</p></div></li><li class="fx-step"><span class="fx-num">03</span><div><h3>Use passive liveness with test evidence</h3><p>Ask for the lab, the standard, the level and the date of the last test.</p></div></li><li class="fx-step"><span class="fx-num">04</span><div><h3>Detect injection, not just spoofing</h3><p>Use device and session signals that tell you whether the video really came from a camera.</p></div></li><li class="fx-step"><span class="fx-num">05</span><div><h3>Match the selfie to the ID photo</h3><p>Liveness proves someone real is there. The face match proves it's the person on the document.</p></div></li><li class="fx-step"><span class="fx-num">06</span><div><h3>Keep watching after onboarding</h3><p>AML screening, transaction monitoring and spotting the same face under different names catch what got through.</p></div></li><li class="fx-step"><span class="fx-num">07</span><div><h3>Give reviewers the full picture</h3><p>Send borderline cases to a person, along with the signals that flagged them.</p></div></li></ol>
-    </div>
-  </div>
-</section>
-<section class="fx-sec fx-paper2" id="s5" aria-labelledby="s5-title">
-  <div class="fx-wrap fx-grid">
-    <div class="fx-margin"><div class="fx-margin-in"><span class="fx-num"><sup>§</sup>05</span><span class="fx-k">Buying</span></div></div>
-    <div>
-      <h2 class="fx-h2" id="s5-title">Questions to ask an eKYC vendor about deepfakes</h2>
-      
-      <ol class="fx-qs"><li>Has your presentation attack detection been tested against ISO/IEC 30107-3? Which lab, what level, and when?</li><li>How do you detect injection attacks such as virtual cameras and emulators? Has that been tested, for example against CEN/TS 18099?</li><li>What document forensics do you run, and can you check data against government records in each of our markets?</li><li>When a check fails, what do we get back: a reason we can act on and audit, or just a score?</li><li>How do you keep up as new deepfake tools appear, and how will you tell us?</li><li>Where is biometric data processed and stored, and for how long?</li></ol>
-    </div>
-  </div>
-</section>
-<section class="fx-sec " id="s6" aria-labelledby="s6-title">
-  <div class="fx-wrap fx-grid">
-    <div class="fx-margin"><div class="fx-margin-in"><span class="fx-num"><sup>§</sup>06</span><span class="fx-k">IDmeta</span></div></div>
-    <div>
-      <h2 class="fx-h2" id="s6-title">How IDmeta helps</h2>
-      
-      <p class="fx-access">IDmeta is among the providers with accredited or authorised access to government verification services across markets including Australia, Indonesia and the Philippines, and runs these checks in one configurable Trust Flow by API, SDK or no-code Direct Link.</p><div class="fx-mods"><div><div class="fx-mod"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2"/><path d="M6.5 16c.5-1.3 1.4-2 2.5-2s2 .7 2.5 2M14 10h4M14 13.5h3"/></svg><div><b>Document verification</b><span>OCR, tamper and forgery detection, expiry and MRZ checks.</span></div></div><div class="fx-mod"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8V6a2 2 0 0 1 2-2h2M16 4h2a2 2 0 0 1 2 2v2M20 16v2a2 2 0 0 1-2 2h-2M8 20H6a2 2 0 0 1-2-2v-2M9 10h.01M15 10h.01M9.5 15a3.5 3.5 0 0 0 5 0"/></svg><div><b>Biometrics</b><span>Passive liveness with deepfake and injection-attack signals, plus selfie-to-ID face match.</span></div></div><div class="fx-mod"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18M5 21V10M9.5 21V10M14.5 21V10M19 21V10M12 3l9 5H3z"/></svg><div><b>Government-source checks</b><span>PhilSys and other registries in the Philippines; Dukcapil in Indonesia where authorised; the DVS in Australia.</span></div></div><div class="fx-mod"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5M8 11h6"/></svg><div><b>AML screening</b><span>AML, PEP and sanctions screening with ongoing monitoring.</span></div></div><div class="fx-mod"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V4M4 20h16M8 16l4-5 3 3 5-6"/></svg><div><b>Transaction monitoring</b><span><a href="/kyt">IDmeta KYT</a> for what happens after onboarding.</span></div></div></div><aside class="fx-stamp" aria-label="IDmeta status"><h3>Where we stand</h3><ul><li class="ok"><span>Certified</span><strong>ISO/IEC 27001</strong></li><li class="wait"><span>In progress, not yet issued</span><strong>iBeta ISO/IEC 30107-3 presentation attack detection</strong></li></ul></aside></div>
-    </div>
-  </div>
-</section>
-<section class="fx-sec fx-ink" id="faq" aria-labelledby="faq-title">
-  <div class="fx-wrap fx-grid">
-    <div class="fx-margin"><div class="fx-margin-in"><span class="fx-num"><sup>§</sup>07</span><span class="fx-k">Questions</span></div></div>
-    <div>
-      <h2 class="fx-h2" id="faq-title">Frequently asked questions</h2>
-      <div class="fx-faq"><details open><summary><span class="fx-label">Q.01</span>What is a deepfake attack on KYC?</summary><p>It&#x27;s an attempt to get through remote identity checks using AI-made or AI-edited media: a synthetic face or video in place of the real customer, or a fake ID. The aim is usually to open an account in someone else&#x27;s name, or an invented one, and use it for fraud or to move money.</p></details><details><summary><span class="fx-label">Q.02</span>What&#x27;s the difference between a presentation attack and an injection attack?</summary><p>A presentation attack shows something fake to a real camera, such as a printed photo, a video on a screen or a mask. An injection attack bypasses the camera and feeds synthetic or recorded video into the app as if it came from the camera. They need different defences.</p></details><details><summary><span class="fx-label">Q.03</span>Does ISO/IEC 30107-3 certification cover injection attacks?</summary><p>No. ISO/IEC 30107-3 covers attacks on the capture device during presentation; other attacks are out of scope. CEN/TS 18099, published in November 2024, deals with injection attacks on biometric data.</p></details><details><summary><span class="fx-label">Q.04</span>Is liveness detection enough on its own?</summary><p>No. Liveness shows a living person is in front of a real camera. You also need injection detection, document forensics, a face match to the ID and, where you can, a check against government records.</p></details><details><summary><span class="fx-label">Q.05</span>Can a government database check stop deepfakes?</summary><p>Partly. A check against the issuer&#x27;s records stops fake IDs with invented details. It can&#x27;t tell you that the person using stolen real details is their owner, so pair it with liveness and a face match.</p></details><details><summary><span class="fx-label">Q.06</span>Is IDmeta&#x27;s liveness iBeta-certified?</summary><p>Not yet. IDmeta is ISO/IEC 27001 certified, and its iBeta ISO/IEC 30107-3 presentation attack detection certification is in progress and not yet issued. We&#x27;ll publish the result when it is.</p></details></div>
-      <div class="fx-ask">Still have a question? Talk it through with our team, using your own markets and use case.
-        <div class="fx-ctas"><a class="fx-btn fx-btn--solid" href="/contact">Book a demo</a><a class="fx-btn fx-btn--line" href="mailto:verify@idmetagroup.com">Email us</a></div></div>
-    </div>
-  </div>
-</section>
-<section class="fx-sec" id="sources" aria-labelledby="sources-title">
-  <div class="fx-wrap fx-grid">
-    <div class="fx-margin"><div class="fx-margin-in"><span class="fx-k">References</span></div></div>
-    <div><h2 class="fx-h2" id="sources-title">Sources</h2><ol class="fx-src"><li><a href="https://www.fincen.gov/sites/default/files/shared/FinCEN-Alert-DeepFakes-Alert508FINAL.pdf" rel="noopener">FinCEN, Alert on Fraud Schemes Involving Deepfake Media Targeting Financial Institutions, FIN-2024-Alert004, 13 November 2024</a></li><li><a href="https://www.iso.org/standard/79520.html" rel="noopener">ISO, ISO/IEC 30107-3:2023 Biometric presentation attack detection, Part 3: Testing and reporting</a></li><li><a href="https://www.evs.ee/en/cen-ts-18099-2024" rel="noopener">EVS, CEN/TS 18099:2024 Biometric data injection attack detection</a></li><li><a href="https://pages.nist.gov/ifpc/2025/presentations/09.pdf" rel="noopener">NIST IFPC 2025, presentation on CEN/TS 18099 and ISO/IEC 25456</a></li><li><a href="https://www.biometricupdate.com/202506/ibetas-biometric-presentation-attack-detection-testing-levels-up" rel="noopener">Biometric Update, iBeta&#x27;s biometric presentation attack detection testing levels up, June 2025</a></li><li><a href="https://scmp.com/news/hong-kong/law-and-crime/article/3263151/uk-multinational-arup-confirmed-victim-hk200-million-deepfake-scam-used-digital-version-cfo-dupe" rel="noopener">South China Morning Post, Arup confirmed as victim of HK$200 million deepfake scam, May 2024</a></li><li><a href="https://www.bnm.gov.my/-/pd-ekyc-en" rel="noopener">Bank Negara Malaysia, Policy Document on Electronic Know-Your-Customer (e-KYC), 15 April 2024</a></li></ol></div>
-  </div>
-</section>
-<section class="fx-sec fx-ink" aria-labelledby="more-title">
-  <div class="fx-wrap">
-    <span class="fx-k">Keep reading</span>
-    <h2 class="fx-h2" id="more-title" style="margin-top:16px;margin-bottom:40px">Related guides</h2>
-    <div class="fx-related"><a class="fx-related-card" href="/stolen-id-documents-data-breach"><img src="/brand_assets/forensic/thumb-stolen-id-documents-data-breach.jpg" width="720" height="405" alt="" loading="lazy"><div class="fx-rc"><h3>Stolen ID documents</h3><p>Why matching details aren&#x27;t proof after a breach.</p></div></a><a class="fx-related-card" href="/account-takeover-sim-swap-fraud"><img src="/brand_assets/forensic/thumb-account-takeover-sim-swap-fraud.jpg" width="720" height="405" alt="" loading="lazy"><div class="fx-rc"><h3>Account takeover</h3><p>SIM swaps, SMS codes and what BNM, BSP and ACMA now require.</p></div></a><a class="fx-related-card" href="/fraudphishing"><img src="/brand_assets/forensic/thumb-fraudphishing.jpg" width="720" height="405" alt="" loading="lazy"><div class="fx-rc"><h3>Fraudphishing</h3><p>Find and take down the scams using your name.</p></div></a><a class="fx-related-card" href="/apac-identity-verification-guide"><img src="/brand_assets/forensic/thumb-apac-identity-verification-guide.jpg" width="720" height="405" alt="" loading="lazy"><div class="fx-rc"><h3>APAC buyer&#x27;s guide</h3><p>Five kinds of provider and twelve questions to ask.</p></div></a></div>
   </div>
 </section>
 </main>
 
-<section class="fx-cta" aria-label="Book a demo">
-  <div class="fx-wrap">
-    <span class="fx-k">Plate 01 · Presence</span>
-    <h2>See how IDmeta layers liveness, injection signals and government checks</h2>
-    <p>Twenty minutes with our team, using your markets and your onboarding requirements.</p>
-    <div class="fx-ctas"><a class="fx-btn fx-btn--solid" href="/contact">Book a demo <span aria-hidden="true">→</span></a><a class="fx-btn fx-btn--line" href="https://docs.idmetagroup.com">Developer docs</a></div>
-    <span class="fx-meta">AU · SG · MY · PH · ID &nbsp;|&nbsp; <a href="mailto:verify@idmetagroup.com">verify@idmetagroup.com</a></span>
+<section class="cta-banner mk-cta" aria-label="Book a demo">
+  <div class="container">
+    <div class="cta-inner">
+      <img src="/brand_assets/IDmeta - Primary Logo Reverse.svg" alt="IDmeta">
+      <h2>See how IDmeta layers liveness, injection signals and government checks</h2>
+      <p>Twenty minutes with our team, using your markets and your onboarding requirements.</p>
+      <div class="cta-buttons">
+        <a href="/contact" class="btn-primary-lg">Book a demo <span aria-hidden="true">→</span></a>
+        <a href="https://docs.idmetagroup.com" class="btn-outline-lg">Developer docs</a>
+      </div>
+      <p class="mk-cta-meta">AU · SG · MY · PH · ID &nbsp;|&nbsp; <a href="mailto:verify@idmetagroup.com">verify@idmetagroup.com</a></p>
+    </div>
   </div>
 </section>
 

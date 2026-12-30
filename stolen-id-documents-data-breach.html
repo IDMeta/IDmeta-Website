@@ -34,11 +34,12 @@
 <link rel="icon" href="/favicon/favicon.ico" sizes="any">
 <link rel="icon" type="image/svg+xml" href="/favicon/favicon.svg">
 <link rel="apple-touch-icon" href="/favicon/apple-touch-icon.png">
-<link rel="preload" href="/fonts/URWGothic-Book.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/fonts/URWGothic-Demi.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" as="image" href="/brand_assets/forensic/hero-stolen-id-documents-data-breach.jpg" imagesrcset="/brand_assets/forensic/hero-stolen-id-documents-data-breach-1200.jpg 1200w, /brand_assets/forensic/hero-stolen-id-documents-data-breach.jpg 2400w" imagesizes="100vw">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/styles.css">
-<link rel="stylesheet" href="/forensic.css">
+<link rel="stylesheet" href="/guides.css">
+<link rel="stylesheet" href="/market.css">
 <script src="/scripts.js" defer></script>
 <script type="application/ld+json">
 {
@@ -211,117 +212,255 @@
 }
 </script>
 </head>
-<body data-page="dossier">
+<body data-page="guide">
 
 <nav></nav>
 
-<header class="fx-hero">
-  <img class="fx-hero-art" src="/brand_assets/forensic/hero-stolen-id-documents-data-breach.jpg" srcset="/brand_assets/forensic/hero-stolen-id-documents-data-breach-1200.jpg 1200w, /brand_assets/forensic/hero-stolen-id-documents-data-breach.jpg 2400w" sizes="100vw" width="2400" height="1100" alt="A register of identity cards with three clusters voided after breaches, and one card verified as its holder&#x27;s." fetchpriority="high">
-  <div class="fx-hero-body"><div class="fx-wrap"><div class="fx-hero-col">
-    <span class="fx-plate-no">Plate 02 · Possession</span>
+<header class="g-hero">
+  <div class="container">
     <h1>Stolen ID documents: stopping identity fraud <em>after a data breach</em></h1>
     <p>Millions of licence and passport numbers from Australian and Philippine breaches are out there. If your checks only ask “do these details match?”, a criminal holding them will pass. Here&#x27;s how to close that gap.</p>
-    <div class="fx-ctas"><a class="fx-btn fx-btn--solid" href="/contact">Book a demo <span aria-hidden="true">→</span></a><a class="fx-btn fx-btn--line" href="https://docs.idmetagroup.com">Developer docs</a></div>
-    <span class="fx-meta">Updated 29 December 2026 · 10 sources · IDmeta</span>
-  </div></div></div>
+    <div class="g-ctas"><a class="btn-primary-lg" href="/contact">Book a demo <span aria-hidden="true">→</span></a><a class="btn-outline-lg" href="https://docs.idmetagroup.com">Developer docs</a></div>
+  </div>
 </header>
 
-<main>
-<section class="fx-sec" aria-labelledby="short-answer">
-  <div class="fx-wrap fx-grid">
-    <div class="fx-margin"><div class="fx-margin-in"><span class="fx-num"><sup>§</sup>00</span><span class="fx-k">In brief</span></div></div>
-    <div>
-      <h2 class="fx-h2" id="short-answer">The short answer</h2>
-      <div class="fx-answer">
-        <p class="fx-lede">Big breaches in Australia and the Philippines exposed identity document numbers together with names and dates of birth. With those, a criminal can pass any check that only asks whether an ID's details match official records. To stop them, you have to prove the person is the document's real holder: a live selfie matched to the document. In Australia you can also lean on the <b>Credential Protection Register</b>, which stops documents known to be compromised from verifying through the Document Verification Service (DVS). Since late 2022 it has blocked more than 830,000 fraudulent attempts.</p>
-        <aside class="fx-glance" aria-label="At a glance"><p class="fx-glance-k"><span>At a glance</span><span>Plate 02</span></p><dl><div><dt>Australia&#x27;s response</dt><dd>Credential Protection Register (2022)</dd></div><div><dt>Blocked so far</dt><dd>830,000+ attempts</dd></div><div><dt>Coming next</dt><dd>IDLock via myGov, 2027</dd></div><div><dt>Key control</dt><dd><span class="fx-chip">Liveness</span><span class="fx-chip">Face match</span><span class="fx-chip">Source check</span></dd></div></dl></aside>
+<main class="mk">
+
+<section class="mk-intro" aria-labelledby="short-answer">
+  <div class="container mk-intro-grid">
+    <div class="mk-answer">
+      <h2 class="mk-pill" id="short-answer"><span class="mk-pill-ic"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg></span>The short answer</h2>
+      <p>Big breaches in Australia and the Philippines exposed identity document numbers together with names and dates of birth. With those, a criminal can pass any check that only asks whether an ID's details match official records. To stop them, you have to prove the person is the document's real holder: a live selfie matched to the document. In Australia you can also lean on the <strong class="mk-hl">Credential Protection Register</strong>, which stops documents known to be compromised from verifying through the Document Verification Service (DVS). Since late 2022 it has blocked more than 830,000 fraudulent attempts.</p>
+    </div>
+    <aside class="mk-glance" aria-label="At a glance">
+      <p class="mk-glance-k">At a glance</p>
+      <dl>
+        <div class="mk-glance-row"><dt>Australia&#x27;s response</dt><dd>Credential Protection Register (2022)</dd></div>
+        <div class="mk-glance-row"><dt>Blocked so far</dt><dd>830,000+ attempts</dd></div>
+        <div class="mk-glance-row"><dt>Coming next</dt><dd>IDLock via myGov, 2027</dd></div>
+        <div class="mk-glance-row"><dt>Key control</dt><dd class="mk-chips"><span>Liveness</span><span>Face match</span><span>Source check</span></dd></div>
+      </dl>
+    </aside>
+  </div>
+</section>
+
+<section class="mk-band mk-band--off" id="s1" aria-labelledby="s1-title">
+  <div class="container">
+    <div class="mk-head-split">
+      <div>
+        <span class="mk-kicker">The breaches</span>
+        <h2 class="mk-h2 mk-h2--bal" id="s1-title">How so many ID details got loose</h2>
+      </div>
+      <p class="mk-lead">Three incidents show the scale. In each, document numbers or member records went out with the personal details needed to use them.</p>
+    </div>
+    <ul class="mk-cases">
+      <li class="mk-case">
+        <time datetime="2022">2022</time>
+        <h3>Optus, Australia</h3>
+        <p>Names, dates of birth, phone numbers and emails of as many as 9.8 million customers, and for some of them, address, driver licence and passport numbers (<a href="https://www.homeaffairs.gov.au/foi/files/2022/fa-221001083-document-released.PDF">Home Affairs</a>). The Australian Information Commissioner later took civil penalty action against Optus (<a href="https://www.oaic.gov.au/news/media-centre/australian-information-commissioner-takes-civil-penalty-action-against-optus">OAIC</a>).</p>
+      </li>
+      <li class="mk-case">
+        <time datetime="2023">2023</time>
+        <h3>Latitude Financial, Australia and New Zealand</h3>
+        <p>About 7.9 million driver licence numbers, 53,000 passport numbers and 6.1 million more customer records going back to at least 2005 (<a href="https://minister.homeaffairs.gov.au/ClareONeil/Pages/latitude-financial.aspx">Minister for Home Affairs</a>).</p>
+      </li>
+      <li class="mk-case">
+        <time datetime="2023">2023</time>
+        <h3>PhilHealth, Philippines</h3>
+        <p>PhilHealth was hit by Medusa ransomware on 22 September 2023 (<a href="https://www.philhealth.gov.ph/ofclstmnts/2023/UN2023-10-03.pdf">PhilHealth notice</a>). The stolen data was published after the ransom was refused, and PhilHealth later said at least 13 million members were affected (<a href="https://philstar.com/headlines/2023/10/19/2304835/philhealth-13-million-members-affected-data-breach">Philippine Star</a>).</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="mk-band mk-band--white" id="s2" aria-labelledby="s2-title">
+  <div class="container">
+    <div class="mk-head-split">
+      <div>
+        <span class="mk-kicker">The gap</span>
+        <h2 class="mk-h2 mk-h2--bal" id="s2-title">Why “the details match” isn&#x27;t proof any more</h2>
+      </div>
+      <p class="mk-lead">A record check answers one question well. It was never built to answer the second.</p>
+    </div>
+    <div class="mk-duo mk-duo--even">
+      <article class="mk-party">
+        <span class="mk-party-tag">What a record check proves</span>
+        <h3>The document is real</h3>
+        <p>Services like the DVS confirm that the details on an ID match the issuer's original records (<a href="https://www.innovationaus.com/?p=60602">InnovationAus</a>).</p>
+        <dl class="mk-std"><div><dt>Stops</dt><dd>Made-up details, fake document numbers and many forged documents.</dd></div></dl>
+      </article>
+      <article class="mk-party mk-party--deep">
+        <span class="mk-party-tag">What it doesn&#x27;t prove</span>
+        <h3>The person is its owner</h3>
+        <p>Before Australia's register existed, compromised credentials simply verified through the DVS as if they were valid and belonged to real people (<a href="https://ia.acs.org.au/article/2024/300-000-fraud-attempts-blocked-after-optus.html">ACS Information Age</a>).</p>
+        <dl class="mk-std"><div><dt>Needs</dt><dd>Proof the person holding the document is the one it belongs to: liveness and a selfie-to-ID face match.</dd></div></dl>
+      </article>
+    </div>
+    <div class="mk-callout"><span class="mk-ic-sq"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2"/><path d="M6.5 16c.5-1.3 1.4-2 2.5-2s2 .7 2.5 2M14 10h4M14 13.5h3"/></svg></span><p><strong>The takeaway:</strong> after a breach, a matching record tells you the document exists. It doesn't tell you who's holding it.</p></div>
+  </div>
+</section>
+
+<section class="mk-band mk-band--off" id="s3" aria-labelledby="s3-title">
+  <div class="container">
+    <div class="mk-head-split">
+      <div>
+        <span class="mk-kicker">Australia</span>
+        <h2 class="mk-h2 mk-h2--bal" id="s3-title">The Credential Protection Register, and IDLock</h2>
+      </div>
+      <p class="mk-lead">Australia now blocks known-compromised documents at the source, and is about to hand people control over their own.</p>
+    </div>
+    <div class="mk-miles">
+      <article class="mk-mile">
+        <span class="mk-mile-n">2022</span>
+        <h3>Credential Protection Register</h3>
+        <p>Set up after several major breaches, the register stops compromised identity documents being used to verify someone through the DVS (<a href="https://www.ag.gov.au/national-security/identity-security/identity-protection-and-recovery">Attorney-General's Department</a>). Documents are added at the issuer's request, and a blocked passport still works for travel (<a href="https://www.idmatch.gov.au/node/1121">IDMatch</a>).</p>
+      </article>
+      <article class="mk-mile mk-mile--deep">
+        <span class="mk-mile-n">830,000+</span>
+        <h3>Attempts blocked</h3>
+        <p>More than 830,000 fraudulent identity verification attempts blocked since late 2022, around 18,000 a month (<a href="https://ministers.ag.gov.au/node/2009">Attorney-General</a>).</p>
+      </article>
+      <article class="mk-mile">
+        <span class="mk-mile-n">2027</span>
+        <h3>IDLock</h3>
+        <p>A new myGov service that will let people block, unblock and watch how their eligible documents are used through the DVS. Early access comes first, with a wider national rollout in 2027 (<a href="https://ministers.ag.gov.au/node/2009">Attorney-General</a>).</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="mk-band mk-band--deep" id="s4" aria-labelledby="s4-title">
+  <div class="container">
+    <div class="mk-head-split">
+      <div>
+        <span class="mk-kicker">Controls</span>
+        <h2 class="mk-h2 mk-h2--bal" id="s4-title">How to stop stolen details being reused</h2>
+      </div>
+      <p class="mk-lead">These work in every market, whether or not there's a block register.</p>
+    </div>
+    <ol class="mk-cl-grid mk-cl-grid--ol">
+      <li class="mk-cl">
+        <div class="mk-cl-head"><span class="mk-ic-sq"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8V6a2 2 0 0 1 2-2h2M16 4h2a2 2 0 0 1 2 2v2M20 16v2a2 2 0 0 1-2 2h-2M8 20H6a2 2 0 0 1-2-2v-2M9 10h.01M15 10h.01M9.5 15a3.5 3.5 0 0 0 5 0"/></svg></span><h3>Prove the holder, not just the document</h3></div>
+        <p class="mk-cl-text">Pair every document check with passive liveness and a selfie-to-ID face match. See <a href="/deepfake-kyc-attacks">deepfake attacks on eKYC</a>.</p>
+      </li>
+      <li class="mk-cl">
+        <div class="mk-cl-head"><span class="mk-ic-sq"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18M5 21V10M9.5 21V10M14.5 21V10M19 21V10M12 3l9 5H3z"/></svg></span><h3>Check at the government source</h3></div>
+        <p class="mk-cl-text">The DVS in Australia, PhilSys and other registries in the Philippines, Dukcapil in Indonesia where authorised. In Australia, a document on the Credential Protection Register won't verify, so treat that as a fraud signal, not a glitch.</p>
+      </li>
+      <li class="mk-cl">
+        <div class="mk-cl-head"><span class="mk-ic-sq"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></span><h3>Watch for reuse</h3></div>
+        <p class="mk-cl-text">The same document number on several applications, or details that don't fit the device, location or contact data, deserve a second look.</p>
+      </li>
+      <li class="mk-cl">
+        <div class="mk-cl-head"><span class="mk-ic-sq"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.5-5.8M4 4v4.5h4.5"/></svg></span><h3>Re-verify at risky moments</h3></div>
+        <p class="mk-cl-text">Ask for a fresh selfie when contact details change, a new device appears or a large first payment goes out. See <a href="/account-takeover-sim-swap-fraud">account takeover</a>.</p>
+      </li>
+      <li class="mk-cl">
+        <div class="mk-cl-head"><span class="mk-ic-sq"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13M10 11v5M14 11v5"/></svg></span><h3>Keep less</h3></div>
+        <p class="mk-cl-text">Data you don't hold can't be stolen. Store document images and numbers only where the law or the use case needs them, and delete them when it doesn't.</p>
+      </li>
+      <li class="mk-cl">
+        <div class="mk-cl-head"><span class="mk-ic-sq"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H10l-5 4v-4H4z"/><path d="M9.8 9a2.2 2.2 0 1 1 2.9 2.1c-.5.2-.7.5-.7 1M12 13.6h.01"/></svg></span><h3>Have a plan for when it happens</h3></div>
+        <p class="mk-cl-text">If your customers' IDs are exposed, tell them which documents and what to do, and work with the issuers. In Australia, <a href="https://www.idcare.org">IDCARE</a> helps people whose identity has been compromised.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section class="mk-band mk-band--off" id="s5" aria-labelledby="s5-title">
+  <div class="container">
+    <span class="mk-kicker">IDmeta</span>
+    <h2 class="mk-h2" id="s5-title">How IDmeta helps</h2>
+    <p class="mk-lead mk-lead--wide">IDmeta is among the providers with accredited or authorised access to government verification services across markets including Australia, Indonesia and the Philippines, and runs these checks in one configurable Trust Flow by API, SDK or no-code Direct Link.</p>
+    <div class="mk-who-grid">
+      <ul class="mk-inds mk-inds--odd">
+        <li class="mk-ind"><span class="mk-ic-sq"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18M5 21V10M9.5 21V10M14.5 21V10M19 21V10M12 3l9 5H3z"/></svg></span><div><strong>DVS checks in Australia</strong><span>Passports, driver licences, Medicare cards and birth certificates checked against the issuer's record.</span></div></li>
+        <li class="mk-ind"><span class="mk-ic-sq"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18M5 21V10M9.5 21V10M14.5 21V10M19 21V10M12 3l9 5H3z"/></svg></span><div><strong>Government sources in Southeast Asia</strong><span>PhilSys, NBI, PRC, TIN and LTO in the Philippines; Dukcapil NIK checks in Indonesia where authorised.</span></div></li>
+        <li class="mk-ind"><span class="mk-ic-sq"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8V6a2 2 0 0 1 2-2h2M16 4h2a2 2 0 0 1 2 2v2M20 16v2a2 2 0 0 1-2 2h-2M8 20H6a2 2 0 0 1-2-2v-2M9 10h.01M15 10h.01M9.5 15a3.5 3.5 0 0 0 5 0"/></svg></span><div><strong>Proof of the holder</strong><span>Passive liveness with deepfake and injection-attack signals, plus selfie-to-ID face match.</span></div></li>
+        <li class="mk-ind"><span class="mk-ic-sq"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2"/><path d="M6.5 16c.5-1.3 1.4-2 2.5-2s2 .7 2.5 2M14 10h4M14 13.5h3"/></svg></span><div><strong>Document verification</strong><span>Tamper and forgery detection, expiry and MRZ checks.</span></div></li>
+        <li class="mk-ind"><span class="mk-ic-sq"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5M8 11h6"/></svg></span><div><strong>AML screening</strong><span>AML, PEP and sanctions screening with ongoing monitoring.</span></div></li>
+      </ul>
+      <aside class="mk-local mk-local--tags" aria-labelledby="status-title">
+        <div class="mk-local-head"><span class="mk-ic-sq"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4.5 6v6c0 4.5 3.2 7.8 7.5 9 4.3-1.2 7.5-4.5 7.5-9V6z"/><path d="m9 12 2 2 4-4"/></svg></span><div><h3 id="status-title">Where we stand</h3></div></div>
+        <ul>
+          <li><span class="mk-dot"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg></span><div><span class="mk-status-k">Approved</span><strong>DVS gateway service provider, agreement in force since 12 August 2025</strong></div></li>
+          <li><span class="mk-dot"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg></span><div><span class="mk-status-k">Certified</span><strong>ISO/IEC 27001</strong></div></li>
+          <li><span class="mk-dot mk-dot--wait"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l2.5 2"/></svg></span><div><span class="mk-status-k mk-status-k--wait">In progress, not yet issued</span><strong>iBeta ISO/IEC 30107-3 presentation attack detection</strong></div></li>
+        </ul>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section class="mk-band mk-band--white" id="faq" aria-labelledby="faq-title">
+  <div class="container mk-faq-grid">
+    <div class="mk-faq-side">
+      <span class="mk-kicker">FAQ</span>
+      <h2 class="mk-h2" id="faq-title">Frequently asked questions</h2>
+      <div class="mk-ask">
+        <h3>Still have a question?</h3>
+        <p>Talk it through with our team, using your own markets and use case.</p>
+        <div class="mk-ask-ctas"><a class="mk-btn" href="/contact">Book a demo</a><a class="mk-link" href="mailto:verify@idmetagroup.com">Email us <svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
       </div>
     </div>
-  </div>
-</section>
-<section class="fx-sec " id="s1" aria-labelledby="s1-title">
-  <div class="fx-wrap fx-grid">
-    <div class="fx-margin"><div class="fx-margin-in"><span class="fx-num"><sup>§</sup>01</span><span class="fx-k">The breaches</span></div></div>
-    <div>
-      <h2 class="fx-h2" id="s1-title">How so many ID details got loose</h2>
-      <p class="fx-lead">Three incidents show the scale. In each, document numbers or member records went out with the personal details needed to use them.</p>
-      <div class="fx-cards"><article class="fx-card"><div class="fx-tag"><span>2022</span><i></i></div><h3>Optus, Australia</h3><p>Names, dates of birth, phone numbers and emails of as many as 9.8 million customers, and for some of them, address, driver licence and passport numbers (<a href="https://www.homeaffairs.gov.au/foi/files/2022/fa-221001083-document-released.PDF">Home Affairs</a>). The Australian Information Commissioner later took civil penalty action against Optus (<a href="https://www.oaic.gov.au/news/media-centre/australian-information-commissioner-takes-civil-penalty-action-against-optus">OAIC</a>).</p></article><article class="fx-card"><div class="fx-tag"><span>2023</span><i></i></div><h3>Latitude Financial, Australia and New Zealand</h3><p>About 7.9 million driver licence numbers, 53,000 passport numbers and 6.1 million more customer records going back to at least 2005 (<a href="https://minister.homeaffairs.gov.au/ClareONeil/Pages/latitude-financial.aspx">Minister for Home Affairs</a>).</p></article><article class="fx-card"><div class="fx-tag"><span>2023</span><i></i></div><h3>PhilHealth, Philippines</h3><p>PhilHealth was hit by Medusa ransomware on 22 September 2023 (<a href="https://www.philhealth.gov.ph/ofclstmnts/2023/UN2023-10-03.pdf">PhilHealth notice</a>). The stolen data was published after the ransom was refused, and PhilHealth later said at least 13 million members were affected (<a href="https://philstar.com/headlines/2023/10/19/2304835/philhealth-13-million-members-affected-data-breach">Philippine Star</a>).</p></article></div>
+    <div class="mk-faq g-faq">
+      <details open><summary><span class="mk-faq-n" aria-hidden="true">01</span><span class="mk-faq-q">Can stolen driver licence numbers be used to open accounts?</span><span class="mk-faq-ic" aria-hidden="true"></span></summary><div class="mk-faq-a"><p>They can pass checks that only confirm the details match official records, which is why a breach keeps causing fraud long after the headlines. A live selfie matched to the document, and in Australia the Credential Protection Register, close that gap.</p></div></details>
+      <details><summary><span class="mk-faq-n" aria-hidden="true">02</span><span class="mk-faq-q">What is the Credential Protection Register?</span><span class="mk-faq-ic" aria-hidden="true"></span></summary><div class="mk-faq-a"><p>An Australian Government register, set up in 2022, that stops identity documents known to be compromised from verifying through the Document Verification Service. Documents are added at the issuer&#x27;s request, and owners can still use them for their main purpose.</p></div></details>
+      <details><summary><span class="mk-faq-n" aria-hidden="true">03</span><span class="mk-faq-q">What is IDLock?</span><span class="mk-faq-ic" aria-hidden="true"></span></summary><div class="mk-faq-a"><p>A planned myGov service that will let Australians block, unblock and monitor how their eligible documents are used through the DVS. Early access comes first, with a wider national rollout in 2027.</p></div></details>
+      <details><summary><span class="mk-faq-n" aria-hidden="true">04</span><span class="mk-faq-q">Does a DVS match prove someone&#x27;s identity?</span><span class="mk-faq-ic" aria-hidden="true"></span></summary><div class="mk-faq-a"><p>It proves the details on the document match the issuer&#x27;s records. It doesn&#x27;t prove the person presenting it is the owner, so combine it with liveness and a face match.</p></div></details>
+      <details><summary><span class="mk-faq-n" aria-hidden="true">05</span><span class="mk-faq-q">What should a business do after customers&#x27; ID details are exposed?</span><span class="mk-faq-ic" aria-hidden="true"></span></summary><div class="mk-faq-a"><p>Tell affected customers which documents were exposed and what to do, work with the issuers, step up checks on accounts that could be taken over, and review what identity data you keep and why. In Australia, IDCARE can help affected people.</p></div></details>
+      <details><summary><span class="mk-faq-n" aria-hidden="true">06</span><span class="mk-faq-q">How does IDmeta help?</span><span class="mk-faq-ic" aria-hidden="true"></span></summary><div class="mk-faq-a"><p>IDmeta pairs government-source checks (the DVS in Australia, PhilSys and other registries in the Philippines, Dukcapil in Indonesia where authorised) with passive liveness and a face match, so stolen details alone aren&#x27;t enough to pass.</p></div></details>
     </div>
   </div>
 </section>
-<section class="fx-sec fx-paper2" id="s2" aria-labelledby="s2-title">
-  <div class="fx-wrap fx-grid">
-    <div class="fx-margin"><div class="fx-margin-in"><span class="fx-num"><sup>§</sup>02</span><span class="fx-k">The gap</span></div></div>
+
+<section class="mk-refs" id="sources" aria-labelledby="sources-title">
+  <div class="container mk-refs-grid">
     <div>
-      <h2 class="fx-h2" id="s2-title">Why “the details match” isn&#x27;t proof any more</h2>
-      <p class="fx-lead">A record check answers one question well. It was never built to answer the second.</p>
-      <div class="fx-figs"><div class="fx-fig"><span class="fx-tag">fig. a · What a record check proves</span><h3>The document is real</h3><p>Services like the DVS confirm that the details on an ID match the issuer's original records (<a href="https://www.innovationaus.com/?p=60602">InnovationAus</a>).</p><dl><dt>Stops</dt><dd>Made-up details, fake document numbers and many forged documents.</dd></dl></div><div class="fx-fig fx-fig--hi"><span class="fx-tag">fig. b · What it doesn&#x27;t prove</span><h3>The person is its owner</h3><p>Before Australia's register existed, compromised credentials simply verified through the DVS as if they were valid and belonged to real people (<a href="https://ia.acs.org.au/article/2024/300-000-fraud-attempts-blocked-after-optus.html">ACS Information Age</a>).</p><dl><dt>Needs</dt><dd>Proof the person holding the document is the one it belongs to: liveness and a selfie-to-ID face match.</dd></dl></div></div><p class="fx-quote"><strong>The takeaway:</strong> after a breach, a matching record tells you the document exists. It doesn't tell you who's holding it.</p>
+      <span class="mk-kicker">References</span>
+      <h2 class="mk-h2" id="sources-title">Sources</h2>
     </div>
+    <ol>
+      <li><a href="https://www.homeaffairs.gov.au/foi/files/2022/fa-221001083-document-released.PDF" rel="noopener">Department of Home Affairs, Optus data breach briefing (FOI release)</a></li>
+      <li><a href="https://www.oaic.gov.au/news/media-centre/australian-information-commissioner-takes-civil-penalty-action-against-optus" rel="noopener">OAIC, Australian Information Commissioner takes civil penalty action against Optus</a></li>
+      <li><a href="https://minister.homeaffairs.gov.au/ClareONeil/Pages/latitude-financial.aspx" rel="noopener">Minister for Home Affairs, statement on Latitude Financial, 27 March 2023</a></li>
+      <li><a href="https://www.philhealth.gov.ph/ofclstmnts/2023/UN2023-10-03.pdf" rel="noopener">PhilHealth, Urgent notice to the public, 2 October 2023</a></li>
+      <li><a href="https://philstar.com/headlines/2023/10/19/2304835/philhealth-13-million-members-affected-data-breach" rel="noopener">Philippine Star, PhilHealth: 13 million members affected by data breach, 19 October 2023</a></li>
+      <li><a href="https://www.innovationaus.com/?p=60602" rel="noopener">InnovationAus, on the Document Verification Service</a></li>
+      <li><a href="https://www.ag.gov.au/national-security/identity-security/identity-protection-and-recovery" rel="noopener">Attorney-General&#x27;s Department, Identity protection and recovery</a></li>
+      <li><a href="https://ministers.ag.gov.au/node/2009" rel="noopener">Attorney-General, New identity protection service IDLock</a></li>
+      <li><a href="https://www.idmatch.gov.au/node/1121" rel="noopener">IDMatch, IVS privacy statement (Credential Protection Register)</a></li>
+      <li><a href="https://ia.acs.org.au/article/2024/300-000-fraud-attempts-blocked-after-optus.html" rel="noopener">ACS Information Age, 300,000 fraud attempts blocked after Optus</a></li>
+    </ol>
   </div>
 </section>
-<section class="fx-sec fx-ink" id="s3" aria-labelledby="s3-title">
-  <div class="fx-wrap fx-grid">
-    <div class="fx-margin"><div class="fx-margin-in"><span class="fx-num"><sup>§</sup>03</span><span class="fx-k">Australia</span></div></div>
-    <div>
-      <h2 class="fx-h2" id="s3-title">The Credential Protection Register, and IDLock</h2>
-      <p class="fx-lead">Australia now blocks known-compromised documents at the source, and is about to hand people control over their own.</p>
-      <div class="fx-cards"><article class="fx-card"><div class="fx-tag"><span>2022</span><i></i></div><h3>Credential Protection Register</h3><p>Set up after several major breaches, the register stops compromised identity documents being used to verify someone through the DVS (<a href="https://www.ag.gov.au/national-security/identity-security/identity-protection-and-recovery">Attorney-General's Department</a>). Documents are added at the issuer's request, and a blocked passport still works for travel (<a href="https://www.idmatch.gov.au/node/1121">IDMatch</a>).</p></article><article class="fx-card"><div class="fx-tag"><span>830,000+</span><i></i></div><h3>Attempts blocked</h3><p>More than 830,000 fraudulent identity verification attempts blocked since late 2022, around 18,000 a month (<a href="https://ministers.ag.gov.au/node/2009">Attorney-General</a>).</p></article><article class="fx-card"><div class="fx-tag"><span>2027</span><i></i></div><h3>IDLock</h3><p>A new myGov service that will let people block, unblock and watch how their eligible documents are used through the DVS. Early access comes first, with a wider national rollout in 2027 (<a href="https://ministers.ag.gov.au/node/2009">Attorney-General</a>).</p></article></div>
+
+<section class="mk-more" aria-labelledby="more-title">
+  <div class="container">
+    <span class="mk-kicker">Keep reading</span>
+    <h2 class="mk-h2" id="more-title">Related guides</h2>
+    <div class="mk-more-grid mk-more-grid--ic">
+      <a class="mk-more-card" href="/deepfake-kyc-attacks"><span class="mk-ic-sq"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8V6a2 2 0 0 1 2-2h2M16 4h2a2 2 0 0 1 2 2v2M20 16v2a2 2 0 0 1-2 2h-2M8 20H6a2 2 0 0 1-2-2v-2M9 10h.01M15 10h.01M9.5 15a3.5 3.5 0 0 0 5 0"/></svg></span><h3>Deepfake attacks on eKYC</h3><p>Presentation, injection and fake-ID attacks, and the checks that stop them.</p><span class="mk-link">Read guide <svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+      <a class="mk-more-card" href="/account-takeover-sim-swap-fraud"><span class="mk-ic-sq"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l4 4v14H7z"/><path d="M10 12h5v5h-5z"/></svg></span><h3>Account takeover</h3><p>SIM swaps, SMS codes and what BNM, BSP and ACMA now require.</p><span class="mk-link">Read guide <svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+      <a class="mk-more-card" href="/identity-verification-australia"><span class="mk-ic-sq"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></span><h3>Australia identity verification</h3><p>DVS checks and what Tranche 2 asks for.</p><span class="mk-link">Read guide <svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+      <a class="mk-more-card" href="/ekyc-philippines"><span class="mk-ic-sq"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2"/><path d="M6.5 16c.5-1.3 1.4-2 2.5-2s2 .7 2.5 2M14 10h4M14 13.5h3"/></svg></span><h3>eKYC Philippines</h3><p>PhilSys, NBI, PRC, TIN and LTO checks in one flow.</p><span class="mk-link">Read guide <svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
     </div>
-  </div>
-</section>
-<section class="fx-sec " id="s4" aria-labelledby="s4-title">
-  <div class="fx-wrap fx-grid">
-    <div class="fx-margin"><div class="fx-margin-in"><span class="fx-num"><sup>§</sup>04</span><span class="fx-k">Controls</span></div></div>
-    <div>
-      <h2 class="fx-h2" id="s4-title">How to stop stolen details being reused</h2>
-      <p class="fx-lead">These work in every market, whether or not there's a block register.</p>
-      <ol class="fx-steps"><li class="fx-step"><span class="fx-num">01</span><div><h3>Prove the holder, not just the document</h3><p>Pair every document check with passive liveness and a selfie-to-ID face match. See <a href="/deepfake-kyc-attacks">deepfake attacks on eKYC</a>.</p></div></li><li class="fx-step"><span class="fx-num">02</span><div><h3>Check at the government source</h3><p>The DVS in Australia, PhilSys and other registries in the Philippines, Dukcapil in Indonesia where authorised. In Australia, a document on the Credential Protection Register won't verify, so treat that as a fraud signal, not a glitch.</p></div></li><li class="fx-step"><span class="fx-num">03</span><div><h3>Watch for reuse</h3><p>The same document number on several applications, or details that don't fit the device, location or contact data, deserve a second look.</p></div></li><li class="fx-step"><span class="fx-num">04</span><div><h3>Re-verify at risky moments</h3><p>Ask for a fresh selfie when contact details change, a new device appears or a large first payment goes out. See <a href="/account-takeover-sim-swap-fraud">account takeover</a>.</p></div></li><li class="fx-step"><span class="fx-num">05</span><div><h3>Keep less</h3><p>Data you don't hold can't be stolen. Store document images and numbers only where the law or the use case needs them, and delete them when it doesn't.</p></div></li><li class="fx-step"><span class="fx-num">06</span><div><h3>Have a plan for when it happens</h3><p>If your customers' IDs are exposed, tell them which documents and what to do, and work with the issuers. In Australia, <a href="https://www.idcare.org">IDCARE</a> helps people whose identity has been compromised.</p></div></li></ol>
-    </div>
-  </div>
-</section>
-<section class="fx-sec fx-paper2" id="s5" aria-labelledby="s5-title">
-  <div class="fx-wrap fx-grid">
-    <div class="fx-margin"><div class="fx-margin-in"><span class="fx-num"><sup>§</sup>05</span><span class="fx-k">IDmeta</span></div></div>
-    <div>
-      <h2 class="fx-h2" id="s5-title">How IDmeta helps</h2>
-      
-      <p class="fx-access">IDmeta is among the providers with accredited or authorised access to government verification services across markets including Australia, Indonesia and the Philippines, and runs these checks in one configurable Trust Flow by API, SDK or no-code Direct Link.</p><div class="fx-mods"><div><div class="fx-mod"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18M5 21V10M9.5 21V10M14.5 21V10M19 21V10M12 3l9 5H3z"/></svg><div><b>DVS checks in Australia</b><span>Passports, driver licences, Medicare cards and birth certificates checked against the issuer's record.</span></div></div><div class="fx-mod"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18M5 21V10M9.5 21V10M14.5 21V10M19 21V10M12 3l9 5H3z"/></svg><div><b>Government sources in Southeast Asia</b><span>PhilSys, NBI, PRC, TIN and LTO in the Philippines; Dukcapil NIK checks in Indonesia where authorised.</span></div></div><div class="fx-mod"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8V6a2 2 0 0 1 2-2h2M16 4h2a2 2 0 0 1 2 2v2M20 16v2a2 2 0 0 1-2 2h-2M8 20H6a2 2 0 0 1-2-2v-2M9 10h.01M15 10h.01M9.5 15a3.5 3.5 0 0 0 5 0"/></svg><div><b>Proof of the holder</b><span>Passive liveness with deepfake and injection-attack signals, plus selfie-to-ID face match.</span></div></div><div class="fx-mod"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2"/><path d="M6.5 16c.5-1.3 1.4-2 2.5-2s2 .7 2.5 2M14 10h4M14 13.5h3"/></svg><div><b>Document verification</b><span>Tamper and forgery detection, expiry and MRZ checks.</span></div></div><div class="fx-mod"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5M8 11h6"/></svg><div><b>AML screening</b><span>AML, PEP and sanctions screening with ongoing monitoring.</span></div></div></div><aside class="fx-stamp" aria-label="IDmeta status"><h3>Where we stand</h3><ul><li class="ok"><span>Approved</span><strong>DVS gateway service provider, agreement in force since 12 August 2025</strong></li><li class="ok"><span>Certified</span><strong>ISO/IEC 27001</strong></li><li class="wait"><span>In progress, not yet issued</span><strong>iBeta ISO/IEC 30107-3 presentation attack detection</strong></li></ul></aside></div>
-    </div>
-  </div>
-</section>
-<section class="fx-sec fx-ink" id="faq" aria-labelledby="faq-title">
-  <div class="fx-wrap fx-grid">
-    <div class="fx-margin"><div class="fx-margin-in"><span class="fx-num"><sup>§</sup>06</span><span class="fx-k">Questions</span></div></div>
-    <div>
-      <h2 class="fx-h2" id="faq-title">Frequently asked questions</h2>
-      <div class="fx-faq"><details open><summary><span class="fx-label">Q.01</span>Can stolen driver licence numbers be used to open accounts?</summary><p>They can pass checks that only confirm the details match official records, which is why a breach keeps causing fraud long after the headlines. A live selfie matched to the document, and in Australia the Credential Protection Register, close that gap.</p></details><details><summary><span class="fx-label">Q.02</span>What is the Credential Protection Register?</summary><p>An Australian Government register, set up in 2022, that stops identity documents known to be compromised from verifying through the Document Verification Service. Documents are added at the issuer&#x27;s request, and owners can still use them for their main purpose.</p></details><details><summary><span class="fx-label">Q.03</span>What is IDLock?</summary><p>A planned myGov service that will let Australians block, unblock and monitor how their eligible documents are used through the DVS. Early access comes first, with a wider national rollout in 2027.</p></details><details><summary><span class="fx-label">Q.04</span>Does a DVS match prove someone&#x27;s identity?</summary><p>It proves the details on the document match the issuer&#x27;s records. It doesn&#x27;t prove the person presenting it is the owner, so combine it with liveness and a face match.</p></details><details><summary><span class="fx-label">Q.05</span>What should a business do after customers&#x27; ID details are exposed?</summary><p>Tell affected customers which documents were exposed and what to do, work with the issuers, step up checks on accounts that could be taken over, and review what identity data you keep and why. In Australia, IDCARE can help affected people.</p></details><details><summary><span class="fx-label">Q.06</span>How does IDmeta help?</summary><p>IDmeta pairs government-source checks (the DVS in Australia, PhilSys and other registries in the Philippines, Dukcapil in Indonesia where authorised) with passive liveness and a face match, so stolen details alone aren&#x27;t enough to pass.</p></details></div>
-      <div class="fx-ask">Still have a question? Talk it through with our team, using your own markets and use case.
-        <div class="fx-ctas"><a class="fx-btn fx-btn--solid" href="/contact">Book a demo</a><a class="fx-btn fx-btn--line" href="mailto:verify@idmetagroup.com">Email us</a></div></div>
-    </div>
-  </div>
-</section>
-<section class="fx-sec" id="sources" aria-labelledby="sources-title">
-  <div class="fx-wrap fx-grid">
-    <div class="fx-margin"><div class="fx-margin-in"><span class="fx-k">References</span></div></div>
-    <div><h2 class="fx-h2" id="sources-title">Sources</h2><ol class="fx-src"><li><a href="https://www.homeaffairs.gov.au/foi/files/2022/fa-221001083-document-released.PDF" rel="noopener">Department of Home Affairs, Optus data breach briefing (FOI release)</a></li><li><a href="https://www.oaic.gov.au/news/media-centre/australian-information-commissioner-takes-civil-penalty-action-against-optus" rel="noopener">OAIC, Australian Information Commissioner takes civil penalty action against Optus</a></li><li><a href="https://minister.homeaffairs.gov.au/ClareONeil/Pages/latitude-financial.aspx" rel="noopener">Minister for Home Affairs, statement on Latitude Financial, 27 March 2023</a></li><li><a href="https://www.philhealth.gov.ph/ofclstmnts/2023/UN2023-10-03.pdf" rel="noopener">PhilHealth, Urgent notice to the public, 2 October 2023</a></li><li><a href="https://philstar.com/headlines/2023/10/19/2304835/philhealth-13-million-members-affected-data-breach" rel="noopener">Philippine Star, PhilHealth: 13 million members affected by data breach, 19 October 2023</a></li><li><a href="https://www.innovationaus.com/?p=60602" rel="noopener">InnovationAus, on the Document Verification Service</a></li><li><a href="https://www.ag.gov.au/national-security/identity-security/identity-protection-and-recovery" rel="noopener">Attorney-General&#x27;s Department, Identity protection and recovery</a></li><li><a href="https://ministers.ag.gov.au/node/2009" rel="noopener">Attorney-General, New identity protection service IDLock</a></li><li><a href="https://www.idmatch.gov.au/node/1121" rel="noopener">IDMatch, IVS privacy statement (Credential Protection Register)</a></li><li><a href="https://ia.acs.org.au/article/2024/300-000-fraud-attempts-blocked-after-optus.html" rel="noopener">ACS Information Age, 300,000 fraud attempts blocked after Optus</a></li></ol></div>
-  </div>
-</section>
-<section class="fx-sec fx-ink" aria-labelledby="more-title">
-  <div class="fx-wrap">
-    <span class="fx-k">Keep reading</span>
-    <h2 class="fx-h2" id="more-title" style="margin-top:16px;margin-bottom:40px">Related guides</h2>
-    <div class="fx-related"><a class="fx-related-card" href="/deepfake-kyc-attacks"><img src="/brand_assets/forensic/thumb-deepfake-kyc-attacks.jpg" width="720" height="405" alt="" loading="lazy"><div class="fx-rc"><h3>Deepfake attacks on eKYC</h3><p>Presentation, injection and fake-ID attacks, and the checks that stop them.</p></div></a><a class="fx-related-card" href="/account-takeover-sim-swap-fraud"><img src="/brand_assets/forensic/thumb-account-takeover-sim-swap-fraud.jpg" width="720" height="405" alt="" loading="lazy"><div class="fx-rc"><h3>Account takeover</h3><p>SIM swaps, SMS codes and what BNM, BSP and ACMA now require.</p></div></a><a class="fx-related-card" href="/identity-verification-australia"><img src="/brand_assets/forensic/thumb-identity-verification-australia.jpg" width="720" height="405" alt="" loading="lazy"><div class="fx-rc"><h3>Australia identity verification</h3><p>DVS checks and what Tranche 2 asks for.</p></div></a><a class="fx-related-card" href="/ekyc-philippines"><img src="/brand_assets/forensic/thumb-ekyc-philippines.jpg" width="720" height="405" alt="" loading="lazy"><div class="fx-rc"><h3>eKYC Philippines</h3><p>PhilSys, NBI, PRC, TIN and LTO checks in one flow.</p></div></a></div>
   </div>
 </section>
 </main>
 
-<section class="fx-cta" aria-label="Book a demo">
-  <div class="fx-wrap">
-    <span class="fx-k">Plate 02 · Possession</span>
-    <h2>Check identity at the source, and prove the person is its owner</h2>
-    <p>Twenty minutes with our team, using your markets and your onboarding requirements.</p>
-    <div class="fx-ctas"><a class="fx-btn fx-btn--solid" href="/contact">Book a demo <span aria-hidden="true">→</span></a><a class="fx-btn fx-btn--line" href="https://docs.idmetagroup.com">Developer docs</a></div>
-    <span class="fx-meta">AU · SG · MY · PH · ID &nbsp;|&nbsp; <a href="mailto:verify@idmetagroup.com">verify@idmetagroup.com</a></span>
+<section class="cta-banner mk-cta" aria-label="Book a demo">
+  <div class="container">
+    <div class="cta-inner">
+      <img src="/brand_assets/IDmeta - Primary Logo Reverse.svg" alt="IDmeta">
+      <h2>Check identity at the source, and prove the person is its owner</h2>
+      <p>Twenty minutes with our team, using your markets and your onboarding requirements.</p>
+      <div class="cta-buttons">
+        <a href="/contact" class="btn-primary-lg">Book a demo <span aria-hidden="true">→</span></a>
+        <a href="https://docs.idmetagroup.com" class="btn-outline-lg">Developer docs</a>
+      </div>
+      <p class="mk-cta-meta">AU · SG · MY · PH · ID &nbsp;|&nbsp; <a href="mailto:verify@idmetagroup.com">verify@idmetagroup.com</a></p>
+    </div>
   </div>
 </section>
 

@@ -1,0 +1,646 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-30T03:54:59.770354+00:00",
+  "title": "Design System: IDmeta",
+  "extensions": {
+    "colorMeta": {
+      "midnight": {
+        "role": "primary",
+        "displayName": "Midnight Navy",
+        "canonical": "#00004a",
+        "tonalRamp": [
+          "oklch(15% 0.070 264)",
+          "oklch(27% 0.103 264)",
+          "oklch(39% 0.128 264)",
+          "oklch(51% 0.128 264)",
+          "oklch(63% 0.128 264)",
+          "oklch(75% 0.109 264)",
+          "oklch(86% 0.070 264)",
+          "oklch(95% 0.032 264)"
+        ]
+      },
+      "sky": {
+        "role": "primary",
+        "displayName": "Signal Sky",
+        "canonical": "#00B2FA",
+        "tonalRamp": [
+          "oklch(15% 0.086 237)",
+          "oklch(27% 0.125 237)",
+          "oklch(39% 0.157 237)",
+          "oklch(51% 0.157 237)",
+          "oklch(63% 0.157 237)",
+          "oklch(75% 0.133 237)",
+          "oklch(86% 0.086 237)",
+          "oklch(95% 0.039 237)"
+        ]
+      },
+      "sky-hover": {
+        "role": "neutral",
+        "displayName": "Lifted Sky",
+        "canonical": "#22bfff",
+        "tonalRamp": [
+          "oklch(15% 0.082 233)",
+          "oklch(27% 0.120 233)",
+          "oklch(39% 0.150 233)",
+          "oklch(51% 0.150 233)",
+          "oklch(63% 0.150 233)",
+          "oklch(75% 0.127 233)",
+          "oklch(86% 0.082 233)",
+          "oklch(95% 0.037 233)"
+        ]
+      },
+      "violet": {
+        "role": "secondary",
+        "displayName": "Audit Violet",
+        "canonical": "#3C48CF",
+        "tonalRamp": [
+          "oklch(15% 0.113 272)",
+          "oklch(27% 0.164 272)",
+          "oklch(39% 0.205 272)",
+          "oklch(51% 0.205 272)",
+          "oklch(63% 0.205 272)",
+          "oklch(75% 0.174 272)",
+          "oklch(86% 0.113 272)",
+          "oklch(95% 0.051 272)"
+        ]
+      },
+      "console": {
+        "role": "neutral",
+        "displayName": "Console Black-Navy",
+        "canonical": "#040830",
+        "tonalRamp": [
+          "oklch(15% 0.043 269)",
+          "oklch(27% 0.063 269)",
+          "oklch(39% 0.079 269)",
+          "oklch(51% 0.079 269)",
+          "oklch(63% 0.079 269)",
+          "oklch(75% 0.067 269)",
+          "oklch(86% 0.043 269)",
+          "oklch(95% 0.020 269)"
+        ]
+      },
+      "deep-top": {
+        "role": "neutral",
+        "displayName": "Deep Top",
+        "canonical": "#0b0f63",
+        "tonalRamp": [
+          "oklch(15% 0.077 269)",
+          "oklch(27% 0.112 269)",
+          "oklch(39% 0.141 269)",
+          "oklch(51% 0.141 269)",
+          "oklch(63% 0.141 269)",
+          "oklch(75% 0.119 269)",
+          "oklch(86% 0.077 269)",
+          "oklch(95% 0.035 269)"
+        ]
+      },
+      "deep-bottom": {
+        "role": "neutral",
+        "displayName": "Deep Bottom",
+        "canonical": "#090c55",
+        "tonalRamp": [
+          "oklch(15% 0.069 269)",
+          "oklch(27% 0.100 269)",
+          "oklch(39% 0.126 269)",
+          "oklch(51% 0.126 269)",
+          "oklch(63% 0.126 269)",
+          "oklch(75% 0.107 269)",
+          "oklch(86% 0.069 269)",
+          "oklch(95% 0.031 269)"
+        ]
+      },
+      "panel-top": {
+        "role": "neutral",
+        "displayName": "Panel Top",
+        "canonical": "#0d1170",
+        "tonalRamp": [
+          "oklch(15% 0.085 268)",
+          "oklch(27% 0.124 268)",
+          "oklch(39% 0.155 268)",
+          "oklch(51% 0.155 268)",
+          "oklch(63% 0.155 268)",
+          "oklch(75% 0.131 268)",
+          "oklch(86% 0.085 268)",
+          "oklch(95% 0.039 268)"
+        ]
+      },
+      "panel-bottom": {
+        "role": "neutral",
+        "displayName": "Panel Bottom",
+        "canonical": "#070a4e",
+        "tonalRamp": [
+          "oklch(15% 0.065 269)",
+          "oklch(27% 0.095 269)",
+          "oklch(39% 0.119 269)",
+          "oklch(51% 0.119 269)",
+          "oklch(63% 0.119 269)",
+          "oklch(75% 0.101 269)",
+          "oklch(86% 0.065 269)",
+          "oklch(95% 0.030 269)"
+        ]
+      },
+      "button-ink": {
+        "role": "neutral",
+        "displayName": "Button Ink",
+        "canonical": "#060845",
+        "tonalRamp": [
+          "oklch(15% 0.060 269)",
+          "oklch(27% 0.087 269)",
+          "oklch(39% 0.109 269)",
+          "oklch(51% 0.109 269)",
+          "oklch(63% 0.109 269)",
+          "oklch(75% 0.093 269)",
+          "oklch(86% 0.060 269)",
+          "oklch(95% 0.027 269)"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Record Ink",
+        "canonical": "#0b0f4a",
+        "tonalRamp": [
+          "oklch(15% 0.059 271)",
+          "oklch(27% 0.085 271)",
+          "oklch(39% 0.106 271)",
+          "oklch(51% 0.106 271)",
+          "oklch(63% 0.106 271)",
+          "oklch(75% 0.090 271)",
+          "oklch(86% 0.059 271)",
+          "oklch(95% 0.027 271)"
+        ]
+      },
+      "body-ink": {
+        "role": "neutral",
+        "displayName": "Body Ink",
+        "canonical": "#1A1A3E",
+        "tonalRamp": [
+          "oklch(15% 0.037 280)",
+          "oklch(27% 0.054 280)",
+          "oklch(39% 0.067 280)",
+          "oklch(51% 0.067 280)",
+          "oklch(63% 0.067 280)",
+          "oklch(75% 0.057 280)",
+          "oklch(86% 0.037 280)",
+          "oklch(95% 0.017 280)"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Muted Slate-Blue",
+        "canonical": "#5d6382",
+        "tonalRamp": [
+          "oklch(15% 0.027 276)",
+          "oklch(27% 0.040 276)",
+          "oklch(39% 0.050 276)",
+          "oklch(51% 0.050 276)",
+          "oklch(63% 0.050 276)",
+          "oklch(75% 0.042 276)",
+          "oklch(86% 0.027 276)",
+          "oklch(95% 0.012 276)"
+        ]
+      },
+      "muted-home": {
+        "role": "neutral",
+        "displayName": "Muted Home",
+        "canonical": "#6B7280",
+        "tonalRamp": [
+          "oklch(15% 0.013 264)",
+          "oklch(27% 0.019 264)",
+          "oklch(39% 0.023 264)",
+          "oklch(51% 0.023 264)",
+          "oklch(63% 0.023 264)",
+          "oklch(75% 0.020 264)",
+          "oklch(86% 0.013 264)",
+          "oklch(95% 0.006 264)"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Hairline",
+        "canonical": "#e3e7f2",
+        "tonalRamp": [
+          "oklch(15% 0.009 270)",
+          "oklch(27% 0.012 270)",
+          "oklch(39% 0.015 270)",
+          "oklch(51% 0.015 270)",
+          "oklch(63% 0.015 270)",
+          "oklch(75% 0.013 270)",
+          "oklch(86% 0.009 270)",
+          "oklch(95% 0.004 270)"
+        ]
+      },
+      "slate": {
+        "role": "neutral",
+        "displayName": "Slate",
+        "canonical": "#E6E7E8",
+        "tonalRamp": [
+          "oklch(15% 0.001 0)",
+          "oklch(27% 0.001 0)",
+          "oklch(39% 0.002 0)",
+          "oklch(51% 0.002 0)",
+          "oklch(63% 0.002 0)",
+          "oklch(75% 0.001 0)",
+          "oklch(86% 0.001 0)",
+          "oklch(95% 0.000 0)"
+        ]
+      },
+      "white": {
+        "role": "neutral",
+        "displayName": "White",
+        "canonical": "#FFFFFF",
+        "tonalRamp": [
+          "oklch(15% 0.000 0)",
+          "oklch(27% 0.000 0)",
+          "oklch(39% 0.000 0)",
+          "oklch(51% 0.000 0)",
+          "oklch(63% 0.000 0)",
+          "oklch(75% 0.000 0)",
+          "oklch(86% 0.000 0)",
+          "oklch(95% 0.000 0)"
+        ]
+      },
+      "mist": {
+        "role": "neutral",
+        "displayName": "Mist",
+        "canonical": "#f3f6fd",
+        "tonalRamp": [
+          "oklch(15% 0.005 267)",
+          "oklch(27% 0.008 267)",
+          "oklch(39% 0.010 267)",
+          "oklch(51% 0.010 267)",
+          "oklch(63% 0.010 267)",
+          "oklch(75% 0.008 267)",
+          "oklch(86% 0.005 267)",
+          "oklch(95% 0.002 267)"
+        ]
+      },
+      "mist-home": {
+        "role": "neutral",
+        "displayName": "Mist Home",
+        "canonical": "#F0F4FF",
+        "tonalRamp": [
+          "oklch(15% 0.008 270)",
+          "oklch(27% 0.012 270)",
+          "oklch(39% 0.015 270)",
+          "oklch(51% 0.015 270)",
+          "oklch(63% 0.015 270)",
+          "oklch(75% 0.013 270)",
+          "oklch(86% 0.008 270)",
+          "oklch(95% 0.004 270)"
+        ]
+      },
+      "icon-wash": {
+        "role": "neutral",
+        "displayName": "Icon Wash",
+        "canonical": "#e6f6fe",
+        "tonalRamp": [
+          "oklch(15% 0.011 229)",
+          "oklch(27% 0.016 229)",
+          "oklch(39% 0.020 229)",
+          "oklch(51% 0.020 229)",
+          "oklch(63% 0.020 229)",
+          "oklch(75% 0.017 229)",
+          "oklch(86% 0.011 229)",
+          "oklch(95% 0.005 229)"
+        ]
+      },
+      "chip-ink": {
+        "role": "neutral",
+        "displayName": "Chip Ink",
+        "canonical": "#0a5c8c",
+        "tonalRamp": [
+          "oklch(15% 0.058 243)",
+          "oklch(27% 0.084 243)",
+          "oklch(39% 0.105 243)",
+          "oklch(51% 0.105 243)",
+          "oklch(63% 0.105 243)",
+          "oklch(75% 0.089 243)",
+          "oklch(86% 0.058 243)",
+          "oklch(95% 0.026 243)"
+        ]
+      },
+      "chip-wash": {
+        "role": "neutral",
+        "displayName": "Chip Wash",
+        "canonical": "#e9f6fe",
+        "tonalRamp": [
+          "oklch(15% 0.010 234)",
+          "oklch(27% 0.014 234)",
+          "oklch(39% 0.017 234)",
+          "oklch(51% 0.017 234)",
+          "oklch(63% 0.017 234)",
+          "oklch(75% 0.015 234)",
+          "oklch(86% 0.010 234)",
+          "oklch(95% 0.004 234)"
+        ]
+      },
+      "tag-ink": {
+        "role": "neutral",
+        "displayName": "Tag Ink",
+        "canonical": "#2b2f9e",
+        "tonalRamp": [
+          "oklch(15% 0.096 273)",
+          "oklch(27% 0.140 273)",
+          "oklch(39% 0.175 273)",
+          "oklch(51% 0.175 273)",
+          "oklch(63% 0.175 273)",
+          "oklch(75% 0.149 273)",
+          "oklch(86% 0.096 273)",
+          "oklch(95% 0.044 273)"
+        ]
+      },
+      "tag-wash": {
+        "role": "neutral",
+        "displayName": "Tag Wash",
+        "canonical": "#eef0ff",
+        "tonalRamp": [
+          "oklch(15% 0.011 280)",
+          "oklch(27% 0.016 280)",
+          "oklch(39% 0.020 280)",
+          "oklch(51% 0.020 280)",
+          "oklch(63% 0.020 280)",
+          "oklch(75% 0.017 280)",
+          "oklch(86% 0.011 280)",
+          "oklch(95% 0.005 280)"
+        ]
+      },
+      "mint": {
+        "role": "tertiary",
+        "displayName": "Pass Mint",
+        "canonical": "#00D4AA",
+        "tonalRamp": [
+          "oklch(15% 0.083 172)",
+          "oklch(27% 0.121 172)",
+          "oklch(39% 0.151 172)",
+          "oklch(51% 0.151 172)",
+          "oklch(63% 0.151 172)",
+          "oklch(75% 0.128 172)",
+          "oklch(86% 0.083 172)",
+          "oklch(95% 0.038 172)"
+        ]
+      },
+      "green": {
+        "role": "tertiary",
+        "displayName": "Approved Green",
+        "canonical": "#10B981",
+        "tonalRamp": [
+          "oklch(15% 0.082 162)",
+          "oklch(27% 0.119 162)",
+          "oklch(39% 0.149 162)",
+          "oklch(51% 0.149 162)",
+          "oklch(63% 0.149 162)",
+          "oklch(75% 0.127 162)",
+          "oklch(86% 0.082 162)",
+          "oklch(95% 0.037 162)"
+        ]
+      },
+      "amber": {
+        "role": "tertiary",
+        "displayName": "Pending Amber",
+        "canonical": "#F59E0B",
+        "tonalRamp": [
+          "oklch(15% 0.091 70)",
+          "oklch(27% 0.132 70)",
+          "oklch(39% 0.165 70)",
+          "oklch(51% 0.165 70)",
+          "oklch(63% 0.165 70)",
+          "oklch(75% 0.140 70)",
+          "oklch(86% 0.091 70)",
+          "oklch(95% 0.041 70)"
+        ]
+      },
+      "red": {
+        "role": "tertiary",
+        "displayName": "Threat Red",
+        "canonical": "#EF4444",
+        "tonalRamp": [
+          "oklch(15% 0.114 25)",
+          "oklch(27% 0.166 25)",
+          "oklch(39% 0.208 25)",
+          "oklch(51% 0.208 25)",
+          "oklch(63% 0.208 25)",
+          "oklch(75% 0.177 25)",
+          "oklch(86% 0.114 25)",
+          "oklch(95% 0.052 25)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display-home": {
+        "displayName": "Display Home",
+        "purpose": "Homepage hero title."
+      },
+      "display": {
+        "displayName": "Display",
+        "purpose": "Inner-page hero titles."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Inner-page section headings."
+      },
+      "headline-home": {
+        "displayName": "Headline Home",
+        "purpose": "Homepage section headings."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Card headings."
+      },
+      "answer": {
+        "displayName": "Answer",
+        "purpose": "Short-answer paragraph only."
+      },
+      "lead": {
+        "displayName": "Lead",
+        "purpose": "Text under section headings."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Card text."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Section labels."
+      },
+      "tag": {
+        "displayName": "Tag",
+        "purpose": "Regulation and reference tags."
+      }
+    },
+    "shadows": [
+      {
+        "name": "Card hover",
+        "value": "0 18px 40px -22px rgba(11,15,74,.25)",
+        "purpose": "cards on light bands, with a 3px lift."
+      },
+      {
+        "name": "Open answer",
+        "value": "0 16px 40px -22px rgba(0,178,250,.45)",
+        "purpose": "the open FAQ item."
+      },
+      {
+        "name": "Sky action",
+        "value": "0 10px 24px -10px rgba(0,178,250,.7)",
+        "purpose": "inline buttons on light surfaces."
+      },
+      {
+        "name": "Floating menu",
+        "value": "0 24px 48px -20px rgba(0,0,20,.75)",
+        "purpose": "navigation dropdown."
+      }
+    ],
+    "motion": [
+      {
+        "name": "hover",
+        "value": ".2s ease",
+        "purpose": "Buttons and links."
+      },
+      {
+        "name": "card-lift",
+        "value": ".25s ease",
+        "purpose": "Cards on hover."
+      },
+      {
+        "name": "accordion",
+        "value": ".42s cubic-bezier(.22,1,.36,1)",
+        "purpose": "FAQ open and close."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "phone",
+        "value": "640px"
+      },
+      {
+        "name": "tablet",
+        "value": "900px"
+      },
+      {
+        "name": "compact-desktop",
+        "value": "1100px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The main action on any surface.",
+      "html": "<button class=\"ds-btn-primary\">Book a demo <svg viewBox=\"0 0 24 24\" width=\"16\" height=\"16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14M13 6l6 6-6 6\"/></svg></button>",
+      "css": ".ds-btn-primary{display:inline-flex;align-items:center;gap:8px;font-family:Manrope,sans-serif;font-size:15px;font-weight:600;line-height:24px;color:#00004a;background:#00B2FA;border:0;border-radius:8px;padding:14px 32px;cursor:pointer;transition:background-color .2s,transform .2s}.ds-btn-primary:hover{background:#22bfff;transform:translateY(-1px)}.ds-btn-primary:active{transform:translateY(0)}.ds-btn-primary:focus-visible{outline:2px solid #00B2FA;outline-offset:2px}"
+    },
+    {
+      "name": "Outline Button",
+      "kind": "button",
+      "refersTo": "button-outline",
+      "description": "Secondary action on navy only.",
+      "html": "<div class=\"ds-navy\"><button class=\"ds-btn-outline\">Developer docs</button></div>",
+      "css": ".ds-navy{background:#00004a;padding:24px}.ds-btn-outline{font-family:Manrope,sans-serif;font-size:15px;font-weight:600;line-height:24px;color:#fff;background:transparent;border:1px solid rgba(255,255,255,.35);border-radius:8px;padding:13px 32px;cursor:pointer;transition:border-color .2s,color .2s}.ds-btn-outline:hover{border-color:#00B2FA;color:#00B2FA}.ds-btn-outline:active{transform:scale(.985)}.ds-btn-outline:focus-visible{outline:2px solid #00B2FA;outline-offset:2px}"
+    },
+    {
+      "name": "Text Input",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "Contact form field with mono label.",
+      "html": "<label class=\"ds-field\">Work email<input class=\"ds-input\" type=\"email\" placeholder=\"you@company.com\"></label>",
+      "css": ".ds-field{display:block;font-family:'IBM Plex Mono',monospace;font-size:12px;font-weight:600;letter-spacing:.02em;color:#00004a}.ds-input{display:block;box-sizing:border-box;width:100%;margin-top:7px;font-family:Manrope,sans-serif;font-size:14.5px;color:#1A1A3E;background:#F0F4FF;border:1px solid #E6E7E8;border-radius:10px;padding:12px 14px;outline:none;transition:border-color .2s,box-shadow .2s}.ds-input:hover{border-color:#c9d3ef}.ds-input:focus-visible,.ds-input:active{border-color:#00B2FA;background:#fff;box-shadow:0 0 0 3px rgba(0,178,250,.18)}"
+    },
+    {
+      "name": "Navigation Bar",
+      "kind": "nav",
+      "description": "Sticky 64px navy bar.",
+      "html": "<nav class=\"ds-nav\"><a class=\"ds-nav-link ds-nav-on\" href=\"#\">Home</a><a class=\"ds-nav-link\" href=\"#\">Products</a><a class=\"ds-nav-link\" href=\"#\">Contact</a></nav>",
+      "css": ".ds-nav{display:flex;align-items:center;gap:4px;height:64px;padding:0 20px;background:#00004a;border-bottom:1px solid rgba(0,178,250,.15)}.ds-nav-link{font-family:Manrope,sans-serif;font-size:13px;font-weight:500;color:rgba(255,255,255,.72);text-decoration:none;padding:6px 12px;border-radius:6px;transition:color .2s,background-color .2s}.ds-nav-link:hover{color:#fff;background:rgba(255,255,255,.08)}.ds-nav-on{color:#00B2FA}.ds-nav-link:active{transform:scale(.985)}.ds-nav-link:focus-visible{outline:2px solid #00B2FA;outline-offset:2px}"
+    },
+    {
+      "name": "Flow Chip",
+      "kind": "chip",
+      "refersTo": "chip",
+      "description": "One check in a Trust Flow.",
+      "html": "<span class=\"ds-chip\">Biometrics</span> <span class=\"ds-chip ds-chip-gov\">PhilSys</span>",
+      "css": ".ds-chip{display:inline-block;font-family:Manrope,sans-serif;font-size:13px;font-weight:600;color:#0a5c8c;background:#e9f6fe;border:1px solid #c4e7fb;border-radius:8px;padding:5px 10px}.ds-chip-gov{color:#2b2f9e;background:#eef0ff;border-color:#d1d6f8}"
+    },
+    {
+      "name": "Record Card",
+      "kind": "card",
+      "refersTo": "card",
+      "description": "Standard inner-page card with a reference tag.",
+      "html": "<article class=\"ds-card\"><div class=\"ds-card-top\"><span class=\"ds-tag\">AMLC</span><span class=\"ds-tile\"><svg viewBox=\"0 0 24 24\" width=\"20\" height=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 21h18M5 21V10M9.5 21V10M14.5 21V10M19 21V10M12 3l9 5H3z\"/></svg></span></div><h3 class=\"ds-card-h\">AML / CFT obligations</h3><p class=\"ds-card-p\">Customer due diligence and screening duties.</p></article>",
+      "css": ".ds-card{background:#fff;border:1px solid #e3e7f2;border-radius:18px;padding:26px 28px 28px;transition:transform .25s,box-shadow .25s}.ds-card:hover{transform:translateY(-3px);box-shadow:0 18px 40px -22px rgba(11,15,74,.25)}.ds-card-top{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:12px}.ds-tag{font-family:'IBM Plex Mono',monospace;font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:#2b2f9e;background:#eef0ff;border-radius:6px;padding:5px 9px}.ds-tile{display:grid;place-items:center;width:44px;height:44px;border-radius:12px;background:#e6f6fe;color:#00B2FA}.ds-card-h{font-family:Manrope,sans-serif;font-size:21px;font-weight:700;letter-spacing:-.015em;color:#0b0f4a;margin:0 0 10px}.ds-card-p{font-family:Manrope,sans-serif;font-size:15px;line-height:1.65;color:#5d6382;margin:0}"
+    },
+    {
+      "name": "Verification Console",
+      "kind": "custom",
+      "description": "Signature panel: named checks with mono results. Sample data.",
+      "html": "<div class=\"ds-con\"><div class=\"ds-con-h\"><b>Sample verification</b></div><div class=\"ds-con-r\"><span>Document</span><em>PASS</em></div><div class=\"ds-con-r\"><span>Liveness</span><em>PASS</em></div><div class=\"ds-con-r\"><span>Gov source</span><em class=\"ds-con-w\">CHECKING</em></div></div>",
+      "css": ".ds-con{background:#040830;border:1px solid rgba(0,178,250,.2);border-radius:24px;padding:20px;color:#fff}.ds-con-h{font-family:Manrope,sans-serif;font-size:13px;margin-bottom:16px}.ds-con-r{display:flex;justify-content:space-between;font-family:Manrope,sans-serif;font-size:12px;color:rgba(255,255,255,.8);background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.07);border-radius:10px;padding:10px 14px;margin-top:8px}.ds-con-r em{font-family:'IBM Plex Mono',monospace;font-style:normal;font-weight:600;font-size:11px;color:#00D4AA}.ds-con-r .ds-con-w{color:#00B2FA}"
+    },
+    {
+      "name": "FAQ Item",
+      "kind": "custom",
+      "description": "Inner-page accordion item.",
+      "html": "<details class=\"ds-faq\" open><summary class=\"ds-faq-q\">Can I verify a PhilSys ID through an API?</summary><p class=\"ds-faq-a\">Yes. It can run on its own or inside a full onboarding flow.</p></details>",
+      "css": ".ds-faq{background:#fff;border:1px solid #e3e7f2;border-radius:16px}.ds-faq[open]{border-color:#bfe3fa;box-shadow:0 16px 40px -22px rgba(0,178,250,.45)}.ds-faq-q{font-family:Manrope,sans-serif;font-size:17px;font-weight:700;color:#0b0f4a;padding:24px;cursor:pointer;border-radius:16px}.ds-faq-q:hover{color:#3C48CF}.ds-faq-q:active{color:#00004a}.ds-faq-q:focus-visible{outline:2px solid #3C48CF;outline-offset:-2px}.ds-faq-a{font-family:Manrope,sans-serif;font-size:15.5px;line-height:1.75;color:#5d6382;margin:0;padding:0 24px 24px}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Verification Console",
+    "overview": "The site should feel like watching a verification check run. Deep navy surfaces hold the working parts: the live verification demo, product panels, Trust Flow steps and source records. Monospaced labels name each check, thin borders separate the parts, and status colours report the result.\n\nWhite and pale-blue bands around those panels carry the explanation. They are open and direct, with strong headings and short supporting text. The console shows the evidence; the light bands help the reader understand it.\n\nThe reference pages are `index.html` and `ekyc-philippines.html`. The homepage has its own 36px headings and interactive product panels. Inner pages follow the Philippines page. The \"Forensic Light\" style in `forensic.css` is not part of this system.",
+    "keyCharacteristics": [
+      "Navy console panels alternating with white and pale-blue bands",
+      "One sky-blue action colour",
+      "Manrope for reading, IBM Plex Mono for evidence and status",
+      "Thin borders at rest, with depth added on hover",
+      "Specific sources, rules and check states shown as interface elements"
+    ],
+    "rules": [
+      {
+        "name": "The Sky on Navy Rule",
+        "body": "Sky-blue text belongs on navy, where its contrast is 7.96:1. On white it is 2.4:1, so small text on light backgrounds uses Audit Violet (6.95:1).",
+        "section": "colors"
+      },
+      {
+        "name": "The Navy Ink Rule",
+        "body": "Text on a sky-blue button is navy, never white.",
+        "section": "colors"
+      },
+      {
+        "name": "The Status Means Status Rule",
+        "body": "Mint, green, amber and red report a state. Pair each with a word or icon.",
+        "section": "colors"
+      },
+      {
+        "name": "The Evidence in Mono Rule",
+        "body": "Plex Mono is for labels, codes, step numbers, results and technical values. Sentences are always Manrope.",
+        "section": "typography"
+      },
+      {
+        "name": "The Flat Until Touched Rule",
+        "body": "Inner-page cards rest on a border. Lift and shadow are a response to the pointer.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do build new inner pages from `styles.css`, `guides.css` and `market.css`, following `ekyc-philippines.html`.",
+      "Do use Audit Violet (#3C48CF) for small labels and links on light backgrounds.",
+      "Do use navy text on every sky-blue button.",
+      "Do name the actual source, rule or status inside chips, tags and panels.",
+      "Do keep white and Mist bands alternating, with deep navy for the main process.",
+      "Do keep 36px headings on the homepage and 44px headings on inner pages."
+    ],
+    "donts": [
+      "Don't use sky-blue small text on white or Mist.",
+      "Don't use `forensic.css`, its \"plate\" labels or its warm paper backgrounds on new pages.",
+      "Don't use mint, amber or red as decoration.",
+      "Don't set sentences in IBM Plex Mono.",
+      "Don't add resting shadows to standard inner-page cards.",
+      "Don't show a pending certification in a way that could be read as passed."
+    ]
+  },
+  "designMdFingerprint": {
+    "algorithm": "sha256",
+    "normalization": "lf-v1",
+    "digest": "83b744af2d691285e63df5852d7a670868fc189d013518f3244c8d639a302aa0"
+  }
+}

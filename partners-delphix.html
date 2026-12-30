@@ -34,250 +34,12 @@
 <link rel="apple-touch-icon" href="favicon/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&family=Work+Sans:wght@300;400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css">
-<link rel="stylesheet" href="guides.css">
-<style>
-/* ── Delphix partnership page (scoped) ───────────────────────── */
-
-/* Hero */
-.dx-hero{background:linear-gradient(135deg,var(--midnight) 0%,var(--violet) 100%);padding:76px 0 68px;position:relative;overflow:hidden}
-.dx-hero::after{content:'';position:absolute;top:-180px;right:-140px;width:560px;height:560px;border-radius:50%;background:radial-gradient(circle,color-mix(in srgb,var(--sky) 20%,transparent),transparent 68%);pointer-events:none}
-.dx-hero::before{content:'';position:absolute;bottom:-220px;left:-160px;width:480px;height:480px;border-radius:50%;background:radial-gradient(circle,color-mix(in srgb,var(--violet) 30%,transparent),transparent 70%);pointer-events:none}
-.dx-hero .container{position:relative;z-index:1}
-.dx-lockup{display:inline-flex;align-items:center;gap:14px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:999px;padding:8px 18px 8px 10px;margin-bottom:28px}
-.dx-lockup img{height:20px;display:block}
-.dx-lockup .x{font-family:'Sora',sans-serif;font-size:14px;font-weight:600;color:var(--sky)}
-.dx-wordmark{display:flex;flex-direction:column;line-height:1.1}
-.dx-wordmark .pf{font-family:'Sora',sans-serif;font-size:9.5px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.55)}
-.dx-wordmark .dp{font-family:'Sora',sans-serif;font-size:16px;font-weight:700;color:#fff;letter-spacing:-.01em}
-.dx-hero h1{font-size:clamp(34px,5vw,50px);font-weight:700;color:#fff;line-height:1.08;letter-spacing:-.03em;max-width:760px;margin-bottom:20px}
-.dx-hero .dx-sub{font-size:18px;line-height:1.65;color:rgba(255,255,255,.68);max-width:620px;margin-bottom:36px}
-.dx-hero-ctas{display:flex;gap:14px;flex-wrap:wrap}
-
-/* Proof strip */
-.dx-proof{background:var(--off);border-bottom:1px solid var(--slate);padding:22px 0}
-
-/* Generic section rhythm */
-.dx-sec{padding:80px 0}
-.dx-sec.white{background:#fff}
-.dx-sec.off{background:var(--off)}
-.dx-sec.dark{background:linear-gradient(165deg,#05051c 0%,var(--midnight) 60%,#0a0a3f 100%);position:relative;overflow:hidden}
-.dx-sec.dark .section-label{color:var(--sky)}
-.dx-eyebrow-red .section-label{color:var(--red)}
-
-/* Panel shell (dark #040830 card used throughout) */
-.dx-panel{position:relative;background:#040830;border:1px solid rgba(0,178,250,.18);border-radius:20px;overflow:hidden}
-.dx-panel::before{content:'';position:absolute;inset:0;background:
-  repeating-linear-gradient(0deg,rgba(255,255,255,.025) 0 1px,transparent 1px 44px),
-  repeating-linear-gradient(90deg,rgba(255,255,255,.025) 0 1px,transparent 1px 44px);
-  pointer-events:none}
-.dx-panel > *{position:relative;z-index:1}
-
-/* Reveal utility (shared across the page) */
-[data-dx-reveal]{opacity:0;transform:translateY(16px);transition:opacity .6s cubic-bezier(.22,1,.36,1),transform .6s cubic-bezier(.22,1,.36,1)}
-[data-dx-reveal].in{opacity:1;transform:none}
-
-/* ── Thesis: convergence diagram ── */
-.dx-thesis-grid{display:grid;grid-template-columns:.92fr 1fr;gap:56px;align-items:start}
-.dx-thesis-grid .dx-panel{position:sticky;top:88px}
-.dx-thesis .section-title{color:#fff;max-width:480px}
-.dx-thesis p{font-size:15.5px;line-height:1.7;color:rgba(255,255,255,.6);max-width:480px;margin-bottom:16px}
-.dx-converge{padding:28px 22px 22px}
-.dx-converge svg{width:100%;height:auto;display:block}
-.dx-cv-path{fill:none;stroke-width:1.6;stroke-dasharray:640;stroke-dashoffset:640;transition:stroke-dashoffset 1.1s cubic-bezier(.22,1,.36,1)}
-[data-dx-reveal].in .dx-cv-path{stroke-dashoffset:0}
-.dx-cv-node{opacity:0;transform:scale(.6);transform-box:fill-box;transform-origin:center;transition:opacity .5s cubic-bezier(.3,1.3,.5,1),transform .5s cubic-bezier(.3,1.3,.5,1)}
-[data-dx-reveal].in .dx-cv-node{opacity:1;transform:none}
-[data-dx-reveal].in .dx-cv-node.n1{transition-delay:.15s}
-[data-dx-reveal].in .dx-cv-node.n2{transition-delay:.3s}
-[data-dx-reveal].in .dx-cv-node.n3{transition-delay:.45s}
-[data-dx-reveal].in .dx-cv-node.dest{transition-delay:.85s}
-.dx-cv-label{font-family:'Sora',sans-serif;font-size:11px;font-weight:600;fill:rgba(255,255,255,.85)}
-.dx-cv-sub{font-family:'Work Sans',sans-serif;font-size:9.5px;fill:rgba(255,255,255,.4)}
-.dx-cv-dest-label{font-family:'Sora',sans-serif;font-size:13px;font-weight:700;fill:#fff}
-.dx-converge-caption{text-align:center;font-family:'Sora',sans-serif;font-size:14px;font-weight:600;color:var(--sky);margin-top:6px}
-
-/* Pull quote */
-.dx-quote{position:relative;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1);border-left:3px solid var(--sky);border-radius:0 14px 14px 0;padding:26px 30px 24px;margin-top:32px;max-width:560px}
-.dx-quote::before{content:'\201C';position:absolute;top:-6px;left:16px;font-family:'Sora',sans-serif;font-size:60px;font-weight:700;line-height:1;color:color-mix(in srgb,var(--sky) 25%,transparent);pointer-events:none}
-.dx-quote p{position:relative;font-size:17px;line-height:1.55;color:#fff;font-style:italic;margin:0 0 10px;max-width:none}
-.dx-quote cite{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:rgba(255,255,255,.45);font-style:normal}
-
-/* ── How virtualisation works ── */
-.dx-stages{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:44px}
-.dx-stage{position:relative;background:#fff;border:1px solid var(--slate);border-radius:16px;padding:22px 22px 20px;transition:transform .3s cubic-bezier(.2,.7,.3,1),box-shadow .3s cubic-bezier(.2,.7,.3,1)}
-.dx-stage:hover{transform:translateY(-3px);box-shadow:0 20px 44px -28px rgba(0,0,56,.4)}
-.dx-stage-n{display:inline-block;font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:500;color:var(--sky);background:rgba(0,178,250,.1);border-radius:5px;padding:3px 8px;margin-bottom:14px}
-.dx-stage h3{font-family:'Sora',sans-serif;font-size:15.5px;font-weight:700;color:var(--midnight);margin-bottom:8px;letter-spacing:-.01em}
-.dx-stage p{font-size:13.5px;line-height:1.6;color:var(--midgray);margin:0}
-
-.dx-fanout{margin-top:32px;padding:30px 30px 24px}
-.dx-fanout-head{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-bottom:6px}
-.dx-fanout-head h3{font-family:'Sora',sans-serif;font-size:15px;font-weight:700;color:#fff}
-.dx-fanout-head span{font-family:'JetBrains Mono',monospace;font-size:11px;color:rgba(255,255,255,.4)}
-.dx-fanout svg{width:100%;height:auto;display:block;margin-top:14px}
-.dx-fo-path{fill:none;stroke:rgba(0,178,250,.5);stroke-width:1.4;stroke-dasharray:420;stroke-dashoffset:420;transition:stroke-dashoffset .9s cubic-bezier(.22,1,.36,1)}
-[data-dx-reveal].in .dx-fo-path{stroke-dashoffset:0}
-.dx-fo-node{opacity:0;transform:scale(.5);transform-box:fill-box;transform-origin:center;transition:opacity .4s cubic-bezier(.3,1.3,.5,1),transform .4s cubic-bezier(.3,1.3,.5,1)}
-[data-dx-reveal].in .dx-fo-node{opacity:1;transform:none}
-.dx-fo-src{font-family:'Sora',sans-serif;font-weight:700;font-size:12px;fill:#fff}
-.dx-fo-src-sub{font-family:'JetBrains Mono',monospace;font-size:9px;fill:rgba(255,255,255,.4)}
-.dx-fo-vdb-label{font-family:'Sora',sans-serif;font-weight:600;font-size:9.5px;fill:#cfeeff}
-.dx-fo-vdb-sub{font-family:'JetBrains Mono',monospace;font-size:8px;fill:var(--mint)}
-
-/* ── Metrics: ratio + time bars ── */
-.dx-metrics-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:44px}
-.dx-mcard{background:#fff;border:1px solid var(--slate);border-radius:18px;padding:26px 28px 24px}
-.dx-mcard h3{font-family:'Sora',sans-serif;font-size:13px;font-weight:600;color:var(--midgray);letter-spacing:.02em;margin-bottom:20px}
-.dx-ratio-row{margin-bottom:18px}
-.dx-ratio-row:last-child{margin-bottom:0}
-.dx-ratio-top{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:6px}
-.dx-ratio-lbl{font-size:13px;color:var(--darktext);font-weight:500}
-.dx-ratio-val{font-family:'Sora',sans-serif;font-size:13px;font-weight:700;color:var(--midnight)}
-.dx-bar-track{height:10px;border-radius:5px;background:var(--off);overflow:hidden}
-.dx-bar-fill{height:100%;border-radius:5px;transform:scaleX(0);transform-origin:left;transition:transform 1.1s cubic-bezier(.22,1,.36,1)}
-[data-dx-reveal].in .dx-bar-fill{transform:scaleX(1)}
-.dx-bar-fill.src{background:linear-gradient(90deg,var(--midgray),#9199a6)}
-.dx-bar-fill.vdb{background:linear-gradient(90deg,var(--sky),var(--mint))}
-.dx-ratio-badge{display:inline-flex;align-items:center;gap:6px;font-family:'Sora',sans-serif;font-size:22px;font-weight:700;color:var(--sky);margin-top:16px}
-.dx-ratio-badge small{font-family:'Sora',sans-serif;font-size:12px;font-weight:600;color:var(--midgray)}
-
-.dx-times{display:flex;gap:18px;align-items:flex-end;height:150px;margin-bottom:16px;padding:0 4px}
-.dx-time-col{flex:1;display:flex;flex-direction:column;align-items:center;gap:8px;height:100%;justify-content:flex-end}
-.dx-time-bars{position:relative;width:100%;max-width:64px;height:100%;display:flex;align-items:flex-end;justify-content:center;gap:5px}
-.dx-time-bar{width:14px;border-radius:4px 4px 1px 1px;transform:scaleY(0);transform-origin:bottom;transition:transform 1s cubic-bezier(.22,1,.36,1)}
-[data-dx-reveal].in .dx-time-bar{transform:scaleY(1)}
-.dx-time-bar.before{background:var(--slate);height:100%}
-.dx-time-bar.after{background:linear-gradient(180deg,var(--mint),var(--sky));height:6%}
-.dx-time-val{font-family:'Sora',sans-serif;font-size:15px;font-weight:700;color:var(--midnight)}
-.dx-time-lbl{font-size:11.5px;color:var(--midgray);text-align:center;line-height:1.35}
-.dx-metrics-note{font-size:13px;color:var(--midgray);line-height:1.7;margin-top:36px;max-width:680px}
-
-/* ── Masking ── */
-.dx-req-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:36px}
-
-.dx-refint{margin-top:16px;padding:26px 26px 24px}
-.dx-refint-row{display:flex;align-items:center;gap:0;flex-wrap:wrap}
-.dx-refint-tbl{flex:1;min-width:200px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1);border-radius:12px;padding:14px 16px}
-.dx-refint-tbl .eng{font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.08em;text-transform:uppercase;color:rgba(255,255,255,.4);margin-bottom:10px}
-.dx-refint-tbl .row{display:flex;justify-content:space-between;font-size:12.5px;padding:6px 0;border-bottom:1px solid rgba(255,255,255,.06)}
-.dx-refint-tbl .row:last-child{border-bottom:none}
-.dx-refint-tbl .row .k{color:rgba(255,255,255,.45)}
-.dx-refint-tbl .row .v{color:#fff;font-weight:500}
-.dx-refint-tbl .row .v.masked{color:var(--mint);font-family:'JetBrains Mono',monospace}
-.dx-refint-link{flex-shrink:0;display:flex;flex-direction:column;align-items:center;gap:6px;padding:0 22px;min-width:120px}
-.dx-refint-link .line{width:100%;height:1.5px;background:linear-gradient(90deg,transparent,var(--mint),transparent);position:relative}
-.dx-refint-link .key{font-family:'JetBrains Mono',monospace;font-size:9.5px;color:var(--mint);background:rgba(0,212,170,.1);border:1px solid rgba(0,212,170,.3);border-radius:999px;padding:4px 10px;white-space:nowrap}
-@media(max-width:700px){.dx-refint-link{flex-direction:column;padding:14px 0}.dx-refint-link .line{width:1.5px;height:28px}}
-
-.dx-warn{background:color-mix(in srgb,var(--amber) 7%,#fff);border:1px solid color-mix(in srgb,var(--amber) 30%,transparent);border-left:3px solid var(--amber);border-radius:0 14px 14px 0;padding:22px 26px;margin-top:32px}
-.dx-warn h4{font-family:'Sora',sans-serif;font-size:13px;font-weight:700;color:color-mix(in srgb,var(--amber) 75%,var(--midnight));margin-bottom:8px}
-.dx-warn p{font-size:14px;line-height:1.65;color:var(--darktext);margin:0 0 8px;max-width:640px}
-.dx-warn p:last-child{margin-bottom:0}
-
-.dx-maskonce{margin-top:32px;padding:28px 30px 26px}
-.dx-mo-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:32px;align-items:center}
-.dx-mo-diagram svg{width:100%;height:auto;display:block}
-.dx-mo-figs{display:flex;flex-direction:column;gap:18px}
-.dx-mo-fig .lbl{font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:rgba(255,255,255,.4);margin-bottom:6px}
-.dx-mo-cyc{display:flex;align-items:baseline;gap:10px}
-.dx-mo-cyc .from{font-family:'Sora',sans-serif;font-size:16px;color:rgba(255,255,255,.35);text-decoration:line-through}
-.dx-mo-cyc .to{font-family:'Sora',sans-serif;font-size:26px;font-weight:700;color:var(--mint)}
-.dx-mo-pct{font-family:'Sora',sans-serif;font-size:12px;font-weight:600;color:var(--mint);background:rgba(0,212,170,.12);border:1px solid rgba(0,212,170,.32);border-radius:999px;padding:3px 10px;display:inline-block;margin-top:4px}
-.dx-mo-rate{font-family:'Sora',sans-serif;font-size:22px;font-weight:700;color:#fff}
-.dx-mo-rate span{font-size:12px;font-weight:500;color:rgba(255,255,255,.45)}
-@media(max-width:820px){.dx-mo-grid{grid-template-columns:1fr}}
-
-/* ── Before / after timeline ── */
-.dx-timeline-wrap{margin-top:48px;display:grid;grid-template-columns:1fr 1fr;gap:28px}
-.dx-tl-col{position:relative;padding-left:26px}
-.dx-tl-col::before{content:'';position:absolute;left:6px;top:6px;bottom:6px;width:2px;background:rgba(255,255,255,.1)}
-.dx-tl-col.after::before{background:rgba(0,212,170,.22)}
-.dx-tl-head{display:flex;align-items:center;gap:8px;font-family:'Sora',sans-serif;font-size:13px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;margin-bottom:22px}
-.dx-tl-col.before .dx-tl-head{color:var(--red)}
-.dx-tl-col.after .dx-tl-head{color:var(--mint)}
-.dx-tl-step{position:relative;margin-bottom:26px;opacity:0;transform:translateY(12px);transition:opacity .5s var(--d,0s) cubic-bezier(.2,.8,.3,1),transform .5s var(--d,0s) cubic-bezier(.2,.8,.3,1)}
-[data-dx-reveal].in .dx-tl-step{opacity:1;transform:none}
-.dx-tl-step:last-child{margin-bottom:0}
-.dx-tl-step::before{content:'';position:absolute;left:-26px;top:4px;width:9px;height:9px;border-radius:50%;background:var(--midnight);border:2px solid rgba(255,255,255,.35)}
-.dx-tl-col.before .dx-tl-step::before{border-color:var(--red)}
-.dx-tl-col.after .dx-tl-step::before{border-color:var(--mint)}
-.dx-tl-when{display:block;font-family:'JetBrains Mono',monospace;font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;color:rgba(255,255,255,.4);margin-bottom:5px}
-.dx-tl-step p{font-size:13.5px;line-height:1.6;color:rgba(255,255,255,.72);margin:0;max-width:none}
-@media(max-width:820px){.dx-timeline-wrap{grid-template-columns:1fr;gap:40px}}
-
-/* ── Platform ── */
-.dx-plat-panel{margin-top:44px;padding:30px 30px 28px}
-.dx-plat-tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
-.dx-plat-tile{background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.09);border-radius:14px;padding:18px 18px 16px;transition:transform .25s,border-color .25s,background-color .25s}
-.dx-plat-tile:hover{transform:translateY(-3px);border-color:rgba(0,178,250,.4);background:rgba(255,255,255,.07)}
-.dx-plat-tile b{display:block;font-family:'Sora',sans-serif;font-size:13.5px;font-weight:700;color:#fff;margin-bottom:6px}
-.dx-plat-tile p{font-size:12px;line-height:1.55;color:rgba(255,255,255,.5);margin:0}
-@media(max-width:820px){.dx-plat-tiles{grid-template-columns:1fr 1fr}}
-@media(max-width:520px){.dx-plat-tiles{grid-template-columns:1fr}}
-
-.dx-sources{margin-top:32px}
-.dx-sources-lbl{font-family:'Sora',sans-serif;font-size:12px;font-weight:600;color:var(--midgray);margin-bottom:14px}
-.dx-src-row{display:flex;flex-wrap:wrap;gap:9px}
-.dx-src-chip{font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--darktext);background:var(--off);border:1px solid var(--slate);border-radius:7px;padding:6px 12px}
-.dx-src-note{font-size:14px;line-height:1.7;color:var(--midgray);margin-top:20px;max-width:680px}
-
-/* ── Results ── */
-.dx-results-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px;margin-top:44px}
-.dx-creds{margin-top:36px;display:flex;flex-wrap:wrap;gap:14px 32px;padding:22px 26px;background:#fff;border:1px solid var(--slate);border-radius:14px}
-.dx-cred{display:flex;flex-direction:column;gap:2px}
-.dx-cred .v{font-family:'Sora',sans-serif;font-size:13px;font-weight:700;color:var(--midnight)}
-.dx-cred .k{font-size:11.5px;color:var(--midgray)}
-
-/* ── Apply cards (reuse tsec pattern with icon) ── */
-.dx-apply-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:44px}
-.dx-apply-card{position:relative;border:1px solid var(--slate);border-radius:16px;padding:22px 24px 22px 27px;background:#fff;transition:transform .3s cubic-bezier(.2,.7,.3,1),box-shadow .3s cubic-bezier(.2,.7,.3,1)}
-.dx-apply-card:hover{transform:translateY(-3px);box-shadow:0 20px 44px -26px rgba(0,0,56,.4)}
-.dx-apply-card::before{content:'';position:absolute;left:0;top:20px;bottom:20px;width:3px;border-radius:0 3px 3px 0;background:var(--tc)}
-.dx-apply-seg{display:inline-block;font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.06em;text-transform:uppercase;color:var(--tc);margin-bottom:10px}
-.dx-apply-card h3{font-family:'Sora',sans-serif;font-size:15px;font-weight:700;color:var(--midnight);margin-bottom:8px;letter-spacing:-.01em}
-.dx-apply-card p{font-size:13px;line-height:1.6;color:var(--midgray);margin:0}
-@media(max-width:900px){.dx-apply-grid{grid-template-columns:1fr 1fr}}
-@media(max-width:600px){.dx-apply-grid{grid-template-columns:1fr}}
-
-/* ── Regulatory ── */
-.dx-reg-list{display:flex;flex-direction:column;gap:12px;margin-top:44px}
-.dx-reg-row{display:grid;grid-template-columns:170px 1fr;gap:20px;align-items:baseline;background:#fff;border:1px solid var(--slate);border-radius:12px;padding:16px 22px}
-.dx-reg-market{font-family:'Sora',sans-serif;font-size:14px;font-weight:700;color:var(--midnight)}
-.dx-reg-text{font-size:13.5px;line-height:1.6;color:var(--midgray);margin:0}
-@media(max-width:640px){.dx-reg-row{grid-template-columns:1fr;gap:4px}}
-.dx-note{font-size:12.5px;color:var(--midgray);line-height:1.6;margin-top:24px;font-style:italic;max-width:680px}
-
-/* ── Scope ── */
-.dx-scope-list{display:flex;flex-direction:column;gap:0;margin-top:44px;border-top:1px solid var(--slate)}
-.dx-scope-row{display:grid;grid-template-columns:280px 1fr;gap:24px;padding:20px 4px;border-bottom:1px solid var(--slate)}
-.dx-scope-not{display:flex;align-items:baseline;gap:8px;font-family:'Sora',sans-serif;font-size:14px;font-weight:600;color:var(--midnight)}
-.dx-scope-not .x{color:var(--red);font-weight:700}
-.dx-scope-row p{font-size:13.5px;line-height:1.6;color:var(--midgray);margin:0}
-@media(max-width:700px){.dx-scope-row{grid-template-columns:1fr;gap:6px}}
-
-/* disclaimer above footer */
-.dx-disclaimer{padding:28px 0 0;background:#000025}
-.dx-disclaimer p{font-size:11.5px;line-height:1.65;color:rgba(255,255,255,.28);max-width:900px;margin:0 auto;padding:0 24px 28px;text-align:center}
-
-@media(max-width:900px){
-  .dx-thesis-grid,.dx-mo-grid{grid-template-columns:1fr}
-  .dx-thesis-grid .dx-panel{position:static}
-  .dx-stages{grid-template-columns:1fr 1fr}
-  .dx-metrics-grid{grid-template-columns:1fr}
-  .dx-plat-tiles{grid-template-columns:1fr 1fr}
-  .dx-req-grid{grid-template-columns:1fr}
-}
-@media(max-width:600px){
-  .dx-stages{grid-template-columns:1fr}
-}
-@media (prefers-reduced-motion: reduce){
-  [data-dx-reveal],[data-dx-reveal] *{opacity:1!important;transform:none!important;transition:none!important}
-  .dx-bar-fill,.dx-time-bar{transform:none!important}
-  .dx-cv-path,.dx-fo-path{stroke-dashoffset:0!important}
-}
-</style>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/guides.css">
+<link rel="stylesheet" href="/delphix.css">
+<script src="/scripts.js" defer></script>
+<script src="/delphix.js" defer></script>
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -351,551 +113,292 @@
 </head>
 <body data-page="partners-delphix">
 
-<!-- ══ NAV ══════════════════════════════════════════════════ -->
-<nav>
-  <div class="container">
-    <div class="nav-inner">
-      <a href="/" class="nav-logo"><img src="brand_assets/IDmeta - Primary Logo Reverse.svg" alt="IDmeta"></a>
-      <div class="nav-links">
-        <a href="/">Home</a>
-        <a href="https://docs.idmetagroup.com" target="_blank" rel="noopener noreferrer">Developers</a>
-        <a href="/contact">Contact</a>
-      </div>
-      <div class="nav-actions">
-        <a href="/contact" class="btn-primary">Book a demo</a>
-      </div>
-      <input type="checkbox" id="nav-toggle" class="nav-toggle-input">
-      <label for="nav-toggle" class="nav-toggle" aria-label="Toggle menu"><span></span><span></span><span></span></label>
-      <div class="mobile-menu">
-        <a href="/">Home</a>
-        <a href="https://docs.idmetagroup.com/verification-types" target="_blank" rel="noopener noreferrer">Products</a>
-        <a href="https://docs.idmetagroup.com/welcome" target="_blank" rel="noopener noreferrer">Developers</a>
-        <a href="/contact">Contact Us</a>
-      </div>
-    </div>
-  </div>
-</nav>
+<nav></nav>
 
-<!-- ══ HERO ══════════════════════════════════════════════════ -->
-<section class="dx-hero">
+<main>
+<section class="hero dx-hero">
   <div class="container">
-    <div class="dx-lockup">
-      <img src="brand_assets/IDmeta - Primary Logo Reverse.svg" alt="IDmeta">
-      <span class="x">×</span>
-      <div class="dx-wordmark"><span class="pf">Perforce</span><span class="dp">Delphix</span></div>
-    </div>
-    <h1>The non-production estate is the risk nobody's managing.</h1>
-    <p class="dx-sub">Your test, dev and QA environments are, at the same time, your largest concentration of customer data, your largest storage line outside production, and the reason releases are slow. IDmeta delivers Perforce Delphix across APAC — virtualising terabyte databases into megabytes and masking sensitive data once, at the source.</p>
-    <div class="dx-hero-ctas">
-      <a href="/contact" class="btn-primary-lg">Book a proof of value <span>→</span></a>
-      <a href="#dx-how" class="btn-outline-lg">See how it works</a>
+    <div class="hero-grid">
+      <div>
+        <div class="dx-lockup">
+          <img src="/brand_assets/IDmeta - Primary Logo Reverse.svg" alt="IDmeta">
+          <span class="x">×</span>
+          <div class="dx-wordmark"><small>Perforce</small><strong>Delphix</strong></div>
+        </div>
+        <h1>The <span class="nb">non-production</span> estate is <em>the risk nobody's managing.</em></h1>
+        <p class="hero-sub">Your test, dev and QA environments are, at the same time, your largest concentration of customer data, your largest storage line outside production, and the reason releases are slow. IDmeta delivers Perforce Delphix across APAC&nbsp;— virtualising terabyte databases into megabytes and masking sensitive data once, at the source.</p>
+        <div class="hero-ctas">
+          <a href="/contact" class="btn-primary-lg">Book a proof of value <span aria-hidden="true">→</span></a>
+          <a href="#dx-how" class="btn-outline-lg">See how it works</a>
+        </div>
+      </div>
+      <div class="dx-console">
+        <div class="dx-console-head"><h2>One golden copy, six independent environments</h2><span class="dash-badge">Self-service</span></div>
+        <div class="dx-ops" role="group" aria-label="Act on the selected environment. Times are averages per operation.">
+          <button type="button" class="dx-op" data-op="provision">Provision <b class="dx-mono">2m 55s</b></button>
+          <button type="button" class="dx-op" data-op="refresh">Refresh <b class="dx-mono">3m 25s</b></button>
+          <button type="button" class="dx-op" data-op="rollback">Rollback <b class="dx-mono">2m 47s</b></button>
+        </div>
+        <p class="dx-op-note" aria-live="polite"><strong>Try it:</strong> choose an environment to run a bad script on it.</p>
+        <div class="dx-map">
+          <div class="dx-gold"><span class="dx-grid"></span><strong>Golden copy</strong><span class="dx-mono">8.43 TB source</span></div>
+          <svg class="dx-wires" viewBox="0 0 100 275" preserveAspectRatio="none" aria-hidden="true"><path d="M0,137.5 C60,137.5 40,20 100,20"/><path d="M0,137.5 C60,137.5 40,67 100,67"/><path d="M0,137.5 C60,137.5 40,114 100,114"/><path d="M0,137.5 C60,137.5 40,161 100,161"/><path d="M0,137.5 C60,137.5 40,208 100,208"/><path d="M0,137.5 C60,137.5 40,255 100,255"/></svg>
+          <ul class="dx-envs dx-mono"><li><button type="button" class="dx-env" aria-label="Run a bad script on DEV. Status: created"><b>DEV</b><span class="dx-strip"></span><span class="st">Created</span></button></li><li><button type="button" class="dx-env" aria-label="Run a bad script on QA. Status: created"><b>QA</b><span class="dx-strip"></span><span class="st">Created</span></button></li><li><button type="button" class="dx-env" aria-label="Run a bad script on UAT. Status: created"><b>UAT</b><span class="dx-strip"></span><span class="st">Created</span></button></li><li><button type="button" class="dx-env" aria-label="Run a bad script on PERF. Status: created"><b>PERF</b><span class="dx-strip"></span><span class="st">Created</span></button></li><li><button type="button" class="dx-env" aria-label="Run a bad script on TRAIN. Status: created"><b>TRAIN</b><span class="dx-strip"></span><span class="st">Created</span></button></li><li><button type="button" class="dx-env" aria-label="Run a bad script on CI. Status: created"><b>CI</b><span class="dx-strip"></span><span class="st">Created</span></button></li></ul>
+        </div>
+        <div class="dx-time">
+          <label for="dx-range"><b class="dx-mono">QA</b> timeline</label><output class="dx-mono" for="dx-range">09:02</output>
+          <div class="dx-scrub"><span class="dx-ticks" aria-hidden="true"></span><input type="range" id="dx-range" min="0" max="158" value="0" disabled></div>
+        </div>
+        <p class="dx-console-foot dx-mono">8.43 TB source → 17.86 GB total across 17 VDBs<span>Illustration. Times are averages.</span></p>
+      </div>
     </div>
   </div>
 </section>
 
-<!-- ══ PROOF STRIP ══════════════════════════════════════════ -->
-<section class="dx-proof">
+<section class="proof-bar">
   <div class="container">
     <div class="proof-bar-inner">
-      <div class="proof-item"><span class="proof-val" data-dx-count data-suffix="×" data-target="482">482×</span><span class="proof-lbl">Storage efficiency, virtual vs. physical</span></div>
+      <div class="proof-item"><span class="proof-val">482×</span><span class="proof-lbl">Storage efficiency, virtual vs. physical</span></div>
       <div class="proof-sep"></div>
       <div class="proof-item"><span class="proof-val">2m 55s</span><span class="proof-lbl">Average time to provision an environment</span></div>
       <div class="proof-sep"></div>
       <div class="proof-item"><span class="proof-val">3m 25s</span><span class="proof-lbl">Average refresh to current production</span></div>
       <div class="proof-sep"></div>
-      <div class="proof-item"><span class="proof-val" data-dx-count data-suffix="%" data-target="98">98%</span><span class="proof-lbl">Reduction in masking cycle time</span></div>
+      <div class="proof-item"><span class="proof-val">98%</span><span class="proof-lbl">Reduction in masking cycle time</span></div>
       <div class="proof-sep"></div>
-      <div class="proof-item"><span class="proof-val" data-dx-count data-suffix="%" data-target="408">408%</span><span class="proof-lbl">Three-year ROI, Forrester TEI study</span></div>
+      <div class="proof-item"><span class="proof-val">408%</span><span class="proof-lbl">Three-year ROI, Forrester TEI study</span></div>
     </div>
   </div>
 </section>
 
-<!-- ══ THESIS ═══════════════════════════════════════════════ -->
-<section class="dx-sec dark dx-thesis" id="thesis">
-  <div class="container">
-    <div class="dx-thesis-grid">
-      <div>
-        <span class="section-label">The thesis</span>
-        <h2 class="section-title">Three problems, one cause</h2>
-        <p>A bank runs two or three production environments — and somewhere north of a hundred non-production ones: development, QA, UAT, performance, staging, training, regression, cloud testing, analytics sandboxes, disaster recovery rehearsal. A telco, with larger datasets, often runs more.</p>
-        <p>Almost every one is a full physical copy of production. Real customer names, account numbers, national identifiers and balances — sitting outside production's controls, reached by testers and contractors, and refreshed rarely enough to also be out of date.</p>
-        <p>The same set of copies is simultaneously the largest concentration of personal data in the organisation, the largest storage line item outside production, and the single biggest constraint on release velocity. Three problems that usually sit with three different executives, and one shared cause.</p>
-
-        <div class="dx-quote">
-          <p>The bad actor leveraged their knowledge of technical systems, along with specialised tools and capabilities, to gain access to our testing environments.</p>
-          <cite>Mike Sievert, CEO, T-Mobile — on a major breach disclosure</cite>
+<section class="dx-band dx-band--navy" id="thesis">
+  <div class="container dx-thesis">
+    <div>
+    <span class="section-label">The thesis</span>
+    <h2 class="section-title">Three problems, one cause</h2>
+      <p>A bank runs two or three production environments&nbsp;— and somewhere north of a hundred <span class="nb">non-production</span> ones: development, QA, UAT, performance, staging, training, regression, cloud testing, analytics sandboxes, disaster recovery rehearsal. A telco, with larger datasets, often runs more.</p>
+      <p>Almost every one is a full physical copy of production. Real customer names, account numbers, national identifiers and balances&nbsp;— sitting outside production's controls, reached by testers and contractors, and refreshed rarely enough to also be out of date.</p>
+      <p>The same set of copies is simultaneously the largest concentration of personal data in the organisation, the largest storage line item outside production, and the single biggest constraint on release velocity. Three problems that usually sit with three different executives, and one shared cause.</p>
+    </div>
+    <div>
+      <div class="dx-panel dx-cause">
+        <div class="dx-cause-map">
+          <ul><li style="--c:#00B2FA"><svg class="dx-i" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 7.6-1.7"/></svg><div><strong>Security</strong><small>unmasked PII</small></div></li><li style="--c:#00B2FA"><svg class="dx-i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M15 9.2A3.2 3.2 0 0 0 12 7.5c-1.8 0-3 .9-3 2.2 0 3 6 1.6 6 4.6 0 1.3-1.300 2.2-3 2.2a3.200 3.200 0 0 1-3-1.700M12 5.800v12.400"/></svg><div><strong>Cost</strong><small>storage sprawl</small></div></li><li style="--c:#00B2FA"><svg class="dx-i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><div><strong>Velocity</strong><small>slow releases</small></div></li></ul>
+          <svg class="dx-wires" viewBox="0 0 100 228" preserveAspectRatio="none" aria-hidden="true"><path d="M0,34 C60,34 40,114.0 100,114.0"/><path d="M0,114 C60,114 40,114.0 100,114.0"/><path d="M0,194 C60,194 40,114.0 100,114.0"/></svg>
+          <div class="dx-copies">Physical copies</div>
         </div>
+        <p class="dx-cause-cap">Delphix removes the physical copy.</p>
       </div>
-
-      <div class="dx-panel dx-converge" id="converge-diagram" data-dx-reveal>
-        <svg viewBox="0 0 620 320" role="img" aria-label="Diagram showing security, cost and velocity problems converging on one cause: physical copies">
-          <path class="dx-cv-path" d="M94,58 C300,58 340,160 552,160" stroke="var(--red)"/>
-          <path class="dx-cv-path" d="M94,160 C280,160 360,160 552,160" stroke="var(--amber)"/>
-          <path class="dx-cv-path" d="M94,262 C300,262 340,160 552,160" stroke="var(--sky)"/>
-
-          <g class="dx-cv-node n1">
-            <circle cx="66" cy="58" r="28" fill="rgba(239,68,68,.14)" stroke="var(--red)" stroke-width="1.5"/>
-            <text x="66" y="63" text-anchor="middle" class="dx-cv-label">Security</text>
-            <text x="66" y="102" text-anchor="middle" class="dx-cv-sub">unmasked PII</text>
-          </g>
-          <g class="dx-cv-node n2">
-            <circle cx="66" cy="160" r="28" fill="rgba(245,158,11,.14)" stroke="var(--amber)" stroke-width="1.5"/>
-            <text x="66" y="165" text-anchor="middle" class="dx-cv-label">Cost</text>
-            <text x="66" y="204" text-anchor="middle" class="dx-cv-sub">storage sprawl</text>
-          </g>
-          <g class="dx-cv-node n3">
-            <circle cx="66" cy="262" r="28" fill="rgba(0,178,250,.14)" stroke="var(--sky)" stroke-width="1.5"/>
-            <text x="66" y="267" text-anchor="middle" class="dx-cv-label">Velocity</text>
-            <text x="66" y="306" text-anchor="middle" class="dx-cv-sub">slow releases</text>
-          </g>
-
-          <g class="dx-cv-node dest">
-            <circle cx="562" cy="160" r="46" fill="rgba(255,255,255,.05)" stroke="#fff" stroke-width="1.5"/>
-            <text x="562" y="156" text-anchor="middle" class="dx-cv-dest-label">Physical</text>
-            <text x="562" y="172" text-anchor="middle" class="dx-cv-dest-label">copies</text>
-          </g>
-        </svg>
-        <p class="dx-converge-caption">Delphix removes the physical copy.</p>
-      </div>
+      <blockquote class="dx-quote">
+        <p>The bad actor leveraged their knowledge of technical systems, along with specialised tools and capabilities, to gain access to our testing environments.</p>
+        <cite>Mike Sievert, CEO, T-Mobile&nbsp;— on a major breach disclosure</cite>
+      </blockquote>
     </div>
   </div>
 </section>
 
-<!-- ══ HOW VIRTUALISATION WORKS ═══════════════════════════════ -->
-<section class="dx-sec white" id="dx-how">
+<section class="dx-band" id="dx-how">
   <div class="container">
     <span class="section-label">How it works · Virtualisation</span>
     <h2 class="section-title">Copy once. Provision instantly, forever.</h2>
     <p class="section-sub">Delphix separates the data a database reads from the storage that database owns. Everything else follows from that.</p>
-
-    <div class="dx-stages">
-      <div class="dx-stage"><span class="dx-stage-n">01</span><h3>Ingest once</h3><p>Delphix takes a single copy of the source using the database's own native backup path — Oracle RMAN, SQL Server backup, VSS. No agent in the transaction path, no schema change, no write to source.</p></div>
-      <div class="dx-stage"><span class="dx-stage-n">02</span><h3>Stay in sync</h3><p>From then on it pulls only changed blocks, continuously. The golden copy tracks production in near real time, and block history is retained rather than overwritten.</p></div>
-      <div class="dx-stage"><span class="dx-stage-n">03</span><h3>Provision without copying</h3><p>Delphix presents a filesystem to the target server over NFS or iSCSI whose blocks point back to the golden copy. The database mounts it and starts as an ordinary, writeable database.</p></div>
-      <div class="dx-stage"><span class="dx-stage-n">04</span><h3>Copy-on-write</h3><p>When a virtual database writes, the shared block is untouched — a new block is allocated, visible only to that environment. Ten environments diverge independently while sharing almost everything.</p></div>
-      <div class="dx-stage"><span class="dx-stage-n">05</span><h3>Rewind and refresh</h3><p>Because block history is retained, any environment can be reset to current production, rewound to a point in time, or bookmarked and branched — in roughly the time it took to create.</p></div>
-      <div class="dx-stage"><span class="dx-stage-n">06</span><h3>Self-service</h3><p>Exposed through a portal and an API — engineers provision, refresh and rewind their own environments without a ticket, and CI/CD pipelines do the same on every build.</p></div>
-    </div>
-
-    <div class="dx-panel dx-fanout" id="fanout-diagram" data-dx-reveal>
-      <div class="dx-fanout-head">
-        <h3>One golden copy, six independent environments</h3>
-        <span>8.43 TB source → 17.86 GB total across 17 VDBs</span>
+    <div class="dx-explore" data-dx-tabs>
+      <div class="dx-rail dx-tablist" aria-label="How virtualisation works" hidden>
+        <button type="button" class="dx-tab" id="dx-t01" data-pane="dx-p01"><b class="dx-mono">01</b>Ingest once</button>
+        <button type="button" class="dx-tab" id="dx-t02" data-pane="dx-p02"><b class="dx-mono">02</b>Stay in sync</button>
+        <button type="button" class="dx-tab" id="dx-t03" data-pane="dx-p03"><b class="dx-mono">03</b>Provision without copying</button>
+        <button type="button" class="dx-tab" id="dx-t04" data-pane="dx-p04"><b class="dx-mono">04</b>Copy-on-write</button>
+        <button type="button" class="dx-tab" id="dx-t05" data-pane="dx-p05"><b class="dx-mono">05</b>Rewind and refresh</button>
+        <button type="button" class="dx-tab" id="dx-t06" data-pane="dx-p06"><b class="dx-mono">06</b>Self-service</button>
       </div>
-      <svg viewBox="0 0 760 320" role="img" aria-label="Diagram showing one golden copy branching into six virtual databases: DEV, QA, UAT, PERF, TRAIN and CI">
-        <path class="dx-fo-path" d="M186,160 C 320,160 320,24 512,24"/>
-        <path class="dx-fo-path" d="M186,160 C 320,160 320,76 512,76"/>
-        <path class="dx-fo-path" d="M186,160 C 320,160 320,128 512,128"/>
-        <path class="dx-fo-path" d="M186,160 C 320,160 320,192 512,192"/>
-        <path class="dx-fo-path" d="M186,160 C 320,160 320,244 512,244"/>
-        <path class="dx-fo-path" d="M186,160 C 320,160 320,296 512,296"/>
-
-        <g class="dx-fo-node">
-          <rect x="26" y="120" width="160" height="80" rx="12" fill="rgba(0,178,250,.1)" stroke="var(--sky)" stroke-width="1.5"/>
-          <text x="106" y="156" text-anchor="middle" class="dx-fo-src">Golden copy</text>
-          <text x="106" y="174" text-anchor="middle" class="dx-fo-src-sub">8.43 TB source</text>
-        </g>
-
-        <g class="dx-fo-node"><circle cx="536" cy="24" r="24" fill="rgba(0,212,170,.12)" stroke="var(--mint)" stroke-width="1.5"/><text x="536" y="20" text-anchor="middle" class="dx-fo-vdb-label">DEV</text><text x="536" y="32" text-anchor="middle" class="dx-fo-vdb-sub">≈2 MB</text></g>
-        <g class="dx-fo-node"><circle cx="536" cy="76" r="24" fill="rgba(0,212,170,.12)" stroke="var(--mint)" stroke-width="1.5"/><text x="536" y="72" text-anchor="middle" class="dx-fo-vdb-label">QA</text><text x="536" y="84" text-anchor="middle" class="dx-fo-vdb-sub">≈2 MB</text></g>
-        <g class="dx-fo-node"><circle cx="536" cy="128" r="24" fill="rgba(0,212,170,.12)" stroke="var(--mint)" stroke-width="1.5"/><text x="536" y="124" text-anchor="middle" class="dx-fo-vdb-label">UAT</text><text x="536" y="136" text-anchor="middle" class="dx-fo-vdb-sub">≈2 MB</text></g>
-        <g class="dx-fo-node"><circle cx="536" cy="192" r="24" fill="rgba(0,212,170,.12)" stroke="var(--mint)" stroke-width="1.5"/><text x="536" y="188" text-anchor="middle" class="dx-fo-vdb-label">PERF</text><text x="536" y="200" text-anchor="middle" class="dx-fo-vdb-sub">≈2 MB</text></g>
-        <g class="dx-fo-node"><circle cx="536" cy="244" r="24" fill="rgba(0,212,170,.12)" stroke="var(--mint)" stroke-width="1.5"/><text x="536" y="240" text-anchor="middle" class="dx-fo-vdb-label">TRAIN</text><text x="536" y="252" text-anchor="middle" class="dx-fo-vdb-sub">≈2 MB</text></g>
-        <g class="dx-fo-node"><circle cx="536" cy="296" r="24" fill="rgba(0,212,170,.12)" stroke="var(--mint)" stroke-width="1.5"/><text x="536" y="292" text-anchor="middle" class="dx-fo-vdb-label">CI</text><text x="536" y="304" text-anchor="middle" class="dx-fo-vdb-sub">≈2 MB</text></g>
-      </svg>
+      <div class="dx-panel dx-stage">
+        <div class="dx-pane" id="dx-p01">
+          <div class="dx-vis" aria-hidden="true"><div class="dx-col"><span class="dx-chip">Oracle RMAN</span><span class="dx-chip">SQL Server backup</span><span class="dx-chip">VSS</span></div><svg class="dx-arrow" viewBox="0 0 34 20" aria-hidden="true"><path d="M2 10h29M25 4l6 6-6 6"/></svg><div class="dx-gold"><svg class="dx-i" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="5.5" rx="7" ry="2.5"/><path d="M5 5.5V12c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5V5.5M5 12v6.5C5 19.9 8.1 21 12 21s7-1.1 7-2.5V12"/></svg><strong>Golden copy</strong></div></div>
+          <div class="dx-info"><h3>Ingest once</h3><p>Delphix takes a single copy of the source using the database's own native backup path&nbsp;— Oracle RMAN, SQL Server backup, VSS. No agent in the transaction path, no schema change, no write to source.</p></div>
+        </div>
+        <div class="dx-pane" id="dx-p02">
+          <div class="dx-vis" aria-hidden="true"><div class="dx-blocks"><i></i><i></i><i></i><i></i><i></i><i class="n"></i><i></i><i></i><i></i><i></i><i></i><i class="n"></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="n"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="n"></i><i class="n"></i><i></i><i></i><i></i><i></i></div><svg class="dx-arrow" viewBox="0 0 34 20" aria-hidden="true"><path d="M2 10h29M25 4l6 6-6 6"/></svg><div class="dx-gold"><svg class="dx-i" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="5.5" rx="7" ry="2.5"/><path d="M5 5.5V12c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5V5.5M5 12v6.5C5 19.9 8.1 21 12 21s7-1.1 7-2.5V12"/></svg><strong>Golden copy</strong></div></div>
+          <div class="dx-info"><h3>Stay in sync</h3><p>From then on it pulls only changed blocks, continuously. The golden copy tracks production in near real time, and block history is retained rather than overwritten.</p></div>
+        </div>
+        <div class="dx-pane" id="dx-p03">
+          <div class="dx-vis" aria-hidden="true"><div class="dx-gold"><svg class="dx-i" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="5.5" rx="7" ry="2.5"/><path d="M5 5.5V12c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5V5.5M5 12v6.5C5 19.9 8.1 21 12 21s7-1.1 7-2.5V12"/></svg><strong>Golden copy</strong></div><svg class="dx-arrow" viewBox="0 0 34 20" aria-hidden="true"><path d="M2 10h29M25 4l6 6-6 6"/></svg><div class="dx-col"><span class="dx-chip dx-chip--sky">NFS</span><span class="dx-chip dx-chip--sky">iSCSI</span></div><svg class="dx-arrow" viewBox="0 0 34 20" aria-hidden="true"><path d="M2 10h29M25 4l6 6-6 6"/></svg><div class="dx-col"><span class="dx-chip dx-chip--mint">DEV</span><span class="dx-chip dx-chip--mint">QA</span><span class="dx-chip dx-chip--mint">UAT</span></div></div>
+          <div class="dx-info"><h3>Provision without copying</h3><p>Delphix presents a filesystem to the target server over NFS or iSCSI whose blocks point back to the golden copy. The database mounts it and starts as an ordinary, writeable database.</p></div>
+        </div>
+        <div class="dx-pane" id="dx-p04">
+          <div class="dx-vis" aria-hidden="true"><div class="dx-col"><div class="dx-blk-row dx-mono"><span>Golden</span><div class="dx-blocks"><i class="s"></i><i class="s"></i><i class="s"></i><i class="s"></i><i class="s"></i><i class="s"></i><i class="s"></i><i class="s"></i></div></div><div class="dx-blk-row dx-mono"><span>DEV</span><div class="dx-blocks"><i class="s"></i><i class="s"></i><i class="n"></i><i class="s"></i><i class="s"></i><i class="s"></i><i class="s"></i><i class="s"></i></div></div><div class="dx-blk-row dx-mono"><span>QA</span><div class="dx-blocks"><i class="s"></i><i class="s"></i><i class="s"></i><i class="s"></i><i class="s"></i><i class="n"></i><i class="n"></i><i class="s"></i></div></div><div class="dx-blk-row dx-mono"><span>UAT</span><div class="dx-blocks"><i class="n"></i><i class="s"></i><i class="s"></i><i class="s"></i><i class="s"></i><i class="s"></i><i class="s"></i><i class="s"></i></div></div></div></div>
+          <div class="dx-info"><h3>Copy-on-write</h3><p>When a virtual database writes, the shared block is untouched&nbsp;— a new block is allocated, visible only to that environment. Ten environments diverge independently while sharing almost everything.</p></div>
+        </div>
+        <div class="dx-pane" id="dx-p05">
+          <div class="dx-vis" aria-hidden="true"><div class="dx-line"><span style="left:12%">Point in time</span><span class="on" style="left:50%">Bookmark</span><span style="left:88%">Current</span></div></div>
+          <div class="dx-info"><h3>Rewind and refresh</h3><p>Because block history is retained, any environment can be reset to current production, rewound to a point in time, or bookmarked and branched&nbsp;— in roughly the time it took to create.</p></div>
+        </div>
+        <div class="dx-pane" id="dx-p06">
+          <div class="dx-vis" aria-hidden="true"><div class="dx-col"><span class="dx-chip dx-chip--sky">Portal</span><span class="dx-chip dx-chip--sky">API</span><span class="dx-chip dx-chip--sky">CI/CD</span></div><svg class="dx-arrow" viewBox="0 0 34 20" aria-hidden="true"><path d="M2 10h29M25 4l6 6-6 6"/></svg><div class="dx-col"><span class="dx-chip dx-chip--mint">Provision</span><span class="dx-chip dx-chip--mint">Refresh</span><span class="dx-chip dx-chip--mint">Rewind</span></div></div>
+          <div class="dx-info"><h3>Self-service</h3><p>Exposed through a portal and an API&nbsp;— engineers provision, refresh and rewind their own environments without a ticket, and CI/CD pipelines do the same on every build.</p></div>
+        </div>
+      </div>
     </div>
   </div>
 </section>
 
-<!-- ══ METRICS ══════════════════════════════════════════════ -->
-<section class="dx-sec off" id="metrics">
+<section class="dx-band dx-band--off" id="metrics">
   <div class="container">
     <span class="section-label">The numbers</span>
     <h2 class="section-title">Measured on a production customer engine, not projected</h2>
     <p class="section-sub">Figures below are drawn from a live Delphix engine report.</p>
-
-    <div class="dx-metrics-grid">
-      <div class="dx-mcard" data-dx-reveal>
-        <h3>STORAGE — 17 VIRTUAL DATABASES vs. UNVIRTUALISED SOURCE</h3>
-        <div class="dx-ratio-row">
-          <div class="dx-ratio-top"><span class="dx-ratio-lbl">Unvirtualised source</span><span class="dx-ratio-val">8.43 TB</span></div>
-          <div class="dx-bar-track"><div class="dx-bar-fill src" style="width:100%"></div></div>
-        </div>
-        <div class="dx-ratio-row">
-          <div class="dx-ratio-top"><span class="dx-ratio-lbl">17 virtual databases</span><span class="dx-ratio-val">17.86 GB</span></div>
-          <div class="dx-bar-track"><div class="dx-bar-fill vdb" style="width:0.2%"></div></div>
-        </div>
-        <div class="dx-ratio-badge">482× <small>storage reduction</small></div>
+    <div class="dx-two">
+      <div class="dx-card">
+        <h3>Storage&nbsp;— 17 virtual databases vs. unvirtualised source</h3>
+        <div class="dx-meas"><div><span>Unvirtualised source</span><b class="dx-mono">8.43 TB</b></div><div class="dx-track"><i style="width:100%"></i></div></div>
+        <div class="dx-meas"><div><span>17 virtual databases</span><b class="dx-mono">17.86 GB</b></div><div class="dx-track"><i class="v" style="width:.2%"></i></div></div>
+        <p class="dx-big"><b>482×</b> storage reduction</p>
       </div>
-
-      <div class="dx-mcard" data-dx-reveal>
-        <h3>TIME — BEFORE (TICKET &amp; RESTORE) vs. AFTER (SELF-SERVICE)</h3>
-        <div class="dx-times">
-          <div class="dx-time-col">
-            <div class="dx-time-bars"><div class="dx-time-bar before"></div><div class="dx-time-bar after"></div></div>
-            <span class="dx-time-val">2m 55s</span>
-            <span class="dx-time-lbl">Provision<br>120 provisions</span>
-          </div>
-          <div class="dx-time-col">
-            <div class="dx-time-bars"><div class="dx-time-bar before"></div><div class="dx-time-bar after"></div></div>
-            <span class="dx-time-val">3m 25s</span>
-            <span class="dx-time-lbl">Refresh<br>365 refreshes</span>
-          </div>
-          <div class="dx-time-col">
-            <div class="dx-time-bars"><div class="dx-time-bar before"></div><div class="dx-time-bar after"></div></div>
-            <span class="dx-time-val">2m 47s</span>
-            <span class="dx-time-lbl">Rollback<br>to a prior point in time</span>
-          </div>
-        </div>
+      <div class="dx-card">
+        <h3>Time&nbsp;— before (ticket &amp; restore) vs. after (self-service)</h3>
+        <div class="dx-times"><div><b class="dx-mono">2m 55s</b><span><strong>Provision</strong><small>120 provisions</small></span></div><div><b class="dx-mono">3m 25s</b><span><strong>Refresh</strong><small>365 refreshes</small></span></div><div><b class="dx-mono">2m 47s</b><span><strong>Rollback</strong><small>to a prior point in time</small></span></div></div>
       </div>
     </div>
-
-    <p class="dx-metrics-note">The storage ratio is the number that appears in a business case. The three minutes is the number that changes how an organisation works. Once an environment costs three minutes and effectively no storage, teams stop rationing them — testers stop sharing a single contended environment, engineers stop preserving a "known good" database for months, and a failed test run gets a fresh environment instead of a cleanup script.</p>
+    <div class="dx-note"><p class="lead">The storage ratio is the number that appears in a business case. The three minutes is the number that changes how an organisation works.</p><p>Once an environment costs three minutes and effectively no storage, teams stop rationing them&nbsp;— testers stop sharing a single contended environment, engineers stop preserving a “known good” database for months, and a failed test run gets a fresh environment instead of a cleanup script.</p></div>
   </div>
 </section>
 
-<!-- ══ MASKING ══════════════════════════════════════════════ -->
-<section class="dx-sec white" id="masking">
+<section class="dx-band" id="masking">
   <div class="container">
     <span class="section-label">How it works · Masking</span>
-    <h2 class="section-title">Two problems — and the second is where most in-house efforts come undone</h2>
+    <h2 class="section-title">Two problems&nbsp;— and the second is where most in-house efforts come undone</h2>
     <p class="section-sub">In an organisation with thousands of tables accumulated over decades, nobody holds a complete map of where personal data lives. Automated discovery finds it by name and by content pattern. Masking it consistently is the harder half.</p>
-
-    <div class="dx-req-grid">
-      <div class="tsec-card" style="--tc:var(--mint)"><div class="tsec-top"><span class="tsec-name">Irreversible</span></div><p class="tsec-detail">Not encryption — there is no key, so there is nothing to steal and no route back to the original value. A masked estate cannot be un-masked by anyone who obtains it.</p></div>
-      <div class="tsec-card" style="--tc:var(--sky)"><div class="tsec-top"><span class="tsec-name">Deterministic</span></div><p class="tsec-detail">The same input always produces the same output — otherwise one customer becomes three different people across three tables.</p></div>
-      <div class="tsec-card" style="--tc:var(--violet)"><div class="tsec-top"><span class="tsec-name">Referentially consistent</span></div><p class="tsec-detail">A surname in a DB2 transaction table and the same surname in a PostgreSQL refund table must mask to the <em>same</em> substitute value, so joins still return the same rows.</p></div>
-      <div class="tsec-card" style="--tc:var(--amber)"><div class="tsec-top"><span class="tsec-name">Format-preserving</span></div><p class="tsec-detail">A masked identifier must still pass validation; a masked date must still be a date, and still fall in a plausible sequence — or the application misbehaves for unrelated reasons.</p></div>
-    </div>
-
-    <div class="dx-panel dx-refint" id="refint-diagram" data-dx-reveal>
-      <div class="dx-refint-row">
-        <div class="dx-refint-tbl">
-          <div class="eng">DB2 · transactions</div>
-          <div class="row"><span class="k">surname</span><span class="v">Santos</span></div>
-          <div class="row"><span class="k">masked</span><span class="v masked">Delacruz</span></div>
-        </div>
-        <div class="dx-refint-link"><div class="line"></div><span class="key">synchronised key</span><div class="line"></div></div>
-        <div class="dx-refint-tbl">
-          <div class="eng">PostgreSQL · refunds</div>
-          <div class="row"><span class="k">surname</span><span class="v">Santos</span></div>
-          <div class="row"><span class="k">masked</span><span class="v masked">Delacruz</span></div>
-        </div>
+    <div class="dx-mask">
+      <dl class="dx-rules"><div><dt>Irreversible</dt><dd>Not encryption&nbsp;— there is no key, so there is nothing to steal and no route back to the original value. A masked estate cannot be <span class="nb">un-masked</span> by anyone who obtains it.</dd></div><div><dt>Deterministic</dt><dd>The same input always produces the same output&nbsp;— otherwise one customer becomes three different people across three tables.</dd></div><div><dt>Referentially consistent</dt><dd>A surname in a DB2 transaction table and the same surname in a PostgreSQL refund table must mask to the <em>same</em> substitute value, so joins still return the same rows.</dd></div><div><dt>Format-preserving</dt><dd>A masked identifier must still pass validation; a masked date must still be a date, and still fall in a plausible sequence&nbsp;— or the application misbehaves for unrelated reasons.</dd></div></dl>
+      <div class="dx-panel dx-join">
+        <div class="dx-tbl dx-mono"><h3>DB2 · transactions</h3><p>surname <b>Santos</b></p><p>masked <b class="m">Delacruz</b></p></div>
+        <span class="dx-key dx-mono">synchronised key</span>
+        <div class="dx-tbl dx-mono"><h3>PostgreSQL · refunds</h3><p>surname <b>Santos</b></p><p>masked <b class="m">Delacruz</b></p></div>
       </div>
     </div>
-
-    <div class="dx-warn">
-      <h4>Why masking programmes tend to fail</h4>
-      <p>Rarely because a field cannot be scrambled. Usually because the scrambling breaks referential integrity — joins return nothing, and a large part of the test suite fails for reasons unconnected to the release. Testers conclude the environment is unusable, and before long an exception is granted for an unmasked copy. The control is not defeated so much as routed around.</p>
-      <p><strong>A useful diagnostic:</strong> ask whether non-production is masked, then ask how many exceptions to that policy are currently open.</p>
-    </div>
-
-    <div class="dx-panel dx-maskonce" id="maskonce-diagram" data-dx-reveal>
-      <div class="dx-mo-grid">
-        <div class="dx-mo-diagram">
-          <svg viewBox="0 0 420 220" role="img" aria-label="One masking pass at the golden copy distributed to every downstream environment">
-            <path class="dx-fo-path" d="M120,110 C 200,110 200,30 320,30"/>
-            <path class="dx-fo-path" d="M120,110 C 200,110 200,70 320,70"/>
-            <path class="dx-fo-path" d="M120,110 C 200,110 200,110 320,110"/>
-            <path class="dx-fo-path" d="M120,110 C 200,110 200,150 320,150"/>
-            <path class="dx-fo-path" d="M120,110 C 200,110 200,190 320,190"/>
-            <g class="dx-fo-node"><rect x="20" y="76" width="100" height="68" rx="10" fill="rgba(0,212,170,.12)" stroke="var(--mint)" stroke-width="1.5"/><text x="70" y="106" text-anchor="middle" class="dx-fo-src">Masked</text><text x="70" y="122" text-anchor="middle" class="dx-fo-src" style="font-size:11px">golden copy</text></g>
-            <g class="dx-fo-node"><circle cx="342" cy="30" r="18" fill="rgba(0,178,250,.1)" stroke="var(--sky)" stroke-width="1.3"/></g>
-            <g class="dx-fo-node"><circle cx="342" cy="70" r="18" fill="rgba(0,178,250,.1)" stroke="var(--sky)" stroke-width="1.3"/></g>
-            <g class="dx-fo-node"><circle cx="342" cy="110" r="18" fill="rgba(0,178,250,.1)" stroke="var(--sky)" stroke-width="1.3"/></g>
-            <g class="dx-fo-node"><circle cx="342" cy="150" r="18" fill="rgba(0,178,250,.1)" stroke="var(--sky)" stroke-width="1.3"/></g>
-            <g class="dx-fo-node"><circle cx="342" cy="190" r="18" fill="rgba(0,178,250,.1)" stroke="var(--sky)" stroke-width="1.3"/></g>
-          </svg>
+    <div class="dx-why">
+      <div class="dx-warn"><h3>Why masking programmes tend to fail</h3><p>Rarely because a field cannot be scrambled. Usually because the scrambling breaks referential integrity&nbsp;— joins return nothing, and a large part of the test suite fails for reasons unconnected to the release. Testers conclude the environment is unusable, and before long an exception is granted for an unmasked copy. The control is not defeated so much as routed around.</p><p><strong>A useful diagnostic:</strong> ask whether <span class="nb">non-production</span> is masked, then ask how many exceptions to that policy are currently open.</p></div>
+      <div class="dx-panel dx-once">
+        <div class="dx-once-map" role="img" aria-label="One masking pass at the golden copy distributed to every downstream environment">
+          <div class="dx-gold"><svg class="dx-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4.500 6v6c0 4.500 3.200 7.800 7.500 9 4.300-1.200 7.500-4.500 7.500-9V6z"/><path d="m9 12 2 2 4-4"/></svg><strong>Masked golden copy</strong></div>
+          <svg class="dx-wires" viewBox="0 0 100 108" preserveAspectRatio="none" aria-hidden="true"><path d="M0,54 C60,54 40,10.8 100,10.8"/><path d="M0,54 C60,54 40,32.4 100,32.4"/><path d="M0,54 C60,54 40,54 100,54"/><path d="M0,54 C60,54 40,75.6 100,75.6"/><path d="M0,54 C60,54 40,97.2 100,97.2"/></svg>
+          <ul class="dx-mono"><li>DEV</li><li>QA</li><li>UAT</li><li>PERF</li><li>CI</li></ul>
         </div>
-        <div class="dx-mo-figs">
-          <div class="dx-mo-fig">
-            <div class="lbl">Masking cycle · global telco</div>
-            <div class="dx-mo-cyc"><span class="from">30 days</span><span class="to">12 hours</span></div>
-            <span class="dx-mo-pct">98% reduction</span>
-          </div>
-          <div class="dx-mo-fig">
-            <div class="lbl">Hyperscale Compliance</div>
-            <div class="dx-mo-rate">20M+ <span>rows / minute, in parallel</span></div>
-          </div>
+        <div class="dx-figs">
+          <div><h3>Masking cycle · global telco</h3><p class="v dx-mono"><s>30 days</s> 12 hours</p><p>98% reduction</p></div>
+          <div><h3>Hyperscale Compliance</h3><p class="v dx-mono">20M+</p><p>rows / minute, in parallel</p></div>
         </div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ══ BEFORE / AFTER ══════════════════════════════════════════ -->
-<section class="dx-sec dark" id="walkthrough">
+<section class="dx-band dx-band--navy" id="walkthrough">
   <div class="container">
     <span class="section-label">The same request</span>
-    <h2 class="section-title" style="color:#fff">Before and after, for one engineer's ticket</h2>
-
-    <div class="dx-timeline-wrap" data-dx-reveal>
-      <div class="dx-tl-col before">
-        <div class="dx-tl-head">Before</div>
-        <div class="dx-tl-step" style="--d:0s"><span class="dx-tl-when">Monday</span><p>An engineer needs a current copy of a core system database to reproduce a defect that only appears at production data volumes. A ticket is raised. It queues behind the database team's change window.</p></div>
-        <div class="dx-tl-step" style="--d:.08s"><span class="dx-tl-when">Thursday</span><p>Several terabytes of tier-one storage are provisioned and justified. The restore runs overnight. Because the copy is unmasked, either an exception is granted, or a masking job runs, takes most of a day, and breaks several foreign key relationships.</p></div>
-        <div class="dx-tl-step" style="--d:.16s"><span class="dx-tl-when">The following Tuesday</span><p>The environment is delivered. It is a week old, consumed several terabytes, holds millions of real customer records, and will not be refreshed for months. Two other teams are quietly sharing it.</p></div>
-      </div>
-      <div class="dx-tl-col after">
-        <div class="dx-tl-head">After</div>
-        <div class="dx-tl-step" style="--d:.24s"><span class="dx-tl-when">Tuesday, 09:02</span><p>The engineer provisions a virtual database from that morning's masked golden copy through the self-service portal. Under three minutes, a few megabytes. Referential integrity is intact, so the application behaves as it does in production.</p></div>
-        <div class="dx-tl-step" style="--d:.32s"><span class="dx-tl-when">Tuesday, 11:40</span><p>A migration script corrupts the data. Rather than raising a ticket, they rewind the environment to 09:02 in under three minutes and continue — then bookmark the exact data state that reproduces the defect for a colleague.</p></div>
-        <div class="dx-tl-step" style="--d:.4s"><span class="dx-tl-when">Wednesday, 02:00</span><p>The CI pipeline provisions fresh masked environments for the regression suite via API, runs against them, and tears them down. No one is involved.</p></div>
-      </div>
+    <h2 class="section-title">Before and after, for one engineer's ticket</h2>
+    <div class="dx-ba">
+      <div class="dx-side dx-side--b"><h3>Before</h3><div><strong>Monday</strong><p>An engineer needs a current copy of a core system database to reproduce a defect that only appears at production data volumes. A ticket is raised. It queues behind the database team's change window.</p></div><div><strong>Thursday</strong><p>Several terabytes of tier-one storage are provisioned and justified. The restore runs overnight. Because the copy is unmasked, either an exception is granted, or a masking job runs, takes most of a day, and breaks several foreign key relationships.</p></div><div><strong>The following Tuesday</strong><p>The environment is delivered. It is a week old, consumed several terabytes, holds millions of real customer records, and will not be refreshed for months. Two other teams are quietly sharing it.</p></div></div>
+      <div class="dx-side dx-side--a"><h3>After</h3><div><strong>Tuesday, 09:02</strong><p>The engineer provisions a virtual database from that morning's masked golden copy through the self-service portal. Under three minutes, a few megabytes. Referential integrity is intact, so the application behaves as it does in production.</p></div><div><strong>Tuesday, 11:40</strong><p>A migration script corrupts the data. Rather than raising a ticket, they rewind the environment to 09:02 in under three minutes and continue&nbsp;— then bookmark the exact data state that reproduces the defect for a colleague.</p></div><div><strong>Wednesday, 02:00</strong><p>The CI pipeline provisions fresh masked environments for the regression suite via API, runs against them, and tears them down. No one is involved.</p></div></div>
     </div>
-
-    <div class="dx-warn" style="background:rgba(255,255,255,.04);border-color:rgba(0,178,250,.28);border-left-color:var(--sky);margin-top:44px">
-      <p style="color:rgba(255,255,255,.75)"><strong style="color:#fff">A question worth putting to your own teams:</strong> how long does it take an engineer to get a current, compliant copy of production — from asking to having it? Most organisations have never measured it.</p>
-    </div>
+    <div class="dx-askq"><p><strong>A question worth putting to your own teams:</strong> how long does it take an engineer to get a current, compliant copy of production&nbsp;— from asking to having it? Most organisations have never measured it.</p>
+    <a href="/contact" class="btn-primary-lg">Book a proof of value <span aria-hidden="true">→</span></a></div>
   </div>
 </section>
 
-<!-- ══ PLATFORM ═════════════════════════════════════════════ -->
-<section class="dx-sec white" id="platform">
+<section class="dx-band" id="platform">
   <div class="container">
     <span class="section-label">What's included</span>
     <h2 class="section-title">One platform, six components</h2>
-    <p class="section-sub">Supported across Oracle, SQL Server, DB2, PostgreSQL, MySQL, MongoDB, SAP and mainframe VSAM. In a bank or telco, the heterogeneity is the point — masking has to remain coherent across platforms, not merely within each one.</p>
-
-    <div class="dx-panel dx-plat-panel">
-      <div class="dx-plat-tiles">
-        <div class="dx-plat-tile"><b>Continuous Data</b><p>Virtualisation — ingest, continuous sync, environment provisioning, point-in-time rewind, bookmark and branch.</p></div>
-        <div class="dx-plat-tile"><b>Continuous Compliance</b><p>Masking — automated sensitive data discovery, irreversible and referentially consistent masking across heterogeneous sources.</p></div>
-        <div class="dx-plat-tile"><b>Hyperscale Compliance</b><p>Parallelised masking across multiple engines for very large datasets, in excess of 20 million rows per minute.</p></div>
-        <div class="dx-plat-tile"><b>Data Control Tower</b><p>Central management, unified API, policy enforcement and audit logging across a hybrid estate.</p></div>
-        <div class="dx-plat-tile"><b>Compliance Services</b><p>Cloud-native masking, including paths into Snowflake and Databricks.</p></div>
-        <div class="dx-plat-tile"><b>Self-service portal</b><p>Engineer-facing provisioning, refresh, rewind and bookmark — without database administrator involvement.</p></div>
-      </div>
-    </div>
-
-    <div class="dx-sources">
-      <div class="dx-sources-lbl">Sources &amp; formats</div>
-      <div class="dx-src-row">
-        <span class="dx-src-chip">Oracle</span><span class="dx-src-chip">SQL Server</span><span class="dx-src-chip">DB2</span><span class="dx-src-chip">PostgreSQL</span><span class="dx-src-chip">MySQL</span><span class="dx-src-chip">MongoDB</span><span class="dx-src-chip">SAP</span><span class="dx-src-chip">Mainframe VSAM</span><span class="dx-src-chip">XML</span><span class="dx-src-chip">CSV</span><span class="dx-src-chip">JSON</span><span class="dx-src-chip">Parquet</span>
-      </div>
-    </div>
+    <p class="section-sub">Supported across Oracle, SQL Server, DB2, PostgreSQL, MySQL, MongoDB, SAP and mainframe VSAM. In a bank or telco, the heterogeneity is the point&nbsp;— masking has to remain coherent across platforms, not merely within each one.</p>
+    <ul class="dx-comps"><li><svg class="dx-i" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="5.5" rx="7" ry="2.5"/><path d="M5 5.5V12c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5V5.5M5 12v6.5C5 19.9 8.1 21 12 21s7-1.1 7-2.5V12"/></svg><h3>Continuous Data</h3><p>Virtualisation&nbsp;— ingest, continuous sync, environment provisioning, <span class="nb">point-in-time</span> rewind, bookmark and branch.</p></li><li><svg class="dx-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4.500 6v6c0 4.500 3.200 7.800 7.500 9 4.300-1.200 7.500-4.500 7.500-9V6z"/><path d="m9 12 2 2 4-4"/></svg><h3>Continuous Compliance</h3><p>Masking&nbsp;— automated sensitive data discovery, irreversible and referentially consistent masking across heterogeneous sources.</p></li><li><svg class="dx-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 3 5 14h6l-1 7 8-11h-6z"/></svg><h3>Hyperscale Compliance</h3><p>Parallelised masking across multiple engines for very large datasets, in excess of 20 million rows per minute.</p></li><li><svg class="dx-i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="6" rx="1.500"/><rect x="3" y="14" width="18" height="6" rx="1.500"/><path d="M7 7h.01M7 17h.01M11 7h6M11 17h6"/></svg><h3>Data Control Tower</h3><p>Central management, unified API, policy enforcement and audit logging across a hybrid estate.</p></li><li><svg class="dx-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 18a4 4 0 0 1-.5-8A6 6 0 0 1 18 9.500 4.300 4.300 0 0 1 17.500 18z"/></svg><h3>Compliance Services</h3><p>Cloud-native masking, including paths into Snowflake and Databricks.</p></li><li><svg class="dx-i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4M9 9l-2 2 2 2M15 9l2 2-2 2"/></svg><h3>Self-service portal</h3><p>Engineer-facing provisioning, refresh, rewind and bookmark&nbsp;— without database administrator involvement.</p></li></ul>
+    <div class="dx-src"><h3>Sources &amp; formats</h3><span class="dx-mono">Oracle</span><span class="dx-mono">SQL Server</span><span class="dx-mono">DB2</span><span class="dx-mono">PostgreSQL</span><span class="dx-mono">MySQL</span><span class="dx-mono">MongoDB</span><span class="dx-mono">SAP</span><span class="dx-mono">Mainframe VSAM</span><span class="dx-mono">XML</span><span class="dx-mono">CSV</span><span class="dx-mono">JSON</span><span class="dx-mono">Parquet</span></div>
   </div>
 </section>
 
-<!-- ══ RESULTS ══════════════════════════════════════════════ -->
-<section class="dx-sec off" id="results">
+<section class="dx-band dx-band--off" id="results">
   <div class="container">
     <span class="section-label">Results</span>
     <h2 class="section-title">Outcomes from live Delphix deployments</h2>
-
-    <div class="dx-results-grid case-reveal" id="dx-results-grid">
-      <div class="case-card c1">
-        <span class="case-chip">Government-linked FI · Malaysia</span>
-        <div class="case-hero"><span class="val">3m 03s</span><span class="lbl">Recovery time, down from two weeks</span></div>
-        <p class="case-narr">A 23 TB IBM DB2 source runs as a 3.18 MB virtual database. Recovery time reduced from two weeks to three minutes and three seconds, supporting reporting and business continuity.</p>
-      </div>
-      <div class="case-card c2">
-        <span class="case-chip">Top-three lender · Indonesia</span>
-        <div class="case-hero"><span class="val">57 TB</span><span class="lbl">Storage reclaimed within seven months</span></div>
-        <p class="case-narr">Roughly 57 TB of storage reclaimed and approximately 39,760 engineer-hours saved within seven months, alongside personal data protection compliance achieved in non-production.</p>
-      </div>
-      <div class="case-card c3">
-        <span class="case-chip">Largest bank in ASEAN</span>
-        <div class="case-hero"><span class="val">&gt;50%</span><span class="lbl">Improvement in measured software quality</span></div>
-        <p class="case-narr">Referentially consistent masking across DB2 and PostgreSQL using a synchronised key, with a measured improvement in software quality of more than 50%.</p>
-      </div>
-      <div class="case-card c1">
-        <span class="case-chip">Global telecommunications operator</span>
-        <div class="case-hero"><span class="val">98%</span><span class="lbl">Reduction in masking cycle time</span></div>
-        <p class="case-narr">Masking cycle reduced from 30 days to 12 hours, removing the principal constraint on its DevOps programme.</p>
-      </div>
-      <div class="case-card c2">
-        <span class="case-chip">ANZ Bank</span>
-        <div class="case-hero"><span class="val">Selected</span><span class="lbl">Chosen over three alternatives evaluated</span></div>
-        <p class="case-narr">Selected Delphix following evaluation of three alternatives — accelerated project timelines and reduced physical storage overhead.</p>
-      </div>
-      <div class="case-card c3">
-        <span class="case-chip">Large global financial institution</span>
-        <div class="case-hero"><span class="val">320+</span><span class="lbl">Non-production databases migrated to cloud</span></div>
-        <p class="case-narr">Migration and modernisation of more than 320 non-production databases, with data refreshes standardised via API across a global payments gateway.</p>
-      </div>
+    <div class="cases-grid dx-cases">
+      <article class="case-card"><div class="case-head"><span class="case-mark"><svg class="dx-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18M5 21V10M9.500 21V10M14.500 21V10M19 21V10M12 3l9 5H3z"/></svg></span><div class="case-id"><h3 class="case-sector">Government-linked FI</h3><span class="case-market">Malaysia</span></div></div><div class="case-hero"><span class="val">3m 03s</span><span class="lbl">Recovery time, down from two weeks</span></div><p class="case-narr">A 23 TB IBM DB2 source runs as a 3.18 MB virtual database. Recovery time reduced from two weeks to three minutes and three seconds, supporting reporting and business continuity.</p></article>
+      <article class="case-card"><div class="case-head"><span class="case-mark"><svg class="dx-i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M15 9.2A3.2 3.2 0 0 0 12 7.5c-1.8 0-3 .9-3 2.2 0 3 6 1.6 6 4.6 0 1.3-1.300 2.2-3 2.2a3.200 3.200 0 0 1-3-1.700M12 5.800v12.400"/></svg></span><div class="case-id"><h3 class="case-sector">Top-three lender</h3><span class="case-market">Indonesia</span></div></div><div class="case-hero"><span class="val">57 TB</span><span class="lbl">Storage reclaimed within seven months</span></div><p class="case-narr">Roughly 57 TB of storage reclaimed and approximately 39,760 engineer-hours saved within seven months, alongside personal data protection compliance achieved in <span class="nb">non-production.</span></p></article>
+      <article class="case-card"><div class="case-head"><span class="case-mark"><svg class="dx-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18M5 21V10M9.500 21V10M14.500 21V10M19 21V10M12 3l9 5H3z"/></svg></span><div class="case-id"><h3 class="case-sector">Largest bank in ASEAN</h3></div></div><div class="case-hero"><span class="val">&gt;50%</span><span class="lbl">Improvement in measured software quality</span></div><p class="case-narr">Referentially consistent masking across DB2 and PostgreSQL using a synchronised key, with a measured improvement in software quality of more than 50%.</p></article>
+      <article class="case-card"><div class="case-head"><span class="case-mark"><svg class="dx-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21V11M8 21h8M8.500 14.500a5 5 0 1 1 7 0M5.500 17.500a9 9 0 1 1 13 0"/><circle cx="12" cy="10" r="1"/></svg></span><div class="case-id"><h3 class="case-sector">Global telecommunications operator</h3></div></div><div class="case-hero"><span class="val">98%</span><span class="lbl">Reduction in masking cycle time</span></div><p class="case-narr">Masking cycle reduced from 30 days to 12 hours, removing the principal constraint on its DevOps programme.</p></article>
+      <article class="case-card"><div class="case-head"><span class="case-mark"><svg class="dx-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18M5 21V10M9.500 21V10M14.500 21V10M19 21V10M12 3l9 5H3z"/></svg></span><div class="case-id"><h3 class="case-sector">ANZ Bank</h3></div></div><div class="case-hero"><span class="val">Selected</span><span class="lbl">Chosen over three alternatives evaluated</span></div><p class="case-narr">Selected Delphix following evaluation of three alternatives&nbsp;— accelerated project timelines and reduced physical storage overhead.</p></article>
+      <article class="case-card"><div class="case-head"><span class="case-mark"><svg class="dx-i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></span><div class="case-id"><h3 class="case-sector">Large global financial institution</h3></div></div><div class="case-hero"><span class="val">320+</span><span class="lbl">Non-production databases migrated to cloud</span></div><p class="case-narr">Migration and modernisation of more than 320 <span class="nb">non-production</span> databases, with data refreshes standardised via API across a global payments gateway.</p></article>
     </div>
-
-    <div class="dx-creds">
-      <div class="dx-cred"><span class="v">Founded 2008</span><span class="k">Part of Perforce since early 2024</span></div>
-      <div class="dx-cred"><span class="v">2025 Gartner Peer Insights</span><span class="k">Customers' Choice — Test Data Management</span></div>
-      <div class="dx-cred"><span class="v">3 of the top 5</span><span class="k">Global financial institutions, in production</span></div>
-      <div class="dx-cred"><span class="v">408% ROI</span><span class="k">Forrester TEI, 3-year, 6-month payback</span></div>
-    </div>
+    <dl class="dx-creds"><div><dt>Founded 2008</dt><dd>Part of Perforce since early 2024</dd></div><div><dt>2025 Gartner Peer Insights</dt><dd>Customers' Choice&nbsp;— Test Data Management</dd></div><div><dt>3 of the top 5</dt><dd>Global financial institutions, in production</dd></div><div><dt>408% ROI</dt><dd>Forrester TEI, 3-year, 6-month payback</dd></div></dl>
   </div>
 </section>
 
-<!-- ══ WHERE IT APPLIES ══════════════════════════════════════ -->
-<section class="dx-sec white" id="apply">
-  <div class="container">
+<section class="dx-band" id="apply">
+  <div class="container dx-rows">
+    <div>
     <span class="section-label">Where it applies</span>
     <h2 class="section-title">Built for banking and telecommunications</h2>
-
-    <div class="dx-apply-grid">
-      <div class="dx-apply-card" style="--tc:var(--sky)"><span class="dx-apply-seg">Banking &amp; telco</span><h3>Personal data across the estate</h3><p>Where an audit finding or new legislation has raised the question of where personal data lives — and the honest answer covers a hundred environments. Discovery locates it; masking removes it at the golden copy.</p></div>
-      <div class="dx-apply-card" style="--tc:var(--violet)"><span class="dx-apply-seg">Banking</span><h3>Trading &amp; treasury upgrades</h3><p>Murex and Calypso environments are data-intensive and contended, which is why upgrades get deferred. Parallel full-size environments mean regression cycles run concurrently rather than in sequence.</p></div>
-      <div class="dx-apply-card" style="--tc:var(--mint)"><span class="dx-apply-seg">Banking &amp; telco</span><h3>Cloud migration</h3><p>Migration programmes are more often delayed by moving multi-terabyte databases for each test cycle than by application readiness. Virtualised, masked data replicates into AWS, Azure or GCP repeatedly.</p></div>
-      <div class="dx-apply-card" style="--tc:var(--amber)"><span class="dx-apply-seg">Banking &amp; telco</span><h3>Resilience &amp; recovery rehearsal</h3><p>A continuously synchronised, masked copy outside the production blast radius. Recovery becomes a provisioning operation, and rehearsal becomes inexpensive enough to perform regularly.</p></div>
-      <div class="dx-apply-card" style="--tc:var(--red)"><span class="dx-apply-seg">Telecommunications</span><h3>Billing &amp; BSS at scale</h3><p>Billing defects that only surface at production volume. Virtualisation makes full-scale copies economically viable; Hyperscale Compliance masks call-detail and subscriber tables at speed.</p></div>
-      <div class="dx-apply-card" style="--tc:#9ba8ff"><span class="dx-apply-seg">Banking &amp; telco</span><h3>Analytics &amp; AI enablement</h3><p>Initiatives held up by a privacy approval that hasn't come through. Masked, referentially intact, production-shaped datasets delivered to analysts on demand — real patterns, fictitious people.</p></div>
+    </div>
+    <div class="g-faq">
+      <details open><summary>Personal data across the estate<small>Banking &amp; telco</small></summary><p>Where an audit finding or new legislation has raised the question of where personal data lives&nbsp;— and the honest answer covers a hundred environments. Discovery locates it; masking removes it at the golden copy.</p></details>
+      <details><summary>Trading &amp; treasury upgrades<small>Banking</small></summary><p>Murex and Calypso environments are data-intensive and contended, which is why upgrades get deferred. Parallel full-size environments mean regression cycles run concurrently rather than in sequence.</p></details>
+      <details><summary>Cloud migration<small>Banking &amp; telco</small></summary><p>Migration programmes are more often delayed by moving multi-terabyte databases for each test cycle than by application readiness. Virtualised, masked data replicates into AWS, Azure or GCP repeatedly.</p></details>
+      <details><summary>Resilience &amp; recovery rehearsal<small>Banking &amp; telco</small></summary><p>A continuously synchronised, masked copy outside the production blast radius. Recovery becomes a provisioning operation, and rehearsal becomes inexpensive enough to perform regularly.</p></details>
+      <details><summary>Billing &amp; BSS at scale<small>Telecommunications</small></summary><p>Billing defects that only surface at production volume. Virtualisation makes full-scale copies economically viable; Hyperscale Compliance masks call-detail and subscriber tables at speed.</p></details>
+      <details><summary>Analytics &amp; AI enablement<small>Banking &amp; telco</small></summary><p>Initiatives held up by a privacy approval that hasn't come through. Masked, referentially intact, production-shaped datasets delivered to analysts on demand&nbsp;— real patterns, fictitious people.</p></details>
     </div>
   </div>
 </section>
 
-<!-- ══ REGULATORY ══════════════════════════════════════════════ -->
-<section class="dx-sec off" id="regulatory">
+<section class="dx-band dx-band--off" id="regulatory">
   <div class="container">
     <span class="section-label">Regulatory context</span>
     <h2 class="section-title">De-identification for secondary use, across APAC</h2>
-    <p class="section-sub">Privacy legislation across the region has converged on one principle: personal data used for testing, development and analytics should be de-identified. Non-production is where that principle is most often unmet.</p>
-
-    <div class="dx-reg-list">
-      <div class="dx-reg-row"><span class="dx-reg-market">Malaysia</span><p class="dx-reg-text">Personal data protection legislation with strengthened obligations and enforcement, alongside central bank technology risk expectations covering data handling across the estate.</p></div>
-      <div class="dx-reg-row"><span class="dx-reg-market">Indonesia</span><p class="dx-reg-text">Personal data protection law with substantial financial penalties, applying squarely to personal data held in test and development environments.</p></div>
-      <div class="dx-reg-row"><span class="dx-reg-market">Singapore</span><p class="dx-reg-text">Personal data protection legislation together with technology risk management guidelines expecting robust access control wherever sensitive information is held.</p></div>
-      <div class="dx-reg-row"><span class="dx-reg-market">Philippines</span><p class="dx-reg-text">Data privacy legislation whose requirements around lawful processing and retention apply to non-production copies as much as to production systems.</p></div>
-      <div class="dx-reg-row"><span class="dx-reg-market">Australia</span><p class="dx-reg-text">Privacy legislation under reform, alongside prudential standards requiring classification of information assets by sensitivity — a classification non-production copies frequently escape.</p></div>
-      <div class="dx-reg-row"><span class="dx-reg-market">Cross-border</span><p class="dx-reg-text">Where operations or customers extend to China or India, national frameworks mandate de-identification before secondary use, with penalties that can reach a percentage of annual revenue.</p></div>
-    </div>
-    <p class="dx-note">General context rather than legal advice. Obligations vary by organisation, licence and activity — your privacy and legal functions should confirm what applies.</p>
+    <p class="section-sub">Privacy legislation across the region has converged on one principle: personal data used for testing, development and analytics should be <span class="nb">de-identified.</span> Non-production is where that principle is most often unmet.</p>
+    <ul class="dx-panel dx-reg">
+      <li><h3>Malaysia</h3><p>Personal data protection legislation with strengthened obligations and enforcement, alongside central bank technology risk expectations covering data handling across the estate.</p></li>
+      <li><h3>Indonesia</h3><p>Personal data protection law with substantial financial penalties, applying squarely to personal data held in test and development environments.</p></li>
+      <li><h3>Singapore</h3><p>Personal data protection legislation together with technology risk management guidelines expecting robust access control wherever sensitive information is held.</p></li>
+      <li><h3>Philippines</h3><p>Data privacy legislation whose requirements around lawful processing and retention apply to <span class="nb">non-production</span> copies as much as to production systems.</p></li>
+      <li><h3>Australia</h3><p>Privacy legislation under reform, alongside prudential standards requiring classification of information assets by sensitivity&nbsp;— a classification <span class="nb">non-production</span> copies frequently escape.</p></li>
+      <li><h3>Cross-border</h3><p>Where operations or customers extend to China or India, national frameworks mandate de-identification before secondary use, with penalties that can reach a percentage of annual revenue.</p></li>
+    </ul>
+    <p class="dx-legal-note">General context rather than legal advice. Obligations vary by organisation, licence and activity&nbsp;— your privacy and legal functions should confirm what applies.</p>
   </div>
 </section>
 
-<!-- ══ SCOPE ═══════════════════════════════════════════════ -->
-<section class="dx-sec white" id="scope">
-  <div class="container">
+<section class="dx-band" id="scope">
+  <div class="container dx-rows">
+    <div>
     <span class="section-label">Scope</span>
     <h2 class="section-title">What it is, and what it is not</h2>
-
-    <div class="dx-scope-list">
-      <div class="dx-scope-row"><span class="dx-scope-not"><span class="x">✗</span>Accelerate production</span><p>It is a non-production platform and doesn't sit in the production transaction path — which is also why it's safe to deploy. Ingest uses the database's own backup mechanism.</p></div>
-      <div class="dx-scope-row"><span class="dx-scope-not"><span class="x">✗</span>Federate or virtualise queries</span><p>It creates full, writable copies. It doesn't query data in place across distributed sources — for real-time federated analytics, that's a different category of product.</p></div>
-      <div class="dx-scope-row"><span class="dx-scope-not"><span class="x">✗</span>Replace your backup strategy</span><p>Rapid recovery is a proven use case and recovery times are dramatically shorter, but it complements backup and archival rather than substituting for them.</p></div>
-      <div class="dx-scope-row"><span class="dx-scope-not"><span class="x">✗</span>Remove the need for DBAs</span><p>It removes the repetitive part — restores, refreshes, the ticket queue. Platform and source administration remain.</p></div>
-      <div class="dx-scope-row"><span class="dx-scope-not"><span class="x">✗</span>Preserve real values when masked</span><p>By design. Any test that genuinely requires real customer values remains a governed exception with a named approver — a stronger control than a blanket copy.</p></div>
+    </div>
+    <div class="g-faq">
+      <details open><summary>Does not accelerate production</summary><p>It is a <span class="nb">non-production</span> platform and doesn't sit in the production transaction path&nbsp;— which is also why it's safe to deploy. Ingest uses the database's own backup mechanism.</p></details>
+      <details><summary>Does not federate or virtualise queries</summary><p>It creates full, writable copies. It doesn't query data in place across distributed sources&nbsp;— for real-time federated analytics, that's a different category of product.</p></details>
+      <details><summary>Does not replace your backup strategy</summary><p>Rapid recovery is a proven use case and recovery times are dramatically shorter, but it complements backup and archival rather than substituting for them.</p></details>
+      <details><summary>Does not remove the need for DBAs</summary><p>It removes the repetitive part&nbsp;— restores, refreshes, the ticket queue. Platform and source administration remain.</p></details>
+      <details><summary>Does not preserve real values when masked</summary><p>By design. Any test that genuinely requires real customer values remains a governed exception with a named approver&nbsp;— a stronger control than a blanket copy.</p></details>
     </div>
   </div>
 </section>
 
-<!-- ══ CTA BANNER ════════════════════════════════════════════ -->
 <section class="cta-banner">
   <div class="container">
     <div class="cta-inner">
-      <span class="section-label" style="color:rgba(255,255,255,.6)">Getting started</span>
+      <span class="section-label">Getting started</span>
       <h2>One database, one number.</h2>
-      <p>Choose the non-production database that causes the most difficulty — the one teams queue for. Tell us how long it currently takes to provision a fresh, compliant copy. We'll stand it up as a virtual database, scoped as one source database, one masked golden copy and three virtual environments, and you time it yourself.</p>
+      <p>Choose the <span class="nb">non-production</span> database that causes the most difficulty&nbsp;— the one teams queue for. Tell us how long it currently takes to provision a fresh, compliant copy. We'll stand it up as a virtual database, scoped as one source database, one masked golden copy and three virtual environments, and you time it yourself.</p>
       <div class="cta-buttons">
-        <a href="/contact" class="btn-primary-lg">Book a proof of value →</a>
+        <a href="/contact" class="btn-primary-lg">Book a proof of value <span aria-hidden="true">→</span></a>
         <a href="/contact" class="btn-outline-lg">Talk to sales</a>
       </div>
-      <p style="margin-top:20px;font-size:13px;color:rgba(255,255,255,.3)">IDmeta delivers Delphix in the region as a Perforce partner, with local implementation and support. &nbsp;|&nbsp; verify@idmetagroup.com</p>
+      <p class="dx-cta-meta">IDmeta delivers Delphix in the region as a Perforce partner, with local implementation and support. <a href="mailto:verify@idmetagroup.com">verify@idmetagroup.com</a></p>
     </div>
   </div>
 </section>
+<div class="dx-legal"><div class="container"><p>Delphix is a product of Perforce Software. Customer outcomes described are drawn from published Perforce customer material and production deployment reports; results depend on estate size, data profile and configuration. Return on investment figures derive from a Forrester Total Economic Impact study commissioned by Delphix. Regulatory descriptions are general context and not legal advice.</p></div></div>
+</main>
 
-<!-- ══ FOOTER ════════════════════════════════════════════════ -->
-<footer>
-    <div class="container">
-      <div class="ft-top">
-        <div class="ft-brand">
-          <a href="/" class="ft-logo"><img src="/brand_assets/IDmeta - Primary Logo Reverse.svg" alt="IDmeta" height="24"></a>
-          <p class="ft-tagline">Identity verification and compliance for Australia and Southeast Asia: eKYC, KYB, AML screening and transaction monitoring in one platform and one API.</p>
-          <div class="ft-actions">
-            <a href="/contact" class="btn-primary">Book a demo</a>
-            <a class="social-btn" href="https://www.linkedin.com/company/idmeta-group" target="_blank" rel="noopener noreferrer" aria-label="IDmeta on LinkedIn">in</a>
-          </div>
-        </div>
-        <div class="ft-cols" role="navigation" aria-label="Footer"><div class="ft-col"><h4>Solutions</h4><ul><li><a href="/ekyc-philippines">eKYC Philippines</a></li><li><a href="/ekyc-indonesia">eKYC Indonesia</a></li><li><a href="/ekyc-malaysia">eKYC Malaysia</a></li><li><a href="/identity-verification-australia">eKYC Australia</a></li><li><a href="/kyt">Transaction monitoring</a></li><li><a href="/fraudphishing">Fraudphishing</a></li></ul></div><div class="ft-col"><h4>Guides</h4><ul><li><a href="/apac-identity-verification-guide">APAC buyer’s guide</a></li><li><a href="/deepfake-kyc-attacks">Deepfake attacks on eKYC</a></li><li><a href="/stolen-id-documents-data-breach">Stolen ID documents</a></li><li><a href="/account-takeover-sim-swap-fraud">Account takeover &amp; SIM swaps</a></li><li><a href="/id/ekyc-indonesia" lang="id" hreflang="id">Panduan Bahasa Indonesia</a></li></ul></div><div class="ft-col"><h4>Compare</h4><ul><li><a href="/greenid-alternative">IDmeta vs greenID</a></li><li><a href="/first-aml-alternative">IDmeta vs First AML</a></li><li><a href="/jumio-alternative-southeast-asia">IDmeta vs Jumio</a></li><li><a href="/onfido-alternative-southeast-asia">IDmeta vs Onfido</a></li></ul></div><div class="ft-col"><h4>Developers</h4><ul><li><a href="https://docs.idmetagroup.com/welcome" target="_blank" rel="noopener noreferrer" class="ft-ext">Documentation</a></li><li><a href="https://docs.idmetagroup.com/api-reference/introduction" target="_blank" rel="noopener noreferrer" class="ft-ext">API reference</a></li><li><a href="https://docs.idmetagroup.com/integration-overview" target="_blank" rel="noopener noreferrer" class="ft-ext">Integration guide</a></li><li><a href="https://docs.idmetagroup.com/verification-types" target="_blank" rel="noopener noreferrer" class="ft-ext">Verification catalogue</a></li><li><a href="https://docs.idmetagroup.com/resources/trust-flows/introduction" target="_blank" rel="noopener noreferrer" class="ft-ext">Trust Flows</a></li><li><a href="https://docs.idmetagroup.com/resources/data-handling-privacy" target="_blank" rel="noopener noreferrer" class="ft-ext">Data handling &amp; privacy</a></li></ul></div><div class="ft-col"><h4>Company</h4><ul><li><a href="https://www.linkedin.com/company/idmeta-group" target="_blank" rel="noopener noreferrer" class="ft-ext">About IDmeta</a></li><li><a href="https://www.linkedin.com/company/idmeta-group" target="_blank" rel="noopener noreferrer" class="ft-ext">Careers</a></li><li><a href="/partners-delphix">Delphix partnership</a></li><li><a href="/contact">Contact us</a></li></ul></div>
-        </div>
-      </div>
-      <div class="footer-bottom">
-        <p>© 2026 IDmeta Pty Ltd · ABN 60 656 509 992 · Melbourne · Singapore · Kuala Lumpur · Manila · Jakarta</p>
-        <div class="footer-bottom-links">
-          <a href="/privacy">Privacy policy</a>
-          <a href="mailto:verify@idmetagroup.com">verify@idmetagroup.com</a>
-        </div>
-      </div>
-    </div></footer>
-<div class="dx-disclaimer"><div class="container"><p>Delphix is a product of Perforce Software. Customer outcomes described are drawn from published Perforce customer material and production deployment reports; results depend on estate size, data profile and configuration. Return on investment figures derive from a Forrester Total Economic Impact study commissioned by Delphix. Regulatory descriptions are general context and not legal advice.</p></div></div>
+<footer><div class="container footer-static"><a href="/">Home</a><a href="/ekyc-philippines">eKYC Philippines</a><a href="/ekyc-indonesia">eKYC Indonesia</a><a href="/identity-verification-australia">Identity verification Australia</a><a href="/ekyc-malaysia">eKYC Malaysia</a><a href="/apac-identity-verification-guide">APAC identity verification buyer's guide</a><a href="/greenid-alternative">IDmeta vs greenID</a><a href="/first-aml-alternative">IDmeta vs First AML</a><a href="/jumio-alternative-southeast-asia">IDmeta vs Jumio</a><a href="/onfido-alternative-southeast-asia">IDmeta vs Onfido (Entrust)</a><a href="/partners-delphix">Perforce Delphix partnership</a><a href="/contact">Contact</a><a href="/privacy">Privacy Policy</a><a href="https://docs.idmetagroup.com">Developer docs</a></div></footer>
 
-<script>
-(function(){
-  function ease(t){ return 1 - Math.pow(1 - t, 3); }
-
-  function countUp(el){
-    var target = parseFloat(el.getAttribute('data-target'));
-    if(isNaN(target)) return;
-    var suffix = el.getAttribute('data-suffix') || '';
-    var prefix = el.getAttribute('data-prefix') || '';
-    var dur = 1300, start = null;
-    function step(ts){
-      if(!start) start = ts;
-      var p = Math.min((ts - start) / dur, 1);
-      var val = Math.round(target * ease(p));
-      el.textContent = prefix + val + suffix;
-      if(p < 1) requestAnimationFrame(step);
-    }
-    requestAnimationFrame(step);
-  }
-
-  var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-  var revealEls = document.querySelectorAll('[data-dx-reveal]');
-  if(revealEls.length){
-    if(reduceMotion){
-      revealEls.forEach(function(el){ el.classList.add('in'); });
-    } else {
-      var io = new IntersectionObserver(function(entries){
-        entries.forEach(function(entry){
-          if(entry.isIntersecting){
-            entry.target.classList.add('in');
-            io.unobserve(entry.target);
-          }
-        });
-      }, { threshold: .25 });
-      revealEls.forEach(function(el){ io.observe(el); });
-    }
-  }
-
-  var countEls = document.querySelectorAll('[data-dx-count]');
-  if(countEls.length){
-    if(reduceMotion){
-      countEls.forEach(function(el){
-        var target = el.getAttribute('data-target');
-        el.textContent = (el.getAttribute('data-prefix')||'') + target + (el.getAttribute('data-suffix')||'');
-      });
-    } else {
-      var cio = new IntersectionObserver(function(entries){
-        entries.forEach(function(entry){
-          if(entry.isIntersecting){
-            countUp(entry.target);
-            cio.unobserve(entry.target);
-          }
-        });
-      }, { threshold: .5 });
-      countEls.forEach(function(el){ cio.observe(el); });
-    }
-  }
-
-  var resultsGrid = document.getElementById('dx-results-grid');
-  if(resultsGrid){
-    var cards = resultsGrid.querySelectorAll('.case-card');
-    cards.forEach(function(card, i){ card.style.setProperty('--d', (i * 0.09) + 's'); });
-    if(reduceMotion){
-      cards.forEach(function(c){ c.classList.add('in'); });
-    } else {
-      var rio = new IntersectionObserver(function(entries){
-        entries.forEach(function(entry){
-          if(entry.isIntersecting){
-            cards.forEach(function(c){ c.classList.add('in'); });
-            rio.disconnect();
-          }
-        });
-      }, { threshold: .2 });
-      rio.observe(resultsGrid);
-    }
-  }
-})();
-</script>
 </body>
 </html>

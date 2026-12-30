@@ -38,11 +38,12 @@
 <link rel="icon" href="/favicon/favicon.ico" sizes="any">
 <link rel="icon" type="image/svg+xml" href="/favicon/favicon.svg">
 <link rel="apple-touch-icon" href="/favicon/apple-touch-icon.png">
-<link rel="preload" href="/fonts/URWGothic-Book.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/fonts/URWGothic-Demi.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" as="image" href="/brand_assets/forensic/hero-fraudphishing.jpg" imagesrcset="/brand_assets/forensic/hero-fraudphishing-1200.jpg 1200w, /brand_assets/forensic/hero-fraudphishing.jpg 2400w" imagesizes="100vw">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/styles.css">
-<link rel="stylesheet" href="/forensic.css">
+<link rel="stylesheet" href="/guides.css">
+<link rel="stylesheet" href="/market.css">
 <script src="/scripts.js" defer></script>
 <script type="application/ld+json">
 {
@@ -209,111 +210,266 @@
 }
 </script>
 </head>
-<body data-page="dossier">
+<body data-page="guide">
 
 <nav></nav>
 
-<header class="fx-hero">
-  <img class="fx-hero-art" src="/brand_assets/forensic/hero-fraudphishing.jpg" srcset="/brand_assets/forensic/hero-fraudphishing-1200.jpg 1200w, /brand_assets/forensic/hero-fraudphishing.jpg 2400w" sizes="100vw" width="2400" height="1100" alt="Sapuan radar di atas ribuan domain, dengan domain tiruan ditandai dan dicoret." fetchpriority="high">
-  <div class="fx-hero-body"><div class="fx-wrap"><div class="fx-hero-col">
-    <span class="fx-plate-no">Plat 04 · Pengejaran</span>
+<header class="g-hero">
+  <div class="container">
     <h1><em>Fraudphishing</em>: penurunan situs phishing dan scam untuk Indonesia</h1>
     <p>Kemungkinan besar, saat ini ada halaman login, aplikasi, atau iklan palsu yang memakai nama merek Anda. Fraudphishing menemukannya, menurunkannya, terus memantau, dan memberi tahu alur verifikasi identitas Anda nasabah mana yang mungkin terdampak.</p>
-    <div class="fx-ctas"><a class="fx-btn fx-btn--solid" href="/id/kontak">Jadwalkan demo <span aria-hidden="true">→</span></a><a class="fx-btn fx-btn--line" href="https://docs.idmetagroup.com">Dokumentasi developer</a></div>
-    <span class="fx-meta">Terbit 29 Desember 2026 · IDmeta · <a href="/fraudphishing" hreflang="en" lang="en">Read in English</a></span>
-  </div></div></div>
+    <div class="g-ctas"><a class="btn-primary-lg" href="/id/kontak">Jadwalkan demo <span aria-hidden="true">→</span></a><a class="btn-outline-lg" href="https://docs.idmetagroup.com">Dokumentasi developer</a></div>
+    <span class="g-updated">Terbit 29 Desember 2026 · IDmeta · <a href="/fraudphishing" hreflang="en" lang="en">Read in English</a></span>
+  </div>
 </header>
 
-<main>
-<section class="fx-sec" aria-labelledby="short-answer">
-  <div class="fx-wrap fx-grid">
-    <div class="fx-margin"><div class="fx-margin-in"><span class="fx-num"><sup>§</sup>00</span><span class="fx-k">Ringkas</span></div></div>
-    <div>
-      <h2 class="fx-h2" id="short-answer">Jawaban singkat</h2>
-      <div class="fx-answer">
-        <p class="fx-lede">Fraudphishing adalah layanan perlindungan risiko digital dari IDmeta. Layanan ini memantau web, toko aplikasi, media sosial, dan mesin pencari untuk menemukan <b>situs phishing, domain tiruan, aplikasi palsu, iklan scam</b>, serta akun yang meniru merek atau eksekutif Anda. Setiap temuan dikonfirmasi dengan pencocokan visual dan tinjauan analis, lalu diturunkan melalui penyedia hosting, registrar, dan platform terkait berdasarkan kuasa tertulis dari Anda. Pemantauan berlanjut untuk berjaga bila scam yang sama muncul lagi. Karena berada berdampingan dengan platform identitas IDmeta, sinyal dari luar, misalnya data nasabah yang muncul di situs phishing, dapat memicu verifikasi identitas tambahan sebelum akun itu dipakai.</p>
-        <aside class="fx-glance" aria-label="Sekilas"><p class="fx-glance-k"><span>Sekilas</span><span>Plat 04</span></p><dl><div><dt>Layanan</dt><dd>Terkelola, pemantauan 24/7</dd></div><div><dt>Memantau</dt><dd><span class="fx-chip">Web</span><span class="fx-chip">Aplikasi</span><span class="fx-chip">Media sosial</span><span class="fx-chip">Pencarian</span></dd></div><div><dt>Pasar</dt><dd>AU · SG · MY · PH · ID</dd></div><div><dt>Bahasa</dt><dd>Inggris, Bahasa Indonesia, Bahasa Melayu, Filipino, Mandarin</dd></div></dl></aside>
+<main class="mk">
+
+<section class="mk-intro" aria-labelledby="short-answer">
+  <div class="container mk-intro-grid">
+    <div class="mk-answer">
+      <h2 class="mk-pill" id="short-answer"><span class="mk-pill-ic"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg></span>Jawaban singkat</h2>
+      <p>Fraudphishing adalah layanan perlindungan risiko digital dari IDmeta. Layanan ini memantau web, toko aplikasi, media sosial, dan mesin pencari untuk menemukan <strong class="mk-hl">situs phishing, domain tiruan, aplikasi palsu, iklan scam</strong>, serta akun yang meniru merek atau eksekutif Anda. Setiap temuan dikonfirmasi dengan pencocokan visual dan tinjauan analis, lalu diturunkan melalui penyedia hosting, registrar, dan platform terkait berdasarkan kuasa tertulis dari Anda. Pemantauan berlanjut untuk berjaga bila scam yang sama muncul lagi. Karena berada berdampingan dengan platform identitas IDmeta, sinyal dari luar, misalnya data nasabah yang muncul di situs phishing, dapat memicu verifikasi identitas tambahan sebelum akun itu dipakai.</p>
+    </div>
+    <aside class="mk-glance" aria-label="Sekilas">
+      <p class="mk-glance-k">Sekilas</p>
+      <dl>
+        <div class="mk-glance-row"><dt>Layanan</dt><dd>Terkelola, pemantauan 24/7</dd></div>
+        <div class="mk-glance-row"><dt>Memantau</dt><dd class="mk-chips"><span>Web</span><span>Aplikasi</span><span>Media sosial</span><span>Pencarian</span></dd></div>
+        <div class="mk-glance-row"><dt>Pasar</dt><dd>AU · SG · MY · PH · ID</dd></div>
+        <div class="mk-glance-row"><dt>Bahasa</dt><dd>Inggris, Bahasa Indonesia, Bahasa Melayu, Filipino, Mandarin</dd></div>
+      </dl>
+    </aside>
+  </div>
+</section>
+
+<section class="mk-band mk-band--off" id="s1" aria-labelledby="s1-title">
+  <div class="container">
+    <div class="mk-head-split">
+      <div>
+        <span class="mk-kicker">Cakupan</span>
+        <h2 class="mk-h2" id="s1-title">Apa yang dilindungi Fraudphishing</h2>
+      </div>
+      <p class="mk-lead">Setiap kanal digital yang dipakai nasabah untuk menemukan Anda bisa ditiru oleh penipu.</p>
+    </div>
+    <div class="mk-reg-grid mk-threats">
+      <article class="mk-reg-card">
+        <div class="mk-reg-top"><span class="mk-ic-sq"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M8 14.5h8"/></svg></span><span class="mk-step-n" aria-hidden="true">01</span></div>
+        <h3>Situs phishing</h3>
+        <p>Halaman login dan pembayaran palsu yang meniru situs Anda untuk mencuri nama pengguna, kata sandi, OTP, dan data kartu.</p>
+      </article>
+      <article class="mk-reg-card">
+        <div class="mk-reg-top"><span class="mk-ic-sq"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></span><span class="mk-step-n" aria-hidden="true">02</span></div>
+        <h3>Domain tiruan dan penyalahgunaan merek</h3>
+        <p>Domain dan situs yang memakai nama atau logo Anda, dari toko palsu hingga platform investasi palsu.</p>
+      </article>
+      <article class="mk-reg-card">
+        <div class="mk-reg-top"><span class="mk-ic-sq"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M11 18h2"/></svg></span><span class="mk-step-n" aria-hidden="true">03</span></div>
+        <h3>Aplikasi palsu dan kloning</h3>
+        <p>Versi aplikasi Anda yang berbahaya atau disalin, di toko tidak resmi atau dibagikan sebagai tautan unduhan, untuk mencuri data atau kredensial.</p>
+      </article>
+      <article class="mk-reg-card">
+        <div class="mk-reg-top"><span class="mk-ic-sq"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4.5 20.5c1-4 4-6 7.5-6s6.5 2 7.5 6"/></svg></span><span class="mk-step-n" aria-hidden="true">04</span></div>
+        <h3>Peniruan di media sosial dan eksekutif</h3>
+        <p>Akun layanan pelanggan palsu dan profil tiruan eksekutif Anda, dipakai untuk membangun kepercayaan lalu menipu.</p>
+      </article>
+      <article class="mk-reg-card">
+        <div class="mk-reg-top"><span class="mk-ic-sq"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10v4h3l8 4.5v-13L7 10zM18.5 9.5a4 4 0 0 1 0 5"/></svg></span><span class="mk-step-n" aria-hidden="true">05</span></div>
+        <h3>Iklan scam</h3>
+        <p>Iklan di media sosial, mesin pencari, dan platform video yang memakai merek Anda, tokoh terkenal, atau nama media untuk menawarkan peluang palsu.</p>
+      </article>
+      <article class="mk-reg-card">
+        <div class="mk-reg-top"><span class="mk-ic-sq"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 7.6-1.7"/></svg></span><span class="mk-step-n" aria-hidden="true">06</span></div>
+        <h3>Kebocoran data</h3>
+        <p>Kode, kredensial, dan data nasabah yang terekspos di internet, ditemukan agar bisa dihapus dan akun yang terdampak dilindungi.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="mk-band mk-band--deep" id="s2" aria-labelledby="s2-title">
+  <div class="container">
+    <div class="mk-flow-head">
+      <span class="mk-kicker">Cara kerja</span>
+      <h2 class="mk-h2" id="s2-title">Dari deteksi ke penurunan, lalu pemantauan</h2>
+      <p class="mk-lead">Deteksi otomatis menemukan kandidat; analis mengonfirmasi; penurunan diajukan lewat kanal yang tepat dengan bukti.</p>
+    </div>
+    <ol class="mk-steps">
+      <li class="mk-step">
+        <span class="mk-step-ic"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></span>
+        <span class="mk-step-n">01</span>
+        <h3>Deteksi</h3>
+        <p>Domain yang baru didaftarkan dinilai risikonya, crawler terdistribusi menyaring web, dan mesin pencari, toko aplikasi, serta platform sosial dipindai untuk merek Anda dan tiruannya.</p>
+      </li>
+      <li class="mk-step">
+        <span class="mk-step-ic"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4.5 6v6c0 4.5 3.2 7.8 7.5 9 4.3-1.2 7.5-4.5 7.5-9V6z"/><path d="m9 12 2 2 4-4"/></svg></span>
+        <span class="mk-step-n">02</span>
+        <h3>Verifikasi</h3>
+        <p>Tangkapan layar dibandingkan dengan halaman dan aset asli Anda menggunakan pengenalan gambar, bersama kode sumber dan data pendaftaran domain. Analis menyetujui sebelum tindakan diambil.</p>
+      </li>
+      <li class="mk-step">
+        <span class="mk-step-ic"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2"/><path d="M6.5 16c.5-1.3 1.4-2 2.5-2s2 .7 2.5 2M14 10h4M14 13.5h3"/></svg></span>
+        <span class="mk-step-n">03</span>
+        <h3>Berangkat dari hak Anda</h3>
+        <p>Setiap kasus dicocokkan dengan merek dagang, domain resmi, aset merek, dan akun resmi Anda, dan Anda memberi kuasa tertulis kepada IDmeta untuk bertindak atas nama Anda.</p>
+      </li>
+      <li class="mk-step">
+        <span class="mk-step-ic"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m5.7 5.7 12.6 12.6"/></svg></span>
+        <span class="mk-step-n">04</span>
+        <h3>Turunkan</h3>
+        <p>Permintaan penurunan dikirim ke penyedia hosting, registrar domain, toko aplikasi, platform sosial dan pesan, serta mesin pencari, dengan dukungan penegak hukum atau perintah pengadilan bila diperlukan.</p>
+      </li>
+      <li class="mk-step">
+        <span class="mk-step-ic"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></span>
+        <span class="mk-step-n">05</span>
+        <h3>Pantau</h3>
+        <p>Situs, aplikasi, dan akun yang sudah diturunkan terus dipantau, dan domain pengganti ikut terdeteksi.</p>
+      </li>
+      <li class="mk-step">
+        <span class="mk-step-ic"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg></span>
+        <span class="mk-step-n">06</span>
+        <h3>Laporkan</h3>
+        <p>Setiap kasus dicatat dalam tiket dengan stempel waktu dan paket bukti, untuk tim fraud, kepatuhan, dan audit Anda.</p>
+      </li>
+    </ol>
+    <div class="mk-loop" aria-hidden="true"><span><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.5-5.8M4 4v4.5h4.5"/></svg>Domain pengganti ikut terdeteksi</span></div>
+  </div>
+</section>
+
+<section class="mk-band mk-band--white" id="s3" aria-labelledby="s3-title">
+  <div class="container">
+    <span class="mk-kicker">Layanan</span>
+    <h2 class="mk-h2" id="s3-title">Tiga cara memakai Fraudphishing</h2>
+    <p class="mk-lead">Mulai dari perlindungan merek, lalu tambahkan layanan yang sesuai dengan pola fraud Anda.</p>
+    <div class="mk-src-grid mk-src-grid--two">
+      <article class="mk-src mk-src--feature">
+        <span class="mk-ribbon">★ Core</span>
+        <div class="mk-src-head"><span class="mk-ic-sq"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4.5 6v6c0 4.5 3.2 7.8 7.5 9 4.3-1.2 7.5-4.5 7.5-9V6z"/><path d="m9 12 2 2 4-4"/></svg></span><h3>Fraudphishing Core</h3></div>
+        <p class="mk-src-text">Deteksi dan penurunan phishing, peniruan, dan penyalahgunaan merek di web, media sosial, dan aplikasi, dengan pemantauan berkelanjutan.</p>
+        <ul class="mk-accepts"><li>Web</li><li>Media sosial</li><li>Aplikasi</li></ul>
+      </article>
+      <article class="mk-src">
+        <div class="mk-src-head"><span class="mk-ic-sq"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H10l-5 4v-4H4z"/><path d="M9.8 9a2.2 2.2 0 1 1 2.9 2.1c-.5.2-.7.5-.7 1M12 13.6h.01"/></svg></span><h3>Fraudphishing Scam Check</h3></div>
+        <p class="mk-src-text">Memungkinkan masyarakat memeriksa pesan atau tautan mencurigakan, misalnya SMS yang mengaku dari bank, melalui asisten interaktif yang menjelaskan risikonya dan langkah yang perlu diambil.</p>
+      </article>
+      <article class="mk-src">
+        <div class="mk-src-head"><span class="mk-ic-sq"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="5" r="2.5"/><circle cx="5" cy="18" r="2.5"/><circle cx="19" cy="18" r="2.5"/><path d="m10.8 7.2-4.6 8.6M13.2 7.2l4.6 8.6M7.5 18h9"/></svg></span><h3>Fraudphishing Mule Intelligence</h3></div>
+        <p class="mk-src-text">Mengungkap rekening penampung dana hasil scam dan jaringan di baliknya, agar Anda bisa bertindak atas rekening yang terkait dengan lembaga Anda.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="mk-band mk-band--off" id="s4" aria-labelledby="s4-title">
+  <div class="container">
+    <div class="mk-head-split">
+      <div>
+        <span class="mk-kicker">Identitas</span>
+        <h2 class="mk-h2" id="s4-title">Pertahanan dari luar bertemu verifikasi dari dalam</h2>
+      </div>
+      <p class="mk-lead">Fraudphishing melihat scam dari luar. Platform IDmeta memeriksa orangnya dari dalam.</p>
+    </div>
+    <div class="mk-bridge">
+      <article class="mk-party">
+        <span class="mk-party-tag">Dari luar</span>
+        <h3>Fraudphishing menemukan sinyal</h3>
+        <p>Situs phishing yang menangkap login nasabah, kebocoran kredensial, aplikasi palsu, atau rekening penampung.</p>
+        <div class="mk-party-block">
+          <h4>Sinyal</h4>
+          <ul class="mk-signals"><li><span>Domain phishing dan tiruan</span></li><li><span>Aplikasi palsu dan peniruan</span></li><li><span>Data dan kredensial yang bocor</span></li><li><span>Iklan scam</span></li><li><span>Intelijen rekening penampung</span></li></ul>
+        </div>
+      </article>
+      <span class="mk-bridge-arrow" aria-hidden="true"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      <article class="mk-party mk-party--deep">
+        <span class="mk-party-tag">Dari dalam</span>
+        <h3>IDmeta memeriksa orangnya</h3>
+        <p>Sinyal dicocokkan dengan nasabah, akun, atau pemohon, dan Trust Flow hanya berjalan bila risikonya menuntut.</p>
+        <div class="mk-party-block">
+          <h4>Pemeriksaan</h4>
+          <ul class="mk-checks"><li><span>Pemeriksaan dokumen</span></li><li><span>Liveness dan face match</span></li><li><span>Pengecekan ke sumber pemerintah bila tersedia</span></li><li><span>Screening APU PPT dan <a href="/kyt">pemantauan transaksi</a> untuk akun yang terkait rekening penampung</span></li></ul>
+        </div>
+      </article>
+    </div>
+    <div class="mk-outcome">
+      <div class="mk-outcome-head"><h3>Hasil</h3><p>Dengan kode alasan dan satu jejak audit.</p></div>
+      <ul class="mk-outs"><li class="mk-out mk-out--1"><span class="mk-out-ic"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg></span>Izinkan</li><li class="mk-out mk-out--2"><span class="mk-out-ic"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.5-5.8M4 4v4.5h4.5"/></svg></span>Reset</li><li class="mk-out mk-out--3"><span class="mk-out-ic"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m5.7 5.7 12.6 12.6"/></svg></span>Batasi</li><li class="mk-out mk-out--4"><span class="mk-out-ic"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4.5 20.5c1-4 4-6 7.5-6s6.5 2 7.5 6"/></svg></span>Teruskan ke analis</li></ul>
+    </div>
+    <div class="mk-callout"><span class="mk-ic-sq"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4.5 6v6c0 4.5 3.2 7.8 7.5 9 4.3-1.2 7.5-4.5 7.5-9V6z"/><path d="m9 12 2 2 4-4"/></svg></span><p><strong>Nasabah yang baik tidak diperlambat:</strong> pemeriksaan tambahan dipicu oleh bukti keterpaparan, tidak diterapkan ke semua orang. Integrasi dikonfigurasi per pelanggan dan pasar.</p></div>
+  </div>
+</section>
+
+<section class="mk-band mk-band--white" id="s5" aria-labelledby="s5-title">
+  <div class="container">
+    <span class="mk-kicker">Untuk siapa</span>
+    <h2 class="mk-h2" id="s5-title">Siapa yang dilindungi Fraudphishing</h2>
+    <p class="mk-lead mk-lead--wide">IDmeta termasuk di antara penyedia yang memiliki akses terakreditasi atau resmi ke layanan verifikasi pemerintah di berbagai pasar, termasuk Australia, Indonesia, dan Filipina, dan menjalankan pengecekan ini dalam satu Trust Flow yang dapat dikonfigurasi melalui API, SDK, atau Direct Link tanpa kode. Di Indonesia, pengecekan Dukcapil dijalankan sejauh hak akses diberikan untuk kasus penggunaan Anda.</p>
+    <div class="mk-who-grid">
+      <ul class="mk-inds mk-inds--odd">
+        <li class="mk-ind"><span class="mk-ic-sq"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18M5 21V10M9.5 21V10M14.5 21V10M19 21V10M12 3l9 5H3z"/></svg></span><div><strong>Bank dan bank digital</strong><span>Phishing, aplikasi palsu, kebocoran kredensial, dan rekening penampung.</span></div></li>
+        <li class="mk-ind"><span class="mk-ic-sq"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M11 18h2"/></svg></span><div><strong>Dompet digital dan pembayaran</strong><span>Phishing lewat SMS, pengambilalihan akun, dan scam di halaman pembayaran.</span></div></li>
+        <li class="mk-ind"><span class="mk-ic-sq"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V4M4 20h16M8 16l4-5 3 3 5-6"/></svg></span><div><strong>Fintech, lending, dan kripto</strong><span>Aplikasi pinjaman palsu, peniruan, dan iklan scam investasi.</span></div></li>
+        <li class="mk-ind"><span class="mk-ic-sq"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span><div><strong>Operator telekomunikasi</strong><span>Pemalsuan pengirim, fraud registrasi SIM, dan halaman isi ulang palsu.</span></div></li>
+        <li class="mk-ind"><span class="mk-ic-sq"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4.5 6v6c0 4.5 3.2 7.8 7.5 9 4.3-1.2 7.5-4.5 7.5-9V6z"/><path d="m9 12 2 2 4-4"/></svg></span><div><strong>Pemerintah</strong><span>Portal layanan dan halaman login palsu.</span></div></li>
+      </ul>
+      <aside class="mk-local" aria-labelledby="status-title">
+        <div class="mk-local-head"><span class="mk-ic-sq"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4.5 6v6c0 4.5 3.2 7.8 7.5 9 4.3-1.2 7.5-4.5 7.5-9V6z"/><path d="m9 12 2 2 4-4"/></svg></span><div><h3 id="status-title">Status kami</h3></div></div>
+        <ul>
+          <li><span class="mk-dot"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg></span><div><span class="mk-status-k">Bersertifikat</span><strong>ISO/IEC 27001</strong></div></li>
+          <li><span class="mk-dot"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg></span><div><span class="mk-status-k">Layanan</span><strong>Terkelola, dengan pemantauan dan respons 24/7</strong></div></li>
+        </ul>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section class="mk-band mk-band--off" id="faq" aria-labelledby="faq-title">
+  <div class="container mk-faq-grid">
+    <div class="mk-faq-side">
+      <span class="mk-kicker">FAQ</span>
+      <h2 class="mk-h2" id="faq-title">Pertanyaan yang sering diajukan</h2>
+      <div class="mk-ask">
+        <h3>Masih ada pertanyaan?</h3>
+        <p>Bicarakan alur onboarding Anda dan fraud yang Anda hadapi dengan tim kami di Jakarta.</p>
+        <div class="mk-ask-ctas"><a class="mk-btn" href="/id/kontak">Jadwalkan demo</a><a class="mk-link" href="mailto:verify@idmetagroup.com">Kirim email <svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
       </div>
     </div>
-  </div>
-</section>
-<section class="fx-sec " id="s1" aria-labelledby="s1-title">
-  <div class="fx-wrap fx-grid">
-    <div class="fx-margin"><div class="fx-margin-in"><span class="fx-num"><sup>§</sup>01</span><span class="fx-k">Cakupan</span></div></div>
-    <div>
-      <h2 class="fx-h2" id="s1-title">Apa yang dilindungi Fraudphishing</h2>
-      <p class="fx-lead">Setiap kanal digital yang dipakai nasabah untuk menemukan Anda bisa ditiru oleh penipu.</p>
-      <div class="fx-cards"><article class="fx-card"><div class="fx-tag"><span>01</span><i></i></div><h3>Situs phishing</h3><p>Halaman login dan pembayaran palsu yang meniru situs Anda untuk mencuri nama pengguna, kata sandi, OTP, dan data kartu.</p></article><article class="fx-card"><div class="fx-tag"><span>02</span><i></i></div><h3>Domain tiruan dan penyalahgunaan merek</h3><p>Domain dan situs yang memakai nama atau logo Anda, dari toko palsu hingga platform investasi palsu.</p></article><article class="fx-card"><div class="fx-tag"><span>03</span><i></i></div><h3>Aplikasi palsu dan kloning</h3><p>Versi aplikasi Anda yang berbahaya atau disalin, di toko tidak resmi atau dibagikan sebagai tautan unduhan, untuk mencuri data atau kredensial.</p></article><article class="fx-card"><div class="fx-tag"><span>04</span><i></i></div><h3>Peniruan di media sosial dan eksekutif</h3><p>Akun layanan pelanggan palsu dan profil tiruan eksekutif Anda, dipakai untuk membangun kepercayaan lalu menipu.</p></article><article class="fx-card"><div class="fx-tag"><span>05</span><i></i></div><h3>Iklan scam</h3><p>Iklan di media sosial, mesin pencari, dan platform video yang memakai merek Anda, tokoh terkenal, atau nama media untuk menawarkan peluang palsu.</p></article><article class="fx-card"><div class="fx-tag"><span>06</span><i></i></div><h3>Kebocoran data</h3><p>Kode, kredensial, dan data nasabah yang terekspos di internet, ditemukan agar bisa dihapus dan akun yang terdampak dilindungi.</p></article></div>
+    <div class="mk-faq g-faq">
+      <details open><summary><span class="mk-faq-n" aria-hidden="true">01</span><span class="mk-faq-q">Apa itu perlindungan risiko digital?</span><span class="mk-faq-ic" aria-hidden="true"></span></summary><div class="mk-faq-a"><p>Perlindungan risiko digital memantau internet di luar sistem Anda untuk menemukan ancaman yang memakai merek Anda: situs phishing, domain tiruan, aplikasi palsu, akun peniru, iklan scam, dan data yang bocor. Ancaman itu lalu diturunkan dan terus dipantau agar tidak kembali.</p></div></details>
+      <details><summary><span class="mk-faq-n" aria-hidden="true">02</span><span class="mk-faq-q">Bagaimana penurunan situs phishing bekerja?</span><span class="mk-faq-ic" aria-hidden="true"></span></summary><div class="mk-faq-a"><p>Fraudphishing memastikan halamannya palsu, menyusun paket bukti berdasarkan hak Anda yang terdaftar, lalu mengirim permintaan penurunan ke penyedia hosting, registrar domain, atau platform terkait berdasarkan kuasa tertulis dari Anda. Kasus dipantau sampai kontennya hilang dan tetap diawasi setelahnya.</p></div></details>
+      <details><summary><span class="mk-faq-n" aria-hidden="true">03</span><span class="mk-faq-q">Apakah saya perlu memberi kuasa kepada IDmeta?</span><span class="mk-faq-ic" aria-hidden="true"></span></summary><div class="mk-faq-a"><p>Ya. Penurunan diajukan atas nama Anda, sehingga setiap kerja sama dimulai dengan surat kuasa dan bukti hak Anda, seperti merek dagang, domain resmi, dan akun resmi.</p></div></details>
+      <details><summary><span class="mk-faq-n" aria-hidden="true">04</span><span class="mk-faq-q">Apakah Fraudphishing menemukan aplikasi palsu?</span><span class="mk-faq-ic" aria-hidden="true"></span></summary><div class="mk-faq-a"><p>Ya. Toko aplikasi resmi dan pihak ketiga, serta tautan yang dibagikan di media sosial dan aplikasi pesan, dipindai untuk aplikasi yang meniru nama atau logo Anda, dibandingkan dengan aplikasi resmi, lalu diajukan untuk diturunkan.</p></div></details>
+      <details><summary><span class="mk-faq-n" aria-hidden="true">05</span><span class="mk-faq-q">Apakah layanan ini mencakup Bahasa Indonesia?</span><span class="mk-faq-ic" aria-hidden="true"></span></summary><div class="mk-faq-a"><p>Ya. Deteksi dan tinjauan analis dikonfigurasi per pasar, termasuk Bahasa Indonesia, sehingga kata-kata scam terdeteksi selain domain tiruan.</p></div></details>
+      <details><summary><span class="mk-faq-n" aria-hidden="true">06</span><span class="mk-faq-q">Bagaimana Fraudphishing terhubung dengan verifikasi identitas?</span><span class="mk-faq-ic" aria-hidden="true"></span></summary><div class="mk-faq-a"><p>Bila Fraudphishing menemukan sinyal yang memengaruhi nasabah atau pemohon tertentu, misalnya datanya muncul di situs phishing atau terkait rekening penampung, platform IDmeta dapat menjalankan Trust Flow tambahan dengan pemeriksaan dokumen, liveness, face match, dan sumber pemerintah bila tersedia. Integrasi dikonfigurasi per pelanggan dan pasar.</p></div></details>
     </div>
   </div>
 </section>
-<section class="fx-sec fx-ink" id="s2" aria-labelledby="s2-title">
-  <div class="fx-wrap fx-grid">
-    <div class="fx-margin"><div class="fx-margin-in"><span class="fx-num"><sup>§</sup>02</span><span class="fx-k">Cara kerja</span></div></div>
-    <div>
-      <h2 class="fx-h2" id="s2-title">Dari deteksi ke penurunan, lalu pemantauan</h2>
-      <p class="fx-lead">Deteksi otomatis menemukan kandidat; analis mengonfirmasi; penurunan diajukan lewat kanal yang tepat dengan bukti.</p>
-      <ol class="fx-steps"><li class="fx-step"><span class="fx-num">01</span><div><h3>Deteksi</h3><p>Domain yang baru didaftarkan dinilai risikonya, crawler terdistribusi menyaring web, dan mesin pencari, toko aplikasi, serta platform sosial dipindai untuk merek Anda dan tiruannya.</p></div></li><li class="fx-step"><span class="fx-num">02</span><div><h3>Verifikasi</h3><p>Tangkapan layar dibandingkan dengan halaman dan aset asli Anda menggunakan pengenalan gambar, bersama kode sumber dan data pendaftaran domain. Analis menyetujui sebelum tindakan diambil.</p></div></li><li class="fx-step"><span class="fx-num">03</span><div><h3>Berangkat dari hak Anda</h3><p>Setiap kasus dicocokkan dengan merek dagang, domain resmi, aset merek, dan akun resmi Anda, dan Anda memberi kuasa tertulis kepada IDmeta untuk bertindak atas nama Anda.</p></div></li><li class="fx-step"><span class="fx-num">04</span><div><h3>Turunkan</h3><p>Permintaan penurunan dikirim ke penyedia hosting, registrar domain, toko aplikasi, platform sosial dan pesan, serta mesin pencari, dengan dukungan penegak hukum atau perintah pengadilan bila diperlukan.</p></div></li><li class="fx-step"><span class="fx-num">05</span><div><h3>Pantau</h3><p>Situs, aplikasi, dan akun yang sudah diturunkan terus dipantau, dan domain pengganti ikut terdeteksi.</p></div></li><li class="fx-step"><span class="fx-num">06</span><div><h3>Laporkan</h3><p>Setiap kasus dicatat dalam tiket dengan stempel waktu dan paket bukti, untuk tim fraud, kepatuhan, dan audit Anda.</p></div></li></ol>
+
+<section class="mk-more" aria-labelledby="more-title">
+  <div class="container">
+    <span class="mk-kicker">Seri Bahasa Indonesia</span>
+    <h2 class="mk-h2" id="more-title">Panduan terkait</h2>
+    <div class="mk-more-grid mk-more-grid--ic">
+      <a class="mk-more-card" href="/id/strategi-anti-fraud-ojk"><span class="mk-ic-sq"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4.5 6v6c0 4.5 3.2 7.8 7.5 9 4.3-1.2 7.5-4.5 7.5-9V6z"/><path d="m9 12 2 2 4-4"/></svg></span><h3>Strategi anti fraud OJK</h3><p>Yang diwajibkan POJK 12/2024: empat pilar strategi anti fraud, fraud detection system, laporan ke OJK, dan peran verifikasi identitas dalam pencegahan dan deteksi fraud.</p><span class="mk-link">Baca panduan <svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+      <a class="mk-more-card" href="/id/serangan-deepfake-ekyc"><span class="mk-ic-sq"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8V6a2 2 0 0 1 2-2h2M16 4h2a2 2 0 0 1 2 2v2M20 16v2a2 2 0 0 1-2 2h-2M8 20H6a2 2 0 0 1-2-2v-2M9 10h.01M15 10h.01M9.5 15a3.5 3.5 0 0 0 5 0"/></svg></span><h3>Serangan deepfake pada e-KYC</h3><p>Bagaimana deepfake, serangan injeksi, dan dokumen palsu buatan AI menembus onboarding jarak jauh, apa yang diuji ISO/IEC 30107-3 dan CEN/TS 18099, dan kendali berlapis yang menghentikannya.</p><span class="mk-link">Baca panduan <svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+      <a class="mk-more-card" href="/id/ekyc-indonesia"><span class="mk-ic-sq"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2"/><path d="M6.5 16c.5-1.3 1.4-2 2.5-2s2 .7 2.5 2M14 10h4M14 13.5h3"/></svg></span><h3>e-KYC Indonesia</h3><p>Verifikasi nasabah Indonesia dengan pengecekan NIK dan KTP-el ke Dukcapil, liveness, face match, screening APU PPT, dan KYB dalam satu alur onboarding.</p><span class="mk-link">Baca panduan <svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+      <a class="mk-more-card" href="/id/uu-pdp-ekyc"><span class="mk-ic-sq"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg></span><h3>UU PDP dan e-KYC</h3><p>Arti UU PDP No. 27/2022 dan PP 33/2026 bagi e-KYC: data biometrik sebagai data spesifik, tujuan pemrosesan, hak nasabah, insiden, sanksi, dan pertanyaan untuk penyedia.</p><span class="mk-link">Baca panduan <svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
     </div>
-  </div>
-</section>
-<section class="fx-sec fx-paper2" id="s3" aria-labelledby="s3-title">
-  <div class="fx-wrap fx-grid">
-    <div class="fx-margin"><div class="fx-margin-in"><span class="fx-num"><sup>§</sup>03</span><span class="fx-k">Layanan</span></div></div>
-    <div>
-      <h2 class="fx-h2" id="s3-title">Tiga cara memakai Fraudphishing</h2>
-      <p class="fx-lead">Mulai dari perlindungan merek, lalu tambahkan layanan yang sesuai dengan pola fraud Anda.</p>
-      <div class="fx-cards"><article class="fx-card fx-card--hi"><div class="fx-tag"><span>Core</span><i></i></div><h3>Fraudphishing Core</h3><p>Deteksi dan penurunan phishing, peniruan, dan penyalahgunaan merek di web, media sosial, dan aplikasi, dengan pemantauan berkelanjutan.</p></article><article class="fx-card"><div class="fx-tag"><span>Check</span><i></i></div><h3>Fraudphishing Scam Check</h3><p>Memungkinkan masyarakat memeriksa pesan atau tautan mencurigakan, misalnya SMS yang mengaku dari bank, melalui asisten interaktif yang menjelaskan risikonya dan langkah yang perlu diambil.</p></article><article class="fx-card"><div class="fx-tag"><span>Mules</span><i></i></div><h3>Fraudphishing Mule Intelligence</h3><p>Mengungkap rekening penampung dana hasil scam dan jaringan di baliknya, agar Anda bisa bertindak atas rekening yang terkait dengan lembaga Anda.</p></article></div>
-    </div>
-  </div>
-</section>
-<section class="fx-sec " id="s4" aria-labelledby="s4-title">
-  <div class="fx-wrap fx-grid">
-    <div class="fx-margin"><div class="fx-margin-in"><span class="fx-num"><sup>§</sup>04</span><span class="fx-k">Identitas</span></div></div>
-    <div>
-      <h2 class="fx-h2" id="s4-title">Pertahanan dari luar bertemu verifikasi dari dalam</h2>
-      <p class="fx-lead">Fraudphishing melihat scam dari luar. Platform IDmeta memeriksa orangnya dari dalam.</p>
-      <div class="fx-figs"><div class="fx-fig"><span class="fx-tag">gbr. a · Dari luar</span><h3>Fraudphishing menemukan sinyal</h3><p>Situs phishing yang menangkap login nasabah, kebocoran kredensial, aplikasi palsu, atau rekening penampung.</p><dl><dt>Sinyal</dt><dd>Domain phishing dan tiruan, aplikasi palsu dan peniruan, data dan kredensial yang bocor, iklan scam, dan intelijen rekening penampung.</dd></dl></div><div class="fx-fig fx-fig--hi"><span class="fx-tag">gbr. b · Dari dalam</span><h3>IDmeta memeriksa orangnya</h3><p>Sinyal dicocokkan dengan nasabah, akun, atau pemohon, dan Trust Flow hanya berjalan bila risikonya menuntut.</p><dl><dt>Pemeriksaan</dt><dd>Pemeriksaan dokumen, liveness dan face match, serta pengecekan ke sumber pemerintah bila tersedia; screening APU PPT dan <a href="/kyt">pemantauan transaksi</a> untuk akun yang terkait rekening penampung.</dd><dt>Hasil</dt><dd>Izinkan, reset, batasi, atau teruskan ke analis, dengan kode alasan dan satu jejak audit.</dd></dl></div></div><p class="fx-quote"><strong>Nasabah yang baik tidak diperlambat:</strong> pemeriksaan tambahan dipicu oleh bukti keterpaparan, tidak diterapkan ke semua orang. Integrasi dikonfigurasi per pelanggan dan pasar.</p>
-    </div>
-  </div>
-</section>
-<section class="fx-sec fx-paper2" id="s5" aria-labelledby="s5-title">
-  <div class="fx-wrap fx-grid">
-    <div class="fx-margin"><div class="fx-margin-in"><span class="fx-num"><sup>§</sup>05</span><span class="fx-k">Untuk siapa</span></div></div>
-    <div>
-      <h2 class="fx-h2" id="s5-title">Siapa yang dilindungi Fraudphishing</h2>
-      
-      <p class="fx-access">IDmeta termasuk di antara penyedia yang memiliki akses terakreditasi atau resmi ke layanan verifikasi pemerintah di berbagai pasar, termasuk Australia, Indonesia, dan Filipina, dan menjalankan pengecekan ini dalam satu Trust Flow yang dapat dikonfigurasi melalui API, SDK, atau Direct Link tanpa kode. Di Indonesia, pengecekan Dukcapil dijalankan sejauh hak akses diberikan untuk kasus penggunaan Anda.</p><div class="fx-mods"><div><div class="fx-mod"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18M5 21V10M9.5 21V10M14.5 21V10M19 21V10M12 3l9 5H3z"/></svg><div><b>Bank dan bank digital</b><span>Phishing, aplikasi palsu, kebocoran kredensial, dan rekening penampung.</span></div></div><div class="fx-mod"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M11 18h2"/></svg><div><b>Dompet digital dan pembayaran</b><span>Phishing lewat SMS, pengambilalihan akun, dan scam di halaman pembayaran.</span></div></div><div class="fx-mod"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V4M4 20h16M8 16l4-5 3 3 5-6"/></svg><div><b>Fintech, lending, dan kripto</b><span>Aplikasi pinjaman palsu, peniruan, dan iklan scam investasi.</span></div></div><div class="fx-mod"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><div><b>Operator telekomunikasi</b><span>Pemalsuan pengirim, fraud registrasi SIM, dan halaman isi ulang palsu.</span></div></div><div class="fx-mod"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4.5 6v6c0 4.5 3.2 7.8 7.5 9 4.3-1.2 7.5-4.5 7.5-9V6z"/><path d="m9 12 2 2 4-4"/></svg><div><b>Pemerintah</b><span>Portal layanan dan halaman login palsu.</span></div></div></div><aside class="fx-stamp" aria-label="Status IDmeta"><h3>Status kami</h3><ul><li class="ok"><span>Bersertifikat</span><strong>ISO/IEC 27001</strong></li><li class="ok"><span>Layanan</span><strong>Terkelola, dengan pemantauan dan respons 24/7</strong></li></ul></aside></div>
-    </div>
-  </div>
-</section>
-<section class="fx-sec fx-ink" id="faq" aria-labelledby="faq-title">
-  <div class="fx-wrap fx-grid">
-    <div class="fx-margin"><div class="fx-margin-in"><span class="fx-num"><sup>§</sup>06</span><span class="fx-k">Pertanyaan</span></div></div>
-    <div>
-      <h2 class="fx-h2" id="faq-title">Pertanyaan yang sering diajukan</h2>
-      <div class="fx-faq"><details open><summary><span class="fx-label">T.01</span>Apa itu perlindungan risiko digital?</summary><p>Perlindungan risiko digital memantau internet di luar sistem Anda untuk menemukan ancaman yang memakai merek Anda: situs phishing, domain tiruan, aplikasi palsu, akun peniru, iklan scam, dan data yang bocor. Ancaman itu lalu diturunkan dan terus dipantau agar tidak kembali.</p></details><details><summary><span class="fx-label">T.02</span>Bagaimana penurunan situs phishing bekerja?</summary><p>Fraudphishing memastikan halamannya palsu, menyusun paket bukti berdasarkan hak Anda yang terdaftar, lalu mengirim permintaan penurunan ke penyedia hosting, registrar domain, atau platform terkait berdasarkan kuasa tertulis dari Anda. Kasus dipantau sampai kontennya hilang dan tetap diawasi setelahnya.</p></details><details><summary><span class="fx-label">T.03</span>Apakah saya perlu memberi kuasa kepada IDmeta?</summary><p>Ya. Penurunan diajukan atas nama Anda, sehingga setiap kerja sama dimulai dengan surat kuasa dan bukti hak Anda, seperti merek dagang, domain resmi, dan akun resmi.</p></details><details><summary><span class="fx-label">T.04</span>Apakah Fraudphishing menemukan aplikasi palsu?</summary><p>Ya. Toko aplikasi resmi dan pihak ketiga, serta tautan yang dibagikan di media sosial dan aplikasi pesan, dipindai untuk aplikasi yang meniru nama atau logo Anda, dibandingkan dengan aplikasi resmi, lalu diajukan untuk diturunkan.</p></details><details><summary><span class="fx-label">T.05</span>Apakah layanan ini mencakup Bahasa Indonesia?</summary><p>Ya. Deteksi dan tinjauan analis dikonfigurasi per pasar, termasuk Bahasa Indonesia, sehingga kata-kata scam terdeteksi selain domain tiruan.</p></details><details><summary><span class="fx-label">T.06</span>Bagaimana Fraudphishing terhubung dengan verifikasi identitas?</summary><p>Bila Fraudphishing menemukan sinyal yang memengaruhi nasabah atau pemohon tertentu, misalnya datanya muncul di situs phishing atau terkait rekening penampung, platform IDmeta dapat menjalankan Trust Flow tambahan dengan pemeriksaan dokumen, liveness, face match, dan sumber pemerintah bila tersedia. Integrasi dikonfigurasi per pelanggan dan pasar.</p></details></div>
-      <div class="fx-ask">Masih ada pertanyaan? Bicarakan alur onboarding Anda dan fraud yang Anda hadapi dengan tim kami di Jakarta.
-        <div class="fx-ctas"><a class="fx-btn fx-btn--solid" href="/id/kontak">Jadwalkan demo</a><a class="fx-btn fx-btn--line" href="mailto:verify@idmetagroup.com">Kirim email</a></div></div>
-    </div>
-  </div>
-</section>
-<section class="fx-sec fx-ink" aria-labelledby="more-title">
-  <div class="fx-wrap">
-    <span class="fx-k">Seri Bahasa Indonesia</span>
-    <h2 class="fx-h2" id="more-title" style="margin-top:16px;margin-bottom:40px">Panduan terkait</h2>
-    <div class="fx-related"><a class="fx-related-card" href="/id/strategi-anti-fraud-ojk"><img src="/brand_assets/forensic/thumb-account-takeover-sim-swap-fraud.jpg" width="720" height="405" alt="" loading="lazy"><div class="fx-rc"><h3>Strategi anti fraud OJK</h3><p>Yang diwajibkan POJK 12/2024: empat pilar strategi anti fraud, fraud detection system, laporan ke OJK, dan peran verifikasi identitas dalam pencegahan dan deteksi fraud.</p></div></a><a class="fx-related-card" href="/id/serangan-deepfake-ekyc"><img src="/brand_assets/forensic/thumb-deepfake-kyc-attacks.jpg" width="720" height="405" alt="" loading="lazy"><div class="fx-rc"><h3>Serangan deepfake pada e-KYC</h3><p>Bagaimana deepfake, serangan injeksi, dan dokumen palsu buatan AI menembus onboarding jarak jauh, apa yang diuji ISO/IEC 30107-3 dan CEN/TS 18099, dan kendali berlapis yang menghentikannya.</p></div></a><a class="fx-related-card" href="/id/ekyc-indonesia"><img src="/brand_assets/forensic/thumb-id-ekyc-indonesia.jpg" width="720" height="405" alt="" loading="lazy"><div class="fx-rc"><h3>e-KYC Indonesia</h3><p>Verifikasi nasabah Indonesia dengan pengecekan NIK dan KTP-el ke Dukcapil, liveness, face match, screening APU PPT, dan KYB dalam satu alur onboarding.</p></div></a><a class="fx-related-card" href="/id/uu-pdp-ekyc"><img src="/brand_assets/forensic/thumb-id-uu-pdp-ekyc.jpg" width="720" height="405" alt="" loading="lazy"><div class="fx-rc"><h3>UU PDP dan e-KYC</h3><p>Arti UU PDP No. 27/2022 dan PP 33/2026 bagi e-KYC: data biometrik sebagai data spesifik, tujuan pemrosesan, hak nasabah, insiden, sanksi, dan pertanyaan untuk penyedia.</p></div></a></div>
   </div>
 </section>
 </main>
 
-<section class="fx-cta" aria-label="Jadwalkan demo">
-  <div class="fx-wrap">
-    <span class="fx-k">Plat 04 · Pengejaran</span>
-    <h2>Pilih satu skenario scam dan lihat bukti serta responsnya</h2>
-    <p>Dua puluh menit bersama tim kami, dengan pasar dan fraud yang Anda hadapi.</p>
-    <div class="fx-ctas"><a class="fx-btn fx-btn--solid" href="/id/kontak">Jadwalkan demo <span aria-hidden="true">→</span></a><a class="fx-btn fx-btn--line" href="https://docs.idmetagroup.com">Dokumentasi developer</a></div>
-    <span class="fx-meta">IDmeta Indonesia · Noble House lantai 30, Jl. Dr. Ide Anak Agung Gde Agung Kav E.4 No. 2, Kuningan, Jakarta Selatan 12950 &nbsp;|&nbsp; <a href="mailto:verify@idmetagroup.com">verify@idmetagroup.com</a></span>
+<section class="cta-banner mk-cta" aria-label="Jadwalkan demo">
+  <div class="container">
+    <div class="cta-inner">
+      <img src="/brand_assets/IDmeta - Primary Logo Reverse.svg" alt="IDmeta">
+      <h2>Pilih satu skenario scam dan lihat bukti serta responsnya</h2>
+      <p>Dua puluh menit bersama tim kami, dengan pasar dan fraud yang Anda hadapi.</p>
+      <div class="cta-buttons">
+        <a href="/id/kontak" class="btn-primary-lg">Jadwalkan demo <span aria-hidden="true">→</span></a>
+        <a href="https://docs.idmetagroup.com" class="btn-outline-lg">Dokumentasi developer</a>
+      </div>
+      <p class="mk-cta-meta">IDmeta Indonesia · Noble House lantai 30, Jl. Dr. Ide Anak Agung Gde Agung Kav E.4 No. 2, Kuningan, Jakarta Selatan 12950 &nbsp;|&nbsp; <a href="mailto:verify@idmetagroup.com">verify@idmetagroup.com</a></p>
+    </div>
   </div>
 </section>
 

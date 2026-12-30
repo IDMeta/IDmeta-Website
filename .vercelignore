@@ -1,0 +1,11 @@
+# Internal design and product notes: kept in Git, never published
+/PRODUCT.md
+/DESIGN.md
+/.impeccable
+
+# Repeated from .gitignore: Vercel CLI deploys can ignore .gitignore once this file exists
+node_modules/
+.DS_Store
+temporary screenshots/
+.env
+.vercel

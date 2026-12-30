@@ -37,11 +37,12 @@
 <link rel="icon" href="/favicon/favicon.ico" sizes="any">
 <link rel="icon" type="image/svg+xml" href="/favicon/favicon.svg">
 <link rel="apple-touch-icon" href="/favicon/apple-touch-icon.png">
-<link rel="preload" href="/fonts/URWGothic-Book.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/fonts/URWGothic-Demi.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" as="image" href="/brand_assets/forensic/hero-fraudphishing.jpg" imagesrcset="/brand_assets/forensic/hero-fraudphishing-1200.jpg 1200w, /brand_assets/forensic/hero-fraudphishing.jpg 2400w" imagesizes="100vw">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/styles.css">
-<link rel="stylesheet" href="/forensic.css">
+<link rel="stylesheet" href="/guides.css">
+<link rel="stylesheet" href="/market.css">
 <script src="/scripts.js" defer></script>
 <script type="application/ld+json">
 {
@@ -205,111 +206,265 @@
 }
 </script>
 </head>
-<body data-page="dossier">
+<body data-page="guide">
 
 <nav></nav>
 
-<header class="fx-hero">
-  <img class="fx-hero-art" src="/brand_assets/forensic/hero-fraudphishing.jpg" srcset="/brand_assets/forensic/hero-fraudphishing-1200.jpg 1200w, /brand_assets/forensic/hero-fraudphishing.jpg 2400w" sizes="100vw" width="2400" height="1100" alt="A radar sweep over thousands of domains, with lookalikes marked and crossed out." fetchpriority="high">
-  <div class="fx-hero-body"><div class="fx-wrap"><div class="fx-hero-col">
-    <span class="fx-plate-no">Plate 04 · Pursuit</span>
+<header class="g-hero">
+  <div class="container">
     <h1><em>Fraudphishing</em>: find the scams using your name, and take them down</h1>
     <p>Somewhere right now there&#x27;s probably a fake login page, app or ad wearing your brand. Fraudphishing finds them, gets them taken down, keeps watching, and tells your identity checks which customers may have been caught.</p>
-    <div class="fx-ctas"><a class="fx-btn fx-btn--solid" href="/contact">Book a demo <span aria-hidden="true">→</span></a><a class="fx-btn fx-btn--line" href="https://docs.idmetagroup.com">Developer docs</a></div>
-    <span class="fx-meta">Updated 29 December 2026 · IDmeta · <a href="/id/fraudphishing" hreflang="id" lang="id">Baca dalam Bahasa Indonesia</a></span>
-  </div></div></div>
+    <div class="g-ctas"><a class="btn-primary-lg" href="/contact">Book a demo <span aria-hidden="true">→</span></a><a class="btn-outline-lg" href="https://docs.idmetagroup.com">Developer docs</a></div>
+  </div>
 </header>
 
-<main>
-<section class="fx-sec" aria-labelledby="short-answer">
-  <div class="fx-wrap fx-grid">
-    <div class="fx-margin"><div class="fx-margin-in"><span class="fx-num"><sup>§</sup>00</span><span class="fx-k">In brief</span></div></div>
-    <div>
-      <h2 class="fx-h2" id="short-answer">The short answer</h2>
-      <div class="fx-answer">
-        <p class="fx-lede">Fraudphishing is IDmeta's digital risk protection service. It watches the web, app stores, social media and search engines for <b>phishing sites, lookalike domains, fake apps and scam ads</b>, and for accounts pretending to be your brand or your executives. Each find is confirmed by visual matching and an analyst, then taken down through the host, registrar or platform, under a written authorisation from you. Monitoring continues in case the same scam pops up again. Because it sits alongside IDmeta's identity platform, outside signals, such as a customer's details turning up on a phishing site, can trigger an extra identity check before that account is used.</p>
-        <aside class="fx-glance" aria-label="At a glance"><p class="fx-glance-k"><span>At a glance</span><span>Plate 04</span></p><dl><div><dt>Service</dt><dd>Managed, monitored 24/7</dd></div><div><dt>Watches</dt><dd><span class="fx-chip">Web</span><span class="fx-chip">Apps</span><span class="fx-chip">Social</span><span class="fx-chip">Search</span></dd></div><div><dt>Markets</dt><dd>AU · SG · MY · PH · ID</dd></div><div><dt>Languages</dt><dd>English, Bahasa Indonesia, Bahasa Melayu, Filipino, Chinese</dd></div></dl></aside>
+<main class="mk">
+
+<section class="mk-intro" aria-labelledby="short-answer">
+  <div class="container mk-intro-grid">
+    <div class="mk-answer">
+      <h2 class="mk-pill" id="short-answer"><span class="mk-pill-ic"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg></span>The short answer</h2>
+      <p>Fraudphishing is IDmeta's digital risk protection service. It watches the web, app stores, social media and search engines for <strong class="mk-hl">phishing sites, lookalike domains, fake apps and scam ads</strong>, and for accounts pretending to be your brand or your executives. Each find is confirmed by visual matching and an analyst, then taken down through the host, registrar or platform, under a written authorisation from you. Monitoring continues in case the same scam pops up again. Because it sits alongside IDmeta's identity platform, outside signals, such as a customer's details turning up on a phishing site, can trigger an extra identity check before that account is used.</p>
+    </div>
+    <aside class="mk-glance" aria-label="At a glance">
+      <p class="mk-glance-k">At a glance</p>
+      <dl>
+        <div class="mk-glance-row"><dt>Service</dt><dd>Managed, monitored 24/7</dd></div>
+        <div class="mk-glance-row"><dt>Watches</dt><dd class="mk-chips"><span>Web</span><span>Apps</span><span>Social</span><span>Search</span></dd></div>
+        <div class="mk-glance-row"><dt>Markets</dt><dd>AU · SG · MY · PH · ID</dd></div>
+        <div class="mk-glance-row"><dt>Languages</dt><dd>English, Bahasa Indonesia, Bahasa Melayu, Filipino, Chinese</dd></div>
+      </dl>
+    </aside>
+  </div>
+</section>
+
+<section class="mk-band mk-band--off" id="s1" aria-labelledby="s1-title">
+  <div class="container">
+    <div class="mk-head-split">
+      <div>
+        <span class="mk-kicker">Coverage</span>
+        <h2 class="mk-h2" id="s1-title">What Fraudphishing protects</h2>
+      </div>
+      <p class="mk-lead">Every place your customers go to find you is a place someone can pretend to be you.</p>
+    </div>
+    <div class="mk-reg-grid mk-threats">
+      <article class="mk-reg-card">
+        <div class="mk-reg-top"><span class="mk-ic-sq"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M8 14.5h8"/></svg></span><span class="mk-step-n" aria-hidden="true">01</span></div>
+        <h3>Phishing sites</h3>
+        <p>Fake login and payment pages that copy yours to steal usernames, passwords, OTPs and card details.</p>
+      </article>
+      <article class="mk-reg-card">
+        <div class="mk-reg-top"><span class="mk-ic-sq"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></span><span class="mk-step-n" aria-hidden="true">02</span></div>
+        <h3>Lookalike domains and brand abuse</h3>
+        <p>Domains and sites using your name or logo, from fake shops to fake investment platforms.</p>
+      </article>
+      <article class="mk-reg-card">
+        <div class="mk-reg-top"><span class="mk-ic-sq"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M11 18h2"/></svg></span><span class="mk-step-n" aria-hidden="true">03</span></div>
+        <h3>Fake and cloned apps</h3>
+        <p>Malicious or copied versions of your app on unofficial stores or shared as download links, built to steal data or logins.</p>
+      </article>
+      <article class="mk-reg-card">
+        <div class="mk-reg-top"><span class="mk-ic-sq"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4.5 20.5c1-4 4-6 7.5-6s6.5 2 7.5 6"/></svg></span><span class="mk-step-n" aria-hidden="true">04</span></div>
+        <h3>Fake social and executive accounts</h3>
+        <p>Bogus customer-service accounts and copies of your executives' profiles, used to build trust and then scam.</p>
+      </article>
+      <article class="mk-reg-card">
+        <div class="mk-reg-top"><span class="mk-ic-sq"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10v4h3l8 4.5v-13L7 10zM18.5 9.5a4 4 0 0 1 0 5"/></svg></span><span class="mk-step-n" aria-hidden="true">05</span></div>
+        <h3>Scam ads</h3>
+        <p>Ads on social media, search and video platforms that use your brand, a celebrity or a news masthead to push fake opportunities.</p>
+      </article>
+      <article class="mk-reg-card">
+        <div class="mk-reg-top"><span class="mk-ic-sq"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 7.6-1.7"/></svg></span><span class="mk-step-n" aria-hidden="true">06</span></div>
+        <h3>Leaked data</h3>
+        <p>Code, credentials and customer data exposed online, found so it can be removed and the affected accounts protected.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="mk-band mk-band--deep" id="s2" aria-labelledby="s2-title">
+  <div class="container">
+    <div class="mk-flow-head">
+      <span class="mk-kicker">How it works</span>
+      <h2 class="mk-h2" id="s2-title">From detection to takedown, and then watching</h2>
+      <p class="mk-lead">Automation finds candidates; analysts confirm them; takedowns go through the right channel with evidence attached.</p>
+    </div>
+    <ol class="mk-steps">
+      <li class="mk-step">
+        <span class="mk-step-ic"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></span>
+        <span class="mk-step-n">01</span>
+        <h3>Detect</h3>
+        <p>Newly registered domains are risk-scored, distributed crawlers sweep the web, and search engines, app stores and social platforms are scanned for your brand and its imitations.</p>
+      </li>
+      <li class="mk-step">
+        <span class="mk-step-ic"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4.5 6v6c0 4.5 3.2 7.8 7.5 9 4.3-1.2 7.5-4.5 7.5-9V6z"/><path d="m9 12 2 2 4-4"/></svg></span>
+        <span class="mk-step-n">02</span>
+        <h3>Verify</h3>
+        <p>Screenshots are compared with your real pages and assets using image recognition, along with source code and domain registration data. An analyst signs off before anything happens.</p>
+      </li>
+      <li class="mk-step">
+        <span class="mk-step-ic"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2"/><path d="M6.5 16c.5-1.3 1.4-2 2.5-2s2 .7 2.5 2M14 10h4M14 13.5h3"/></svg></span>
+        <span class="mk-step-n">03</span>
+        <h3>Start from your rights</h3>
+        <p>Each case is matched to your trademarks, official domains, brand assets and official accounts, and you give IDmeta written authorisation to act for you.</p>
+      </li>
+      <li class="mk-step">
+        <span class="mk-step-ic"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m5.7 5.7 12.6 12.6"/></svg></span>
+        <span class="mk-step-n">04</span>
+        <h3>Take down</h3>
+        <p>Requests go to hosting providers, domain registrars, app stores, social and messaging platforms and search engines, backed by law enforcement or court orders where needed.</p>
+      </li>
+      <li class="mk-step">
+        <span class="mk-step-ic"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></span>
+        <span class="mk-step-n">05</span>
+        <h3>Keep watching</h3>
+        <p>Sites, apps and accounts that come down stay monitored, and replacement domains get caught too.</p>
+      </li>
+      <li class="mk-step">
+        <span class="mk-step-ic"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg></span>
+        <span class="mk-step-n">06</span>
+        <h3>Report</h3>
+        <p>Every case is logged in a time-stamped ticket with an evidence pack, ready for your fraud, compliance and audit teams.</p>
+      </li>
+    </ol>
+    <div class="mk-loop" aria-hidden="true"><span><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.5-5.8M4 4v4.5h4.5"/></svg>Replacement domains get caught too</span></div>
+  </div>
+</section>
+
+<section class="mk-band mk-band--white" id="s3" aria-labelledby="s3-title">
+  <div class="container">
+    <span class="mk-kicker">Services</span>
+    <h2 class="mk-h2" id="s3-title">Three ways to use Fraudphishing</h2>
+    <p class="mk-lead">Start with brand protection, then add what fits your fraud patterns.</p>
+    <div class="mk-src-grid mk-src-grid--two">
+      <article class="mk-src mk-src--feature">
+        <span class="mk-ribbon">★ Core</span>
+        <div class="mk-src-head"><span class="mk-ic-sq"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4.5 6v6c0 4.5 3.2 7.8 7.5 9 4.3-1.2 7.5-4.5 7.5-9V6z"/><path d="m9 12 2 2 4-4"/></svg></span><h3>Fraudphishing Core</h3></div>
+        <p class="mk-src-text">Detection and takedown of phishing, impersonation and brand abuse across the web, social media and apps, with ongoing monitoring.</p>
+        <ul class="mk-accepts"><li>Web</li><li>Social media</li><li>Apps</li></ul>
+      </article>
+      <article class="mk-src">
+        <div class="mk-src-head"><span class="mk-ic-sq"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H10l-5 4v-4H4z"/><path d="M9.8 9a2.2 2.2 0 1 1 2.9 2.1c-.5.2-.7.5-.7 1M12 13.6h.01"/></svg></span><h3>Fraudphishing Scam Check</h3></div>
+        <p class="mk-src-text">Lets the public check a suspicious message or link, such as an SMS claiming to be from their bank, through an assistant that explains the risk and what to do.</p>
+      </article>
+      <article class="mk-src">
+        <div class="mk-src-head"><span class="mk-ic-sq"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="5" r="2.5"/><circle cx="5" cy="18" r="2.5"/><circle cx="19" cy="18" r="2.5"/><path d="m10.8 7.2-4.6 8.6M13.2 7.2l4.6 8.6M7.5 18h9"/></svg></span><h3>Fraudphishing Mule Intelligence</h3></div>
+        <p class="mk-src-text">Uncovers the accounts that receive scam proceeds and the networks behind them, so you can act on accounts linked to your institution.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="mk-band mk-band--off" id="s4" aria-labelledby="s4-title">
+  <div class="container">
+    <div class="mk-head-split">
+      <div>
+        <span class="mk-kicker">Identity</span>
+        <h2 class="mk-h2" id="s4-title">Outside-in defence meets inside-out verification</h2>
+      </div>
+      <p class="mk-lead">Fraudphishing sees the scam from the outside. The IDmeta platform checks the person from the inside.</p>
+    </div>
+    <div class="mk-bridge">
+      <article class="mk-party">
+        <span class="mk-party-tag">From outside</span>
+        <h3>Fraudphishing spots the signal</h3>
+        <p>A phishing site capturing customer logins, a credential leak, a fake app, a mule account.</p>
+        <div class="mk-party-block">
+          <h4>Signals</h4>
+          <ul class="mk-signals"><li><span>Phishing and lookalike domains</span></li><li><span>Fake apps and impersonation</span></li><li><span>Leaked data and credentials</span></li><li><span>Scam ads</span></li><li><span>Mule account intelligence</span></li></ul>
+        </div>
+      </article>
+      <span class="mk-bridge-arrow" aria-hidden="true"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      <article class="mk-party mk-party--deep">
+        <span class="mk-party-tag">From inside</span>
+        <h3>IDmeta checks the person</h3>
+        <p>The signal is matched to a customer, account or applicant, and a Trust Flow runs only when the risk calls for it.</p>
+        <div class="mk-party-block">
+          <h4>Checks</h4>
+          <ul class="mk-checks"><li><span>Document checks</span></li><li><span>Liveness and face match</span></li><li><span>Government-source checks where available</span></li><li><span>AML screening and <a href="/kyt">transaction monitoring</a> for accounts linked to mules</span></li></ul>
+        </div>
+      </article>
+    </div>
+    <div class="mk-outcome">
+      <div class="mk-outcome-head"><h3>Outcome</h3><p>With reason codes and one audit trail.</p></div>
+      <ul class="mk-outs"><li class="mk-out mk-out--1"><span class="mk-out-ic"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg></span>Allow</li><li class="mk-out mk-out--2"><span class="mk-out-ic"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.5-5.8M4 4v4.5h4.5"/></svg></span>Reset</li><li class="mk-out mk-out--3"><span class="mk-out-ic"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m5.7 5.7 12.6 12.6"/></svg></span>Restrict</li><li class="mk-out mk-out--4"><span class="mk-out-ic"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4.5 20.5c1-4 4-6 7.5-6s6.5 2 7.5 6"/></svg></span>Send to an analyst</li></ul>
+    </div>
+    <div class="mk-callout"><span class="mk-ic-sq"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4.5 6v6c0 4.5 3.2 7.8 7.5 9 4.3-1.2 7.5-4.5 7.5-9V6z"/><path d="m9 12 2 2 4-4"/></svg></span><p><strong>Good customers aren't slowed down:</strong> extra checks are triggered by evidence of exposure, not applied to everyone. The integration is configured per customer and market.</p></div>
+  </div>
+</section>
+
+<section class="mk-band mk-band--white" id="s5" aria-labelledby="s5-title">
+  <div class="container">
+    <span class="mk-kicker">Who it&#x27;s for</span>
+    <h2 class="mk-h2" id="s5-title">Who Fraudphishing protects</h2>
+    <p class="mk-lead mk-lead--wide">IDmeta is among the providers with accredited or authorised access to government verification services across markets including Australia, Indonesia and the Philippines, and runs these checks in one configurable Trust Flow by API, SDK or no-code Direct Link.</p>
+    <div class="mk-who-grid">
+      <ul class="mk-inds mk-inds--odd">
+        <li class="mk-ind"><span class="mk-ic-sq"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18M5 21V10M9.5 21V10M14.5 21V10M19 21V10M12 3l9 5H3z"/></svg></span><div><strong>Banks and digital banks</strong><span>Phishing, fake apps, credential leaks and mule accounts.</span></div></li>
+        <li class="mk-ind"><span class="mk-ic-sq"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M11 18h2"/></svg></span><div><strong>E-wallets and payments</strong><span>SMS phishing, account takeover and scams on payment pages.</span></div></li>
+        <li class="mk-ind"><span class="mk-ic-sq"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V4M4 20h16M8 16l4-5 3 3 5-6"/></svg></span><div><strong>Fintech, lending and crypto</strong><span>Fake loan apps, impersonation and investment scam ads.</span></div></li>
+        <li class="mk-ind"><span class="mk-ic-sq"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span><div><strong>Telcos</strong><span>Sender spoofing, SIM registration fraud and fake top-up pages.</span></div></li>
+        <li class="mk-ind"><span class="mk-ic-sq"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4.5 6v6c0 4.5 3.2 7.8 7.5 9 4.3-1.2 7.5-4.5 7.5-9V6z"/><path d="m9 12 2 2 4-4"/></svg></span><div><strong>Government</strong><span>Fake service portals and login pages.</span></div></li>
+      </ul>
+      <aside class="mk-local" aria-labelledby="status-title">
+        <div class="mk-local-head"><span class="mk-ic-sq"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4.5 6v6c0 4.5 3.2 7.8 7.5 9 4.3-1.2 7.5-4.5 7.5-9V6z"/><path d="m9 12 2 2 4-4"/></svg></span><div><h3 id="status-title">Where we stand</h3></div></div>
+        <ul>
+          <li><span class="mk-dot"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg></span><div><span class="mk-status-k">Certified</span><strong>ISO/IEC 27001</strong></div></li>
+          <li><span class="mk-dot"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg></span><div><span class="mk-status-k">Service</span><strong>Managed, with 24/7 monitoring and response</strong></div></li>
+        </ul>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section class="mk-band mk-band--off" id="faq" aria-labelledby="faq-title">
+  <div class="container mk-faq-grid">
+    <div class="mk-faq-side">
+      <span class="mk-kicker">FAQ</span>
+      <h2 class="mk-h2" id="faq-title">Frequently asked questions</h2>
+      <div class="mk-ask">
+        <h3>Still have a question?</h3>
+        <p>Talk it through with our team, using your own markets and use case.</p>
+        <div class="mk-ask-ctas"><a class="mk-btn" href="/contact">Book a demo</a><a class="mk-link" href="mailto:verify@idmetagroup.com">Email us <svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
       </div>
     </div>
-  </div>
-</section>
-<section class="fx-sec " id="s1" aria-labelledby="s1-title">
-  <div class="fx-wrap fx-grid">
-    <div class="fx-margin"><div class="fx-margin-in"><span class="fx-num"><sup>§</sup>01</span><span class="fx-k">Coverage</span></div></div>
-    <div>
-      <h2 class="fx-h2" id="s1-title">What Fraudphishing protects</h2>
-      <p class="fx-lead">Every place your customers go to find you is a place someone can pretend to be you.</p>
-      <div class="fx-cards"><article class="fx-card"><div class="fx-tag"><span>01</span><i></i></div><h3>Phishing sites</h3><p>Fake login and payment pages that copy yours to steal usernames, passwords, OTPs and card details.</p></article><article class="fx-card"><div class="fx-tag"><span>02</span><i></i></div><h3>Lookalike domains and brand abuse</h3><p>Domains and sites using your name or logo, from fake shops to fake investment platforms.</p></article><article class="fx-card"><div class="fx-tag"><span>03</span><i></i></div><h3>Fake and cloned apps</h3><p>Malicious or copied versions of your app on unofficial stores or shared as download links, built to steal data or logins.</p></article><article class="fx-card"><div class="fx-tag"><span>04</span><i></i></div><h3>Fake social and executive accounts</h3><p>Bogus customer-service accounts and copies of your executives' profiles, used to build trust and then scam.</p></article><article class="fx-card"><div class="fx-tag"><span>05</span><i></i></div><h3>Scam ads</h3><p>Ads on social media, search and video platforms that use your brand, a celebrity or a news masthead to push fake opportunities.</p></article><article class="fx-card"><div class="fx-tag"><span>06</span><i></i></div><h3>Leaked data</h3><p>Code, credentials and customer data exposed online, found so it can be removed and the affected accounts protected.</p></article></div>
+    <div class="mk-faq g-faq">
+      <details open><summary><span class="mk-faq-n" aria-hidden="true">01</span><span class="mk-faq-q">What is digital risk protection?</span><span class="mk-faq-ic" aria-hidden="true"></span></summary><div class="mk-faq-a"><p>It&#x27;s watching the internet outside your own systems for threats that use your brand (phishing sites, lookalike domains, fake apps, impersonation accounts, scam ads and leaked data), then getting them taken down and keeping an eye out for their return.</p></div></details>
+      <details><summary><span class="mk-faq-n" aria-hidden="true">02</span><span class="mk-faq-q">How does phishing site takedown work?</span><span class="mk-faq-ic" aria-hidden="true"></span></summary><div class="mk-faq-a"><p>Fraudphishing confirms the page is fake, builds an evidence pack from your registered rights, and sends a takedown request to the host, registrar or platform under your written authorisation. The case is tracked until the content is gone and monitored afterwards.</p></div></details>
+      <details><summary><span class="mk-faq-n" aria-hidden="true">03</span><span class="mk-faq-q">Do I need to authorise IDmeta?</span><span class="mk-faq-ic" aria-hidden="true"></span></summary><div class="mk-faq-a"><p>Yes. Takedowns are filed on your behalf, so each engagement starts with a letter of authorisation and proof of your rights, such as trademarks, official domains and official accounts.</p></div></details>
+      <details><summary><span class="mk-faq-n" aria-hidden="true">04</span><span class="mk-faq-q">Does Fraudphishing find fake apps?</span><span class="mk-faq-ic" aria-hidden="true"></span></summary><div class="mk-faq-a"><p>Yes. Official and third-party app stores, plus links shared on social and messaging apps, are scanned for apps using your name or logo, compared with your official app and submitted for takedown.</p></div></details>
+      <details><summary><span class="mk-faq-n" aria-hidden="true">05</span><span class="mk-faq-q">Which markets and languages does it cover?</span><span class="mk-faq-ic" aria-hidden="true"></span></summary><div class="mk-faq-a"><p>Australia, Singapore, Malaysia, the Philippines and Indonesia. Detection and analyst review are set up per market, in English, Bahasa Indonesia, Bahasa Melayu, Filipino and Chinese, so scam wording gets caught as well as lookalike domains.</p></div></details>
+      <details><summary><span class="mk-faq-n" aria-hidden="true">06</span><span class="mk-faq-q">How does Fraudphishing connect to identity verification?</span><span class="mk-faq-ic" aria-hidden="true"></span></summary><div class="mk-faq-a"><p>When it finds a signal that affects a particular customer or applicant, such as their details on a phishing site or a link to a mule account, the IDmeta platform can run an extra Trust Flow with document checks, liveness, face match and government sources where available. The integration is configured per customer and market.</p></div></details>
     </div>
   </div>
 </section>
-<section class="fx-sec fx-ink" id="s2" aria-labelledby="s2-title">
-  <div class="fx-wrap fx-grid">
-    <div class="fx-margin"><div class="fx-margin-in"><span class="fx-num"><sup>§</sup>02</span><span class="fx-k">How it works</span></div></div>
-    <div>
-      <h2 class="fx-h2" id="s2-title">From detection to takedown, and then watching</h2>
-      <p class="fx-lead">Automation finds candidates; analysts confirm them; takedowns go through the right channel with evidence attached.</p>
-      <ol class="fx-steps"><li class="fx-step"><span class="fx-num">01</span><div><h3>Detect</h3><p>Newly registered domains are risk-scored, distributed crawlers sweep the web, and search engines, app stores and social platforms are scanned for your brand and its imitations.</p></div></li><li class="fx-step"><span class="fx-num">02</span><div><h3>Verify</h3><p>Screenshots are compared with your real pages and assets using image recognition, along with source code and domain registration data. An analyst signs off before anything happens.</p></div></li><li class="fx-step"><span class="fx-num">03</span><div><h3>Start from your rights</h3><p>Each case is matched to your trademarks, official domains, brand assets and official accounts, and you give IDmeta written authorisation to act for you.</p></div></li><li class="fx-step"><span class="fx-num">04</span><div><h3>Take down</h3><p>Requests go to hosting providers, domain registrars, app stores, social and messaging platforms and search engines, backed by law enforcement or court orders where needed.</p></div></li><li class="fx-step"><span class="fx-num">05</span><div><h3>Keep watching</h3><p>Sites, apps and accounts that come down stay monitored, and replacement domains get caught too.</p></div></li><li class="fx-step"><span class="fx-num">06</span><div><h3>Report</h3><p>Every case is logged in a time-stamped ticket with an evidence pack, ready for your fraud, compliance and audit teams.</p></div></li></ol>
+
+<section class="mk-more" aria-labelledby="more-title">
+  <div class="container">
+    <span class="mk-kicker">Keep reading</span>
+    <h2 class="mk-h2" id="more-title">Related guides</h2>
+    <div class="mk-more-grid mk-more-grid--ic">
+      <a class="mk-more-card" href="/account-takeover-sim-swap-fraud"><span class="mk-ic-sq"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l4 4v14H7z"/><path d="M10 12h5v5h-5z"/></svg></span><h3>Account takeover</h3><p>SIM swaps, SMS codes and what BNM, BSP and ACMA now require.</p><span class="mk-link">Read guide <svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+      <a class="mk-more-card" href="/deepfake-kyc-attacks"><span class="mk-ic-sq"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8V6a2 2 0 0 1 2-2h2M16 4h2a2 2 0 0 1 2 2v2M20 16v2a2 2 0 0 1-2 2h-2M8 20H6a2 2 0 0 1-2-2v-2M9 10h.01M15 10h.01M9.5 15a3.5 3.5 0 0 0 5 0"/></svg></span><h3>Deepfake attacks on eKYC</h3><p>Presentation, injection and fake-ID attacks, and the checks that stop them.</p><span class="mk-link">Read guide <svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+      <a class="mk-more-card" href="/stolen-id-documents-data-breach"><span class="mk-ic-sq"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2"/><path d="M6.5 16c.5-1.3 1.4-2 2.5-2s2 .7 2.5 2M14 10h4M14 13.5h3"/></svg></span><h3>Stolen ID documents</h3><p>Why matching details aren&#x27;t proof after a breach.</p><span class="mk-link">Read guide <svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+      <a class="mk-more-card" href="/kyt"><span class="mk-ic-sq"><svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h4l2.5-6 5 12 2.5-6h4"/></svg></span><h3>IDmeta KYT</h3><p>Explainable transaction monitoring for banks.</p><span class="mk-link">Explore <svg class="mk-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
     </div>
-  </div>
-</section>
-<section class="fx-sec fx-paper2" id="s3" aria-labelledby="s3-title">
-  <div class="fx-wrap fx-grid">
-    <div class="fx-margin"><div class="fx-margin-in"><span class="fx-num"><sup>§</sup>03</span><span class="fx-k">Services</span></div></div>
-    <div>
-      <h2 class="fx-h2" id="s3-title">Three ways to use Fraudphishing</h2>
-      <p class="fx-lead">Start with brand protection, then add what fits your fraud patterns.</p>
-      <div class="fx-cards"><article class="fx-card fx-card--hi"><div class="fx-tag"><span>Core</span><i></i></div><h3>Fraudphishing Core</h3><p>Detection and takedown of phishing, impersonation and brand abuse across the web, social media and apps, with ongoing monitoring.</p></article><article class="fx-card"><div class="fx-tag"><span>Check</span><i></i></div><h3>Fraudphishing Scam Check</h3><p>Lets the public check a suspicious message or link, such as an SMS claiming to be from their bank, through an assistant that explains the risk and what to do.</p></article><article class="fx-card"><div class="fx-tag"><span>Mules</span><i></i></div><h3>Fraudphishing Mule Intelligence</h3><p>Uncovers the accounts that receive scam proceeds and the networks behind them, so you can act on accounts linked to your institution.</p></article></div>
-    </div>
-  </div>
-</section>
-<section class="fx-sec " id="s4" aria-labelledby="s4-title">
-  <div class="fx-wrap fx-grid">
-    <div class="fx-margin"><div class="fx-margin-in"><span class="fx-num"><sup>§</sup>04</span><span class="fx-k">Identity</span></div></div>
-    <div>
-      <h2 class="fx-h2" id="s4-title">Outside-in defence meets inside-out verification</h2>
-      <p class="fx-lead">Fraudphishing sees the scam from the outside. The IDmeta platform checks the person from the inside.</p>
-      <div class="fx-figs"><div class="fx-fig"><span class="fx-tag">fig. a · From outside</span><h3>Fraudphishing spots the signal</h3><p>A phishing site capturing customer logins, a credential leak, a fake app, a mule account.</p><dl><dt>Signals</dt><dd>Phishing and lookalike domains, fake apps and impersonation, leaked data and credentials, scam ads, and mule account intelligence.</dd></dl></div><div class="fx-fig fx-fig--hi"><span class="fx-tag">fig. b · From inside</span><h3>IDmeta checks the person</h3><p>The signal is matched to a customer, account or applicant, and a Trust Flow runs only when the risk calls for it.</p><dl><dt>Checks</dt><dd>Document checks, liveness and face match, and government-source checks where available; AML screening and <a href="/kyt">transaction monitoring</a> for accounts linked to mules.</dd><dt>Outcome</dt><dd>Allow, reset, restrict or send to an analyst, with reason codes and one audit trail.</dd></dl></div></div><p class="fx-quote"><strong>Good customers aren't slowed down:</strong> extra checks are triggered by evidence of exposure, not applied to everyone. The integration is configured per customer and market.</p>
-    </div>
-  </div>
-</section>
-<section class="fx-sec fx-paper2" id="s5" aria-labelledby="s5-title">
-  <div class="fx-wrap fx-grid">
-    <div class="fx-margin"><div class="fx-margin-in"><span class="fx-num"><sup>§</sup>05</span><span class="fx-k">Who it&#x27;s for</span></div></div>
-    <div>
-      <h2 class="fx-h2" id="s5-title">Who Fraudphishing protects</h2>
-      
-      <p class="fx-access">IDmeta is among the providers with accredited or authorised access to government verification services across markets including Australia, Indonesia and the Philippines, and runs these checks in one configurable Trust Flow by API, SDK or no-code Direct Link.</p><div class="fx-mods"><div><div class="fx-mod"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18M5 21V10M9.5 21V10M14.5 21V10M19 21V10M12 3l9 5H3z"/></svg><div><b>Banks and digital banks</b><span>Phishing, fake apps, credential leaks and mule accounts.</span></div></div><div class="fx-mod"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M11 18h2"/></svg><div><b>E-wallets and payments</b><span>SMS phishing, account takeover and scams on payment pages.</span></div></div><div class="fx-mod"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V4M4 20h16M8 16l4-5 3 3 5-6"/></svg><div><b>Fintech, lending and crypto</b><span>Fake loan apps, impersonation and investment scam ads.</span></div></div><div class="fx-mod"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><div><b>Telcos</b><span>Sender spoofing, SIM registration fraud and fake top-up pages.</span></div></div><div class="fx-mod"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4.5 6v6c0 4.5 3.2 7.8 7.5 9 4.3-1.2 7.5-4.5 7.5-9V6z"/><path d="m9 12 2 2 4-4"/></svg><div><b>Government</b><span>Fake service portals and login pages.</span></div></div></div><aside class="fx-stamp" aria-label="IDmeta status"><h3>Where we stand</h3><ul><li class="ok"><span>Certified</span><strong>ISO/IEC 27001</strong></li><li class="ok"><span>Service</span><strong>Managed, with 24/7 monitoring and response</strong></li></ul></aside></div>
-    </div>
-  </div>
-</section>
-<section class="fx-sec fx-ink" id="faq" aria-labelledby="faq-title">
-  <div class="fx-wrap fx-grid">
-    <div class="fx-margin"><div class="fx-margin-in"><span class="fx-num"><sup>§</sup>06</span><span class="fx-k">Questions</span></div></div>
-    <div>
-      <h2 class="fx-h2" id="faq-title">Frequently asked questions</h2>
-      <div class="fx-faq"><details open><summary><span class="fx-label">Q.01</span>What is digital risk protection?</summary><p>It&#x27;s watching the internet outside your own systems for threats that use your brand (phishing sites, lookalike domains, fake apps, impersonation accounts, scam ads and leaked data), then getting them taken down and keeping an eye out for their return.</p></details><details><summary><span class="fx-label">Q.02</span>How does phishing site takedown work?</summary><p>Fraudphishing confirms the page is fake, builds an evidence pack from your registered rights, and sends a takedown request to the host, registrar or platform under your written authorisation. The case is tracked until the content is gone and monitored afterwards.</p></details><details><summary><span class="fx-label">Q.03</span>Do I need to authorise IDmeta?</summary><p>Yes. Takedowns are filed on your behalf, so each engagement starts with a letter of authorisation and proof of your rights, such as trademarks, official domains and official accounts.</p></details><details><summary><span class="fx-label">Q.04</span>Does Fraudphishing find fake apps?</summary><p>Yes. Official and third-party app stores, plus links shared on social and messaging apps, are scanned for apps using your name or logo, compared with your official app and submitted for takedown.</p></details><details><summary><span class="fx-label">Q.05</span>Which markets and languages does it cover?</summary><p>Australia, Singapore, Malaysia, the Philippines and Indonesia. Detection and analyst review are set up per market, in English, Bahasa Indonesia, Bahasa Melayu, Filipino and Chinese, so scam wording gets caught as well as lookalike domains.</p></details><details><summary><span class="fx-label">Q.06</span>How does Fraudphishing connect to identity verification?</summary><p>When it finds a signal that affects a particular customer or applicant, such as their details on a phishing site or a link to a mule account, the IDmeta platform can run an extra Trust Flow with document checks, liveness, face match and government sources where available. The integration is configured per customer and market.</p></details></div>
-      <div class="fx-ask">Still have a question? Talk it through with our team, using your own markets and use case.
-        <div class="fx-ctas"><a class="fx-btn fx-btn--solid" href="/contact">Book a demo</a><a class="fx-btn fx-btn--line" href="mailto:verify@idmetagroup.com">Email us</a></div></div>
-    </div>
-  </div>
-</section>
-<section class="fx-sec fx-ink" aria-labelledby="more-title">
-  <div class="fx-wrap">
-    <span class="fx-k">Keep reading</span>
-    <h2 class="fx-h2" id="more-title" style="margin-top:16px;margin-bottom:40px">Related guides</h2>
-    <div class="fx-related"><a class="fx-related-card" href="/account-takeover-sim-swap-fraud"><img src="/brand_assets/forensic/thumb-account-takeover-sim-swap-fraud.jpg" width="720" height="405" alt="" loading="lazy"><div class="fx-rc"><h3>Account takeover</h3><p>SIM swaps, SMS codes and what BNM, BSP and ACMA now require.</p></div></a><a class="fx-related-card" href="/deepfake-kyc-attacks"><img src="/brand_assets/forensic/thumb-deepfake-kyc-attacks.jpg" width="720" height="405" alt="" loading="lazy"><div class="fx-rc"><h3>Deepfake attacks on eKYC</h3><p>Presentation, injection and fake-ID attacks, and the checks that stop them.</p></div></a><a class="fx-related-card" href="/stolen-id-documents-data-breach"><img src="/brand_assets/forensic/thumb-stolen-id-documents-data-breach.jpg" width="720" height="405" alt="" loading="lazy"><div class="fx-rc"><h3>Stolen ID documents</h3><p>Why matching details aren&#x27;t proof after a breach.</p></div></a><a class="fx-related-card" href="/kyt"><div class="fx-noimg">KYT</div><div class="fx-rc"><h3>IDmeta KYT</h3><p>Explainable transaction monitoring for banks.</p></div></a></div>
   </div>
 </section>
 </main>
 
-<section class="fx-cta" aria-label="Book a demo">
-  <div class="fx-wrap">
-    <span class="fx-k">Plate 04 · Pursuit</span>
-    <h2>Pick one scam scenario and see the evidence and the response</h2>
-    <p>Twenty minutes with our team, using your markets and your onboarding requirements.</p>
-    <div class="fx-ctas"><a class="fx-btn fx-btn--solid" href="/contact">Book a demo <span aria-hidden="true">→</span></a><a class="fx-btn fx-btn--line" href="https://docs.idmetagroup.com">Developer docs</a></div>
-    <span class="fx-meta">AU · SG · MY · PH · ID &nbsp;|&nbsp; <a href="mailto:verify@idmetagroup.com">verify@idmetagroup.com</a></span>
+<section class="cta-banner mk-cta" aria-label="Book a demo">
+  <div class="container">
+    <div class="cta-inner">
+      <img src="/brand_assets/IDmeta - Primary Logo Reverse.svg" alt="IDmeta">
+      <h2>Pick one scam scenario and see the evidence and the response</h2>
+      <p>Twenty minutes with our team, using your markets and your onboarding requirements.</p>
+      <div class="cta-buttons">
+        <a href="/contact" class="btn-primary-lg">Book a demo <span aria-hidden="true">→</span></a>
+        <a href="https://docs.idmetagroup.com" class="btn-outline-lg">Developer docs</a>
+      </div>
+      <p class="mk-cta-meta">AU · SG · MY · PH · ID &nbsp;|&nbsp; <a href="mailto:verify@idmetagroup.com">verify@idmetagroup.com</a></p>
+    </div>
   </div>
 </section>
 
