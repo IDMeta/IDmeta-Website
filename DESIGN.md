@@ -208,7 +208,7 @@ Cool, saturated navy and blue, with bright status colours reserved for results.
 
 **The Status Means Status Rule.** Mint, green, amber and red report a state. Pair each with a word or icon.
 
-*Known gap:* section labels now follow the Sky on Navy Rule. Smaller sky-blue details on light surfaces still need review, including the "+" icons in the homepage FAQ and step numbers on the KYT and Delphix pages. Faint labels (#8a90aa) are 3.16:1 on white and also miss 4.5:1.
+*Known gap:* section labels now follow the Sky on Navy Rule. Smaller sky-blue details on light surfaces still need review, including the "+" icons in the homepage FAQ and step numbers on the Delphix page. Faint labels (#8a90aa) are 3.16:1 on white and also miss 4.5:1.
 
 ## Typography
 
@@ -308,7 +308,9 @@ Numbered steps on a deep band. Each has an 80px glowing navy icon tile, joined b
 Bordered accordion items with bold questions. Inner pages add mono numbers and a round control that turns sky blue when open.
 
 ### Motion
-Short and responsive: 0.2 to 0.25s for hover, about 0.42s for accordions (`cubic-bezier(.22,1,.36,1)`). Console animations demonstrate a check. Motion must respect `prefers-reduced-motion`.
+Short and responsive: 0.2 to 0.25s for hover, about 0.42s for accordions (`cubic-bezier(.22,1,.36,1)`). Console animations demonstrate a check: a status or total appears only after the work that produces it. Motion must respect `prefers-reduced-motion`.
+
+The KYT page has a small playback engine (`createRun` in `kyt.js`). The markup holds the finished result and a run animates towards it, once, when scrolled into view; it pauses offscreen. Any run longer than 5 seconds needs a Pause/Replay button.
 
 ## Do's and Don'ts
 

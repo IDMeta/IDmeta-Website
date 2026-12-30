@@ -1,7 +1,6 @@
 # Deepfake attacks on eKYC: how they work, and how to stop them
 
 Canonical page: https://idmetagroup.com/deepfake-kyc-attacks  
-Bahasa Indonesia version: https://idmetagroup.com/id/serangan-deepfake-ekyc  
 Publisher: IDmeta (IDmeta Pty Ltd, Melbourne, Australia)  
 Updated: 2026-12-29
 

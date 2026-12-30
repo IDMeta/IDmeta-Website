@@ -1,7 +1,6 @@
 # Fraudphishing: find the scams using your name, and take them down
 
 Canonical page: https://idmetagroup.com/fraudphishing  
-Bahasa Indonesia version: https://idmetagroup.com/id/fraudphishing  
 Publisher: IDmeta (IDmeta Pty Ltd, Melbourne, Australia)  
 Updated: 2026-12-29
 

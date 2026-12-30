@@ -26,24 +26,15 @@
       ['https://docs.idmetagroup.com/api-reference/introduction', '', 'API Reference']
     ]]
   ];
-  const bahasa = ['Bahasa', [
-      ['/id/ekyc-indonesia', '', 'e-KYC Indonesia'],
-      ['/id/uu-pdp-ekyc', '', 'UU PDP untuk e-KYC'],
-      ['/id/strategi-anti-fraud-ojk', '', 'Strategi anti fraud OJK'],
-      ['/id/serangan-deepfake-ekyc', '', 'Serangan deepfake pada e-KYC'],
-      ['/id/fraudphishing', '', 'Fraudphishing'],
-      ['/id/panduan-memilih-penyedia-ekyc', '', 'Panduan memilih penyedia e-KYC'],
-      ['/id/kontak', '', 'Kontak']
-    ], 'id'];
   const ext = href => /^https?:/.test(href) ? ' target="_blank" rel="noopener noreferrer"' : '';
-  const ddHtml = ([label, items, lang]) => `
-          <div class="nav-dd${lang ? ' nav-dd--lang' : ''}"${lang ? ` lang="${lang}"` : ''}>
-            <button type="button" class="nav-dd-btn${items.some(([href]) => href === path) ? ' active' : ''}" aria-haspopup="true" aria-expanded="false">${lang ? `<img class="nav-flag" src="/brand_assets/flags/${lang}.svg" alt="" width="24" height="16">` : ''}${label}<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+  const ddHtml = ([label, items]) => `
+          <div class="nav-dd">
+            <button type="button" class="nav-dd-btn${items.some(([href]) => href === path) ? ' active' : ''}" aria-haspopup="true" aria-expanded="false">${label}<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
             <div class="nav-dd-menu" role="menu" aria-label="${label}">${items.map(([href, flag, text]) =>
               href === 'hr' ? '<hr class="nav-sep">' : `<a href="${href}" role="menuitem"${ext(href)}${href === path ? ' class="active" aria-current="page"' : ''}>${flag ? `<img class="nav-flag" src="/brand_assets/flags/${flag}.svg" alt="" width="24" height="16">` : ''}${text}</a>`).join('')}</div>
           </div>`;
-  const mobileHtml = ([label, items, lang]) => `
-          <span class="mobile-group"${lang ? ` lang="${lang}"` : ''}>${lang ? `<img class="nav-flag" src="/brand_assets/flags/${lang}.svg" alt="" width="24" height="16">` : ''}${label}</span>${items.map(([href, , text]) =>
+  const mobileHtml = ([label, items]) => `
+          <span class="mobile-group">${label}</span>${items.map(([href, , text]) =>
             href === 'hr' ? '<hr class="nav-sep">' : `<a href="${href}" class="mobile-sub${href === path ? ' active' : ''}"${ext(href)}>${text}</a>`).join('')}`;
   nav.innerHTML = `
     <div class="container">
@@ -55,7 +46,6 @@
           <a href="${platform}">Products</a>
           ${menus.map(ddHtml).join('')}
           <a href="/contact"${page === 'contact' ? ' class="active"' : ''}>Contact</a>
-          ${ddHtml(bahasa)}
         </div>
         <div class="nav-actions">
           <a href="/contact" class="btn-primary">Book a demo</a>
@@ -65,7 +55,6 @@
           <a href="${platform}">Products</a>
           ${menus.map(mobileHtml).join('')}
           <a href="/contact">Contact Us</a>
-          ${mobileHtml(bahasa)}
         </div>
       </div>
     </div>`;
@@ -84,7 +73,7 @@
     const skip = document.createElement('a');
     skip.className = 'skip-link';
     skip.href = '#' + content.id;
-    skip.textContent = document.documentElement.lang === 'id' ? 'Langsung ke konten' : 'Skip to content';
+    skip.textContent = 'Skip to content';
     skip.addEventListener('click', () => { content.tabIndex = -1; content.focus({preventScroll: true}); });
     document.body.prepend(skip);
   }
@@ -131,8 +120,7 @@
       ['/apac-identity-verification-guide', 'APAC buyer\u2019s guide'],
       ['/deepfake-kyc-attacks', 'Deepfake attacks on eKYC'],
       ['/stolen-id-documents-data-breach', 'Stolen ID documents'],
-      ['/account-takeover-sim-swap-fraud', 'Account takeover & SIM swaps'],
-      ['/id/ekyc-indonesia', 'Panduan Bahasa Indonesia', 'id']
+      ['/account-takeover-sim-swap-fraud', 'Account takeover & SIM swaps']
     ]],
     ['Compare', [
       ['/greenid-alternative', 'IDmeta vs greenID'],
@@ -156,10 +144,10 @@
     ]]
   ];
   const esc = t => t.replace(/&/g, '&amp;');
-  const link = ([href, text, lang]) => {
+  const link = ([href, text]) => {
     if(href === 'hr') return '<li><hr class="ft-sep"></li>';
     const ext = /^https?:/.test(href);
-    return `<li><a href="${href}"${ext ? ' target="_blank" rel="noopener noreferrer" class="ft-ext"' : ''}${lang ? ` lang="${lang}" hreflang="${lang}"` : ''}>${esc(text)}</a></li>`;
+    return `<li><a href="${href}"${ext ? ' target="_blank" rel="noopener noreferrer" class="ft-ext"' : ''}>${esc(text)}</a></li>`;
   };
   footer.innerHTML = `
     <div class="container">

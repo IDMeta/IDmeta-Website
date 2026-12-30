@@ -26,8 +26,8 @@ Supporting points: market-specific coverage for APAC rules, and one platform for
 
 - Markets: Australia, the Philippines, Indonesia, Malaysia and Singapore.
 - Regulatory references used on the site include BSP, AMLC, OJK, BNM and AUSTRAC.
-- Main actions: book a demo (`/contact`, or `/id/kontak` in Bahasa Indonesia) and read the developer docs (`docs.idmetagroup.com`).
-- Content is in English, with a set of Bahasa Indonesia pages under `/id/`. Some English pages have an Indonesian twin linked with `hreflang`.
+- Main actions: book a demo (`/contact`) and read the developer docs (`docs.idmetagroup.com`).
+- Content is in English.
 
 ## Capabilities and Constraints
 

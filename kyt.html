@@ -34,7 +34,7 @@
 <link rel="apple-touch-icon" href="favicon/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&amp;family=Work+Sans:wght@300;400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&amp;family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 <link rel="stylesheet" href="guides.css">
 <link rel="stylesheet" href="kyt.css">
@@ -117,9 +117,9 @@
 <main>
   <section class="kyt-hero">
     <div class="container kyt-hero-grid">
-      <div class="kyt-hero-copy" data-reveal>
+      <div class="kyt-hero-copy">
         <span class="kyt-kicker"><i></i>IDmeta KYT · Transaction monitoring</span>
-        <h1>From EOD export to investigation-ready alerts.</h1>
+        <h1>From EOD export to <span class="nb">investigation-ready</span> alerts.</h1>
         <p>Export the day’s transaction activity to IDmeta KYT. The monitoring engine applies your approved rule bundles and returns prioritised alerts, evidence and investigation cases.</p>
         <div class="kyt-actions">
           <a href="/contact" class="btn-primary-lg">Book a historical replay <span>→</span></a>
@@ -128,16 +128,16 @@
         <p class="kyt-hero-note">Batch-based deployment · approved rules · traceable results · no change to core transaction processing</p>
       </div>
 
-      <div class="kyt-monitor kyt-batch-flow" data-reveal role="img" aria-label="End-of-day transaction export enters the IDmeta monitoring engine, approved rule bundles are applied, and prioritised alerts and investigation cases are returned">
-        <div class="monitor-top"><span>AML Transaction Monitoring</span><span class="monitor-status"><i></i>Run complete</span></div>
-        <div class="batch-pipeline">
+      <div class="kyt-monitor kyt-batch-flow">
+        <div class="monitor-top"><span>AML Transaction Monitoring</span><span class="monitor-status"><i></i><span>Run complete</span></span></div>
+        <div class="batch-pipeline" role="img" aria-label="End-of-day transaction export enters the IDmeta monitoring engine, approved rule bundles are applied, and prioritised alerts and investigation cases are returned">
           <article class="batch-source">
             <span class="batch-label">Institution systems</span>
-            <div class="batch-file"><i>FILE</i><div><b>EOD_3107</b><small>Encrypted export</small></div></div>
+            <div class="batch-file"><i><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg></i><div><b>EOD_3107</b><small>Encrypted export</small></div></div>
             <dl><div><dt>Transactions</dt><dd>2.48M</dd></div><div><dt>Accounts</dt><dd>184k</dd></div><div><dt>Cut-off</dt><dd>23:59</dd></div></dl>
           </article>
 
-          <div class="batch-transfer" aria-hidden="true"><span>Secure<br>export</span><i></i><i></i><i></i><b>→</b></div>
+          <div class="batch-transfer" aria-hidden="true"><span>Secure export</span><i></i><i></i><i></i><b><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></b></div>
 
           <article class="batch-engine">
             <span class="batch-label">IDmeta KYT</span>
@@ -151,7 +151,7 @@
             <small>24 approved rule bundles applied</small>
           </article>
 
-          <div class="batch-transfer batch-return" aria-hidden="true"><span>Controlled<br>results</span><i></i><i></i><i></i><b>→</b></div>
+          <div class="batch-transfer batch-return" aria-hidden="true"><span>Controlled results</span><i></i><i></i><i></i><b><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></b></div>
 
           <article class="batch-output">
             <span class="batch-label">Investigation output</span>
@@ -159,24 +159,24 @@
             <ul><li><i class="critical"></i><span>High priority</span><b>184</b></li><li><i class="review"></i><span>Review</span><b>1,026</b></li><li><i class="case"></i><span>Cases created</span><b>327</b></li></ul>
           </article>
         </div>
-        <div class="batch-result"><span>Processing record</span><strong>Rules → evidence → investigation queue</strong><em>Every alert retains its matched rule and reason</em></div>
+        <div class="batch-result"><span>Processing record</span><strong>Rules → evidence → investigation queue</strong><em>Every alert retains its matched rule and reason</em><button type="button" class="run-control" hidden></button></div>
       </div>
     </div>
   </section>
 
   <section class="kyt-impact" id="impact">
     <div class="container">
-      <div class="section-heading centered" data-reveal>
+      <div class="section-heading centered">
         <span class="section-label">Proven economic impact</span>
         <h2>More productive investigations, measured against real historical data.</h2>
         <p>A reference deployment at a large bank replaced uniform thresholds with behavioural segmentation and cluster-specific calibration.</p>
       </div>
-      <div class="impact-metrics" data-reveal>
+      <div class="impact-metrics">
         <article><strong>−91%</strong><span>Alert volume</span></article>
         <article><strong>491,144 → 45,580</strong><span>Quarterly alerts</span></article>
         <article><strong>17% → 35%</strong><span>True-positive rate</span></article>
       </div>
-      <div class="impact-visual" data-reveal>
+      <div class="impact-visual">
         <div class="visual-head">
           <div><span class="eyebrow">Reference deployment</span><h3 id="impact-chart-title">Alert volume before and after calibration</h3></div>
           <div class="seg-control" role="group" aria-label="Impact chart measure">
@@ -196,36 +196,45 @@
 
   <section class="kyt-now" id="why-monitoring">
     <div class="container">
-      <div class="section-heading" data-reveal>
+      <div class="section-heading">
         <span class="section-label">Why monitoring matters now</span>
         <h2>Financial crime no longer looks like one unusual transaction.</h2>
         <p>The activity that matters is often distributed across time, accounts and relationships. Monitoring must reveal the pattern—not merely inspect each payment in isolation.</p>
       </div>
       <div class="pressure-grid">
-        <article data-reveal><span>01</span><h3>Faster movement</h3><p>Funds can be layered across accounts, products and jurisdictions before a manual review begins.</p></article>
-        <article data-reveal><span>02</span><h3>Distributed networks</h3><p>Mule accounts are designed to appear ordinary individually. Their relationships expose the risk.</p></article>
-        <article data-reveal><span>03</span><h3>Higher scrutiny</h3><p>Teams need to show that monitoring is risk-based, reviewed regularly and supported by explainable decisions.</p></article>
+        <article><span>01</span><h3>Faster movement</h3><p>Funds can be layered across accounts, products and jurisdictions before a manual review begins.</p></article>
+        <article><span>02</span><h3>Distributed networks</h3><p>Mule accounts are designed to appear ordinary individually. Their relationships expose the risk.</p></article>
+        <article><span>03</span><h3>Higher scrutiny</h3><p>Teams need to show that monitoring is risk-based, reviewed regularly and supported by explainable decisions.</p></article>
       </div>
-      <figure class="crime-journey" data-reveal>
+      <figure class="crime-journey">
         <figcaption><span class="section-label">Illustrative mule-network journey</span><strong>Each transfer can appear ordinary. The combined path is the signal.</strong><em>Follow the funds →</em></figcaption>
-        <div class="crime-journey-scroll">
-          <svg viewBox="0 0 1000 355" role="img" aria-labelledby="crime-journey-title crime-journey-desc">
+        <div class="crime-journey-body">
+          <svg viewBox="0 0 1000 404" role="img" aria-labelledby="crime-journey-title crime-journey-desc">
             <title id="crime-journey-title">Illustrative mule-network fraud journey</title>
             <desc id="crime-journey-desc">A fraudulent payment is split across collection accounts, moved through a linked mule network, then layered outward. Monitoring connects timing, amounts, devices and counterparties into one investigation.</desc>
-            <defs><filter id="journey-glow"><feGaussianBlur stdDeviation="4" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
-            <g class="journey-guides" aria-hidden="true"><path d="M42 110H958M42 205H958M42 292H958"/><path d="M167 27V317M388 27V317M620 27V317M830 27V317"/></g>
-            <g class="journey-paths" aria-hidden="true"><path d="M120 160C185 160 190 83 260 83M120 160C185 160 190 142 260 142M120 160C185 160 190 201 260 201M120 160C185 160 190 260 260 260"/><path d="M305 83C355 83 357 136 430 136M305 142C355 142 367 136 430 136M305 201C355 201 364 182 430 182M305 260C355 260 356 182 430 182"/><path d="M472 136C525 136 534 124 588 124M472 136C525 136 534 197 588 197M472 182C525 182 534 197 588 197M632 124C683 124 687 95 741 95M632 124C683 124 687 166 741 166M632 197C683 197 687 166 741 166M783 95C828 95 836 142 895 142M783 166C828 166 836 142 895 142"/></g>
-            <g class="journey-packets" aria-hidden="true"><circle r="4"><animateMotion dur="4.8s" repeatCount="indefinite" path="M120 160C185 160 190 83 260 83C355 83 357 136 430 136C525 136 534 124 588 124C683 124 687 95 741 95C828 95 836 142 895 142"/></circle><circle r="4"><animateMotion begin="1.3s" dur="4.8s" repeatCount="indefinite" path="M120 160C185 160 190 201 260 201C355 201 364 182 430 182C525 182 534 197 588 197C683 197 687 166 741 166C828 166 836 142 895 142"/></circle></g>
-            <g class="journey-stage-labels" aria-hidden="true"><text x="42" y="42">01 · SOURCE OF FUNDS</text><text x="184" y="42">02 · SPLIT</text><text x="374" y="42">03 · COLLECT</text><text x="543" y="42">04 · LINK &amp; MOVE</text><text x="700" y="42">05 · LAYER</text><text x="845" y="42">06 · INVESTIGATE</text></g>
-            <g class="journey-origin"><circle cx="102" cy="160" r="40"/><text x="102" y="154">$24.8k</text><text class="sub" x="102" y="171">fraud proceeds</text></g>
-            <g class="journey-collection"><circle cx="280" cy="83" r="20"/><circle cx="280" cy="142" r="20"/><circle cx="280" cy="201" r="20"/><circle cx="280" cy="260" r="20"/><text x="280" y="88">1</text><text x="280" y="147">2</text><text x="280" y="206">3</text><text x="280" y="265">4</text><text class="caption" x="280" y="310">Four accounts receive smaller credits</text></g>
-            <g class="journey-collection-values"><text x="315" y="87">$6.2k</text><text x="315" y="146">$6.2k</text><text x="315" y="205">$6.2k</text><text x="315" y="264">$6.2k</text></g>
-            <g class="journey-mules"><circle cx="451" cy="136" r="27"/><circle cx="451" cy="182" r="27"/><text x="451" y="141">M1</text><text x="451" y="187">M2</text><path class="shared-device" d="M451 109V86H515V159M451 209V232H515V159"/><rect x="500" y="141" width="31" height="36" rx="6"/><text x="515" y="156">⇄</text><text class="sub" x="515" y="170">same</text><text class="caption" x="468" y="282">Shared device + timed movement</text></g>
-            <g class="journey-layering"><circle cx="610" cy="124" r="24"/><circle cx="610" cy="197" r="24"/><text x="610" y="129">A</text><text x="610" y="202">B</text><path class="layer-arrows" d="M631 112l9 0M631 185l9 0"/><text class="caption" x="610" y="282">Rapid onward transfers</text></g>
-            <g class="journey-exit"><rect x="719" y="73" width="48" height="44" rx="9"/><rect x="719" y="144" width="48" height="44" rx="9"/><text x="743" y="94">FX</text><text class="sub" x="743" y="108">route</text><text x="743" y="165">FX</text><text class="sub" x="743" y="179">route</text><text class="caption" x="743" y="282">Different recipients / channels</text></g>
-            <g class="journey-case"><rect x="854" y="103" width="83" height="78" rx="12"/><path d="M873 138l10 10 19-25"/><text x="905" y="159">1 CASE</text><text class="sub" x="905" y="174">network evidence</text></g>
-            <g class="journey-evidence"><rect x="42" y="321" width="916" height="22" rx="5"/><text x="55" y="336">MONITORING CONNECTS</text><text x="245" y="336">similar amounts</text><text x="408" y="336">short time window</text><text x="577" y="336">shared device</text><text x="712" y="336">common counterparties</text><text x="891" y="336">→ case</text></g>
+            <g class="journey-guides" aria-hidden="true"><path d="M167 14V344M333 14V344M500 14V344M667 14V344M833 14V344"/></g>
+            <g class="journey-paths" aria-hidden="true"><g><path d="M130 180C180 180 176 90 226 90"/><path d="M130 180C180 180 176 150 226 150"/><path d="M130 180C180 180 176 210 226 210"/><path d="M130 180C180 180 176 270 226 270"/></g><g><path d="M326 90C360 90 354 120 388 120"/><path d="M326 150C360 150 354 120 388 120"/><path d="M326 210C360 210 354 240 388 240"/><path d="M326 270C360 270 354 240 388 240"/></g><g><path d="M444 120H558"/><path d="M444 120C500 120 502 240 558 240"/><path d="M444 240H558"/></g><g><path d="M610 120H722"/><path d="M610 120C666 120 666 240 722 240"/><path d="M610 240H722"/></g><g><path d="M778 120C814 120 810 180 846 180"/><path d="M778 240C814 240 810 180 846 180"/></g></g>
+            <g class="journey-signal" aria-hidden="true"><g><path d="M130 180C180 180 176 90 226 90"/><path d="M130 180C180 180 176 150 226 150"/><path d="M130 180C180 180 176 210 226 210"/><path d="M130 180C180 180 176 270 226 270"/></g><g><path d="M326 90C360 90 354 120 388 120"/><path d="M326 150C360 150 354 120 388 120"/><path d="M326 210C360 210 354 240 388 240"/><path d="M326 270C360 270 354 240 388 240"/></g><g><path d="M444 120H558"/><path d="M444 120C500 120 502 240 558 240"/><path d="M444 240H558"/></g><g><path d="M610 120H722"/><path d="M610 120C666 120 666 240 722 240"/><path d="M610 240H722"/></g><g><path d="M778 120C814 120 810 180 846 180"/><path d="M778 240C814 240 810 180 846 180"/></g></g>
+            <g class="journey-packets" aria-hidden="true"><circle r="5"/><circle r="5"/><circle r="5"/><circle r="5"/></g>
+            <g class="journey-stage-labels" aria-hidden="true"><text x="84" y="30">01 · SOURCE OF FUNDS</text><text x="250" y="30">02 · SPLIT</text><text x="416" y="30">03 · COLLECT</text><text x="584" y="30">04 · LINK &amp; MOVE</text><text x="750" y="30">05 · LAYER</text><text x="916" y="30">06 · INVESTIGATE</text></g>
+            <g class="journey-origin"><circle cx="84" cy="180" r="46"/><text x="84" y="185">$24.8k</text><text class="caption" x="84" y="318">fraud proceeds</text></g>
+            <g class="journey-collection"><circle cx="250" cy="90" r="24"/><circle cx="250" cy="150" r="24"/><circle cx="250" cy="210" r="24"/><circle cx="250" cy="270" r="24"/><text x="250" y="95">1</text><text x="250" y="155">2</text><text x="250" y="215">3</text><text x="250" y="275">4</text><text class="caption" x="250" y="318">Four accounts receive<tspan x="250" dy="18">smaller credits</tspan></text></g>
+            <g class="journey-collection-values"><text x="301" y="95">$6.2k</text><text x="301" y="155">$6.2k</text><text x="301" y="215">$6.2k</text><text x="301" y="275">$6.2k</text></g>
+            <g class="journey-mules"><path class="shared-device" d="M416 148V162M416 198V212"/><circle cx="416" cy="120" r="28"/><circle cx="416" cy="240" r="28"/><text x="416" y="125">M1</text><text x="416" y="245">M2</text><rect x="376" y="162" width="80" height="36" rx="8"/><path class="swap" d="M387 176h13l-4-4M400 184h-13l4 4"/><text x="428" y="185">same</text><text class="caption" x="416" y="318">Shared device +<tspan x="416" dy="18">timed movement</tspan></text></g>
+            <g class="journey-layering"><circle cx="584" cy="120" r="26"/><circle cx="584" cy="240" r="26"/><text x="584" y="125">A</text><text x="584" y="245">B</text><text class="caption" x="584" y="318">Rapid onward<tspan x="584" dy="18">transfers</tspan></text></g>
+            <g class="journey-exit"><rect x="722" y="94" width="56" height="52" rx="9"/><rect x="722" y="214" width="56" height="52" rx="9"/><text x="750" y="116">FX</text><text class="sub" x="750" y="134">route</text><text x="750" y="236">FX</text><text class="sub" x="750" y="254">route</text><text class="caption" x="750" y="318">Different recipients /<tspan x="750" dy="18">channels</tspan></text></g>
+            <g class="journey-case"><rect x="846" y="128" width="140" height="104" rx="12"/><path d="M905 157l8 8 15-18"/><text x="916" y="194">1 CASE</text><text class="sub" x="916" y="215">network evidence</text></g>
+            <g class="journey-evidence"><rect x="6" y="360" width="988" height="38" rx="8"/><text x="24" y="384">MONITORING CONNECTS</text><text x="222" y="384">similar amounts</text><text x="386" y="384">short time window</text><text x="566" y="384">shared device</text><text x="716" y="384">common counterparties</text><text x="922" y="384">→ case</text></g>
           </svg>
+          <ol class="journey-list">
+            <li><b>Source of funds</b><p><strong>$24.8k</strong> fraud proceeds</p></li>
+            <li><b>Split</b><p>Four accounts receive smaller credits: <strong>4 × $6.2k</strong></p></li>
+            <li><b>Collect</b><p>Shared device + timed movement: <strong>M1, M2</strong></p></li>
+            <li><b>Link &amp; move</b><p>Rapid onward transfers: <strong>A, B</strong></p></li>
+            <li><b>Layer</b><p>Different recipients / channels: <strong>FX route</strong></p></li>
+            <li class="is-case"><b>Investigate</b><p><strong>1 case</strong> network evidence</p></li>
+          </ol>
+          <p class="journey-connects"><b>Monitoring connects</b> similar amounts, short time window, shared device, common counterparties</p>
         </div>
       </figure>
       <p class="source-note">Context: <a href="https://www.interpol.int/en/News-and-Events/News/2024/INTERPOL-Financial-Fraud-assessment-A-global-threat-boosted-by-technology" target="_blank" rel="noopener noreferrer">INTERPOL Global Financial Fraud Assessment</a> and <a href="https://www.fatf-gafi.org/content/dam/fatf-gafi/guidance/Risk-Based-Approach-Banking-Sector.pdf.coredownload.pdf" target="_blank" rel="noopener noreferrer">FATF risk-based banking guidance</a>.</p>
@@ -234,12 +243,12 @@
 
   <section class="kyt-risk" id="risk">
     <div class="container">
-      <div class="section-heading light" data-reveal>
-        <span class="section-label">Minimize risk on both sides</span>
+      <div class="section-heading light">
+        <span class="section-label">Minimise risk on both sides</span>
         <h2>Reduce blind spots without burying investigators in noise.</h2>
         <p>A single threshold fails twice: it over-alerts on customers whose normal is high and remains blind to material change where normal is low.</p>
       </div>
-      <div class="threshold-lab" data-reveal>
+      <div class="threshold-lab">
         <div class="lab-controls">
           <div class="seg-control dark" role="group" aria-label="Threshold strategy">
             <button type="button" class="active" data-threshold-mode="uniform" aria-pressed="true">Uniform threshold</button>
@@ -251,38 +260,38 @@
         <div class="customer-charts">
           <article class="customer-chart" data-customer="trader">
             <div class="customer-head"><div><span>Customer A</span><h3>Market trader</h3></div><em>High-volume legitimate activity</em></div>
-            <div class="mini-chart"><div class="threshold-marker" aria-hidden="true"><span></span></div><div class="mini-bars" aria-label="Seven weeks of market trader cash deposits"><i style="--v:70%"></i><i style="--v:82%"></i><i style="--v:76%"></i><i style="--v:91%"></i><i style="--v:68%"></i><i style="--v:84%"></i><i style="--v:74%"></i></div></div>
-            <p class="customer-result"><strong data-trader-result>6 alerts</strong><span data-trader-copy>Most activity is legitimate, creating repeat noise.</span></p>
+            <div class="mini-chart"><div class="threshold-marker" aria-hidden="true"><span></span></div><div class="mini-bars" role="img" aria-label="Seven weeks of market trader cash deposits"><i style="--v:70%"></i><i style="--v:82%"></i><i style="--v:76%"></i><i style="--v:91%"></i><i style="--v:58%"></i><i style="--v:84%"></i><i style="--v:74%"></i></div></div>
+            <p class="customer-result"><strong data-trader-result>6 alerts</strong><span data-trader-copy>Legitimate activity repeatedly enters the queue.</span></p>
           </article>
           <article class="customer-chart" data-customer="employee">
             <div class="customer-head"><div><span>Customer B</span><h3>Salaried employee</h3></div><em>Low-volume baseline</em></div>
-            <div class="mini-chart"><div class="threshold-marker" aria-hidden="true"><span></span></div><div class="mini-bars" aria-label="Seven weeks of salaried employee cash deposits"><i style="--v:11%"></i><i style="--v:8%"></i><i style="--v:14%"></i><i style="--v:10%"></i><i class="anomaly" style="--v:26%"></i><i style="--v:9%"></i><i style="--v:12%"></i></div></div>
+            <div class="mini-chart"><div class="threshold-marker" aria-hidden="true"><span></span></div><div class="mini-bars" role="img" aria-label="Seven weeks of salaried employee cash deposits"><i style="--v:11%"></i><i style="--v:8%"></i><i style="--v:14%"></i><i style="--v:10%"></i><i class="anomaly" style="--v:26%"></i><i style="--v:9%"></i><i style="--v:12%"></i></div></div>
             <p class="customer-result"><strong data-employee-result>0 alerts</strong><span data-employee-copy>A material change remains below the global line.</span></p>
           </article>
         </div>
-        <div class="lab-conclusion"><span data-risk-state>One threshold creates noise and a blind spot at the same time.</span><small>Illustrative example—not customer performance data.</small></div>
+        <div class="lab-conclusion"><span data-risk-state aria-live="polite">One threshold creates noise and a blind spot at the same time.</span><small>Illustrative example—not customer performance data.</small></div>
       </div>
     </div>
   </section>
 
   <section class="kyt-rules" id="rules">
     <div class="container">
-      <div class="section-heading" data-reveal>
+      <div class="section-heading">
         <span class="section-label">Rule bundles for common scenarios</span>
         <h2>Start with established scenarios. Configure them for your institution.</h2>
         <p>Use governed templates as a starting point, then adjust parameters by market, product, customer behaviour and risk appetite. Every deployed rule remains named, versioned and explainable.</p>
       </div>
-      <div class="rule-browser" data-reveal>
+      <div class="rule-browser">
         <div class="rule-tabs" role="tablist" aria-label="Monitoring rule bundles">
-          <button type="button" role="tab" aria-selected="true" data-rule-tab="structuring">Structuring & cash</button>
-          <button type="button" role="tab" aria-selected="false" data-rule-tab="velocity">Velocity</button>
-          <button type="button" role="tab" aria-selected="false" data-rule-tab="counterparty">Counterparty risk</button>
-          <button type="button" role="tab" aria-selected="false" data-rule-tab="behaviour">Account behaviour</button>
-          <button type="button" role="tab" aria-selected="false" data-rule-tab="network">Network activity</button>
-          <button type="button" role="tab" aria-selected="false" data-rule-tab="custom">Custom rules</button>
+          <button type="button" role="tab" id="rule-tab-structuring" aria-controls="rule-panel" aria-selected="true" data-rule-tab="structuring">Structuring &amp; cash</button>
+          <button type="button" role="tab" id="rule-tab-velocity" aria-controls="rule-panel" aria-selected="false" tabindex="-1" data-rule-tab="velocity">Velocity</button>
+          <button type="button" role="tab" id="rule-tab-counterparty" aria-controls="rule-panel" aria-selected="false" tabindex="-1" data-rule-tab="counterparty">Counterparty risk</button>
+          <button type="button" role="tab" id="rule-tab-behaviour" aria-controls="rule-panel" aria-selected="false" tabindex="-1" data-rule-tab="behaviour">Account behaviour</button>
+          <button type="button" role="tab" id="rule-tab-network" aria-controls="rule-panel" aria-selected="false" tabindex="-1" data-rule-tab="network">Network activity</button>
+          <button type="button" role="tab" id="rule-tab-custom" aria-controls="rule-panel" aria-selected="false" tabindex="-1" data-rule-tab="custom">Custom rules</button>
         </div>
-        <div class="rule-content">
-          <div class="rule-list" id="rule-list" role="tabpanel" aria-live="polite"></div>
+        <div class="rule-content" id="rule-panel" role="tabpanel" aria-labelledby="rule-tab-structuring">
+          <div class="rule-list" id="rule-list" role="group" aria-label="Scenarios"><button type="button" class="rule-option active" aria-pressed="true"><b>Structured cash deposits</b><span>Repeated deposits beneath a review threshold.</span></button><button type="button" class="rule-option" aria-pressed="false"><b>Cash-in, rapid cash-out</b><span>Cash is followed by fast outgoing movement.</span></button><button type="button" class="rule-option" aria-pressed="false"><b>Related-account deposits</b><span>Cash activity distributed across connected accounts.</span></button></div>
           <aside class="rule-detail" aria-live="polite">
             <span class="rule-detail-tag">Selected scenario</span>
             <h3 id="rule-name">Structured cash deposits</h3>
@@ -298,51 +307,51 @@
         </div>
       </div>
       <p class="scenario-note">The scenarios shown are representative examples. The available rule library and configuration are confirmed during implementation against the institution’s risk assessment.</p>
-      <ol class="rule-lifecycle" aria-label="Rule lifecycle" data-reveal>
-        <li><span>01</span><b>Choose template</b></li><li><span>02</span><b>Configure</b></li><li><span>03</span><b>Replay history</b></li><li><span>04</span><b>Review forecast</b></li><li><span>05</span><b>Approve & version</b></li><li><span>06</span><b>Deploy & measure</b></li>
+      <ol class="rule-lifecycle" aria-label="Rule lifecycle">
+        <li><span>01</span><b>Choose template</b></li><li><span>02</span><b>Configure</b></li><li><span>03</span><b>Replay history</b></li><li><span>04</span><b>Review forecast</b></li><li><span>05</span><b>Approve &amp; version</b></li><li><span>06</span><b>Deploy &amp; measure</b></li>
       </ol>
     </div>
   </section>
 
   <section class="kyt-sandbox" id="sandbox">
     <div class="container">
-      <div class="section-heading" data-reveal>
+      <div class="section-heading">
         <span class="section-label">Test before deployment</span>
         <h2>Know what a rule change will do before the queue arrives.</h2>
         <p>Replay proposed configurations against historical activity, compare the outcome and preserve the evidence behind every calibration decision.</p>
       </div>
-      <div class="sandbox-ui" data-reveal>
-        <div class="sandbox-sidebar"><span>Rule sandbox</span><b>Rapid movement after incoming credit</b><div class="sandbox-tabs" role="tablist" aria-label="Rule sandbox views"><button type="button" role="tab" aria-selected="true" data-sandbox-tab="configuration">Configuration</button><button type="button" role="tab" aria-selected="false" data-sandbox-tab="replay">Historical replay</button><button type="button" role="tab" aria-selected="false" data-sandbox-tab="overlap">Rule overlap</button><button type="button" role="tab" aria-selected="false" data-sandbox-tab="approval">Approval record</button></div></div>
+      <div class="sandbox-ui">
+        <div class="sandbox-sidebar"><span>Rule sandbox</span><b>Rapid movement after incoming credit</b><div class="sandbox-tabs" role="tablist" aria-label="Rule sandbox views"><button type="button" role="tab" id="sandbox-tab-configuration" aria-controls="sandbox-configuration" aria-selected="true" data-sandbox-tab="configuration">Configuration</button><button type="button" role="tab" id="sandbox-tab-replay" aria-controls="sandbox-replay" aria-selected="false" tabindex="-1" data-sandbox-tab="replay">Historical replay</button><button type="button" role="tab" id="sandbox-tab-overlap" aria-controls="sandbox-overlap" aria-selected="false" tabindex="-1" data-sandbox-tab="overlap">Rule overlap</button><button type="button" role="tab" id="sandbox-tab-approval" aria-controls="sandbox-approval" aria-selected="false" tabindex="-1" data-sandbox-tab="approval">Approval record</button></div></div>
         <div class="sandbox-main">
-          <section class="sandbox-view active" data-sandbox-view="configuration" role="tabpanel">
+          <section class="sandbox-view active" id="sandbox-configuration" data-sandbox-view="configuration" role="tabpanel" aria-labelledby="sandbox-tab-configuration">
             <div class="sandbox-head"><div><span>Proposed change</span><h3>Cluster B · 90-day replay</h3></div><span class="status-draft">Awaiting approval</span></div>
             <div class="sandbox-compare">
               <article><span>Current configuration</span><strong>12,840</strong><small>forecast alerts</small><div class="sandbox-bar"><i style="width:100%"></i></div><dl><div><dt>Productive alerts</dt><dd>17%</dd></div><div><dt>Overlapping rules</dt><dd>3</dd></div></dl></article>
-              <span class="compare-arrow">→</span>
+              <span class="compare-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span>
               <article class="proposed"><span>Proposed configuration</span><strong>4,109</strong><small>forecast alerts</small><div class="sandbox-bar"><i style="width:32%"></i></div><dl><div><dt>Productive alerts</dt><dd>34%</dd></div><div><dt>Overlapping rules</dt><dd>1</dd></div></dl></article>
             </div>
             <div class="sandbox-audit"><span>Threshold</span><b>72% → 82%</b><span>Evidence</span><b>Replay ID #KY-2048</b><span>Approver</span><b>Compliance administrator</b></div>
           </section>
 
-          <section class="sandbox-view" data-sandbox-view="replay" role="tabpanel" hidden>
+          <section class="sandbox-view" id="sandbox-replay" data-sandbox-view="replay" role="tabpanel" aria-labelledby="sandbox-tab-replay" hidden>
             <div class="sandbox-head"><div><span>Historical replay</span><h3>90 days of observed activity</h3></div><span class="status-complete">Replay complete</span></div>
             <div class="replay-metrics"><article><span>Transactions evaluated</span><strong>8.4M</strong></article><article><span>Customers represented</span><strong>184k</strong></article><article><span>Replay coverage</span><strong>100%</strong></article></div>
-            <div class="replay-chart"><div class="replay-chart-head"><span>Forecast alerts by week</span><span><i></i> Current <i></i> Proposed</span></div><svg viewBox="0 0 760 190" role="img" aria-label="Illustrative weekly alerts showing lower forecast volume under the proposed configuration"><path class="replay-grid" d="M30 35H735M30 80H735M30 125H735M30 170H735"/><path class="replay-current" d="M30 55L110 49L190 68L270 58L350 44L430 63L510 52L590 71L670 57L735 62"/><path class="replay-proposed" d="M30 139L110 143L190 134L270 146L350 137L430 141L510 145L590 132L670 142L735 138"/></svg></div>
+            <div class="replay-chart"><div class="replay-chart-head"><span>Forecast alerts by week</span><span class="replay-key"><span><i></i>Current</span> <span><i></i>Proposed</span></span></div><svg viewBox="0 0 760 190" role="img" aria-label="Illustrative weekly alerts showing lower forecast volume under the proposed configuration"><path class="replay-grid" d="M30 35H735M30 80H735M30 125H735M30 170H735"/><path class="replay-current" d="M30 55L110 49L190 68L270 58L350 44L430 63L510 52L590 71L670 57L735 62"/><path class="replay-proposed" d="M30 139L110 143L190 134L270 146L350 137L430 141L510 145L590 132L670 142L735 138"/></svg></div>
             <div class="sandbox-audit"><span>Period</span><b>01 Apr–29 Jun</b><span>Replay ID</span><b>#KY-2048</b><span>Data exceptions</span><b>0 blocking</b></div>
           </section>
 
-          <section class="sandbox-view" data-sandbox-view="overlap" role="tabpanel" hidden>
+          <section class="sandbox-view" id="sandbox-overlap" data-sandbox-view="overlap" role="tabpanel" aria-labelledby="sandbox-tab-overlap" hidden>
             <div class="sandbox-head"><div><span>Rule overlap</span><h3>Three rules detect the same underlying activity</h3></div><span class="status-review">Review suggested</span></div>
             <div class="overlap-layout">
-              <div class="overlap-map" aria-label="Three overlapping monitoring rules"><i class="overlap-a">R-014</i><i class="overlap-b">R-027</i><i class="overlap-c">R-031</i><strong>71%<span>shared alerts</span></strong></div>
+              <div class="overlap-map" role="img" aria-label="Three overlapping monitoring rules"><i class="overlap-a">R-014</i><i class="overlap-b">R-027</i><i class="overlap-c">R-031</i><strong>71%<span>shared alerts</span></strong></div>
               <div class="overlap-rules"><article><span>R-014</span><b>Rapid movement after credit</b><em>6,920 alerts</em></article><article><span>R-027</span><b>High-velocity outward transfer</b><em>5,180 alerts</em></article><article><span>R-031</span><b>Incoming-to-outgoing ratio</b><em>4,640 alerts</em></article></div>
             </div>
             <div class="overlap-recommendation"><span>Suggested action</span><b>Consolidate duplicated conditions into one governed scenario</b><em>Forecast: 3 rules → 1</em></div>
           </section>
 
-          <section class="sandbox-view" data-sandbox-view="approval" role="tabpanel" hidden>
+          <section class="sandbox-view" id="sandbox-approval" data-sandbox-view="approval" role="tabpanel" aria-labelledby="sandbox-tab-approval" hidden>
             <div class="sandbox-head"><div><span>Approval record</span><h3>Complete evidence for the proposed change</h3></div><span class="status-draft">Awaiting approval</span></div>
-            <ol class="approval-timeline"><li class="done"><i>✓</i><div><span>05 Jul · 09:14</span><b>Configuration proposed</b><p>Threshold changed from 72% to 82% for Behavioural Cluster B.</p></div><em>J. Santos</em></li><li class="done"><i>✓</i><div><span>05 Jul · 09:18</span><b>Historical replay completed</b><p>Replay #KY-2048 evaluated 90 days with no blocking data exceptions.</p></div><em>System</em></li><li class="done"><i>✓</i><div><span>05 Jul · 11:42</span><b>Model-risk review recorded</b><p>Forecast and rule-overlap evidence reviewed against policy.</p></div><em>M. Tan</em></li><li class="pending"><i>4</i><div><span>Pending</span><b>Compliance approval</b><p>Production deployment remains locked until final approval.</p></div><em>Required</em></li></ol>
+            <ol class="approval-timeline"><li class="done"><i><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i><div><span>05 Jul · 09:14</span><b>Configuration proposed</b><p>Threshold changed from 72% to 82% for Behavioural Cluster B.</p></div><em>J. Santos</em></li><li class="done"><i><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i><div><span>05 Jul · 09:18</span><b>Historical replay completed</b><p>Replay #KY-2048 evaluated 90 days with no blocking data exceptions.</p></div><em>System</em></li><li class="done"><i><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i><div><span>05 Jul · 11:42</span><b>Model-risk review recorded</b><p>Forecast and rule-overlap evidence reviewed against policy.</p></div><em>M. Tan</em></li><li class="pending"><i>4</i><div><span>Pending</span><b>Compliance approval</b><p>Production deployment remains locked until final approval.</p></div><em>Required</em></li></ol>
           </section>
         </div>
       </div>
@@ -352,26 +361,28 @@
 
   <section class="kyt-network" id="network">
     <div class="container network-grid">
-      <div class="section-heading light" data-reveal>
+      <div class="section-heading light">
         <span class="section-label">Network investigation</span>
         <h2>Investigate the network, not just the account.</h2>
-        <p>Each account may look unremarkable alone. Link analysis surfaces shared devices, counterparties and circular movement—turning separate dispositions into one evidence-rich case.</p>
-        <div class="network-summary" aria-live="polite"><strong>Scanning 6 individual accounts</strong><span>Comparing devices, counterparties and fund movement</span></div>
+        <p>Each account may look unremarkable alone. Link analysis surfaces shared devices, counterparties and circular <span class="nb">movement—turning</span> separate dispositions into one <span class="nb">evidence-rich</span> case.</p>
+        <div class="network-summary" aria-live="polite"><strong>3 linked accounts · 1 network case</strong><span>Shared device, common payee and circular movement found</span></div>
       </div>
-      <div class="network-panel" data-reveal>
-        <div class="network-scan-status"><i></i><span>Relationship scan ready</span></div>
-        <div class="network-scan-line" aria-hidden="true"></div>
-        <svg viewBox="0 0 620 470" role="img" aria-labelledby="network-title network-desc">
+      <div class="network-panel">
+        <div class="network-top"><div class="network-scan-status"><i></i><span>Network detected · case created</span></div><button type="button" class="run-control" hidden></button></div>
+        <svg class="net-wide" viewBox="0 0 620 440" role="img" aria-labelledby="network-title network-desc">
           <title id="network-title">Linked account investigation</title><desc id="network-desc">Six accounts appear ordinary individually. Relationship analysis connects three through a shared device, beneficiary and circular fund movement.</desc>
-          <g class="network-links"><path d="M155 130L310 220L170 345Z"/><path d="M155 130L170 345"/></g>
-          <g class="network-signals"><g transform="translate(278 110)"><rect width="106" height="42" rx="8"/><text x="53" y="17">SHARED DEVICE</text><text class="sub" x="53" y="31">IP 103.21.•••</text></g><g transform="translate(270 348)"><rect width="120" height="42" rx="8"/><text x="60" y="17">COMMON PAYEE</text><text class="sub" x="60" y="31">••• 8821</text></g></g>
-          <g class="network-lasso"><path d="M86 86C205 44 355 111 375 221C392 325 280 414 111 385C35 372 23 137 86 86Z"/><text x="66" y="430">ONE NETWORK CASE · HIGH PRIORITY</text></g>
-          <g class="net-account linked" transform="translate(155 130)"><circle r="42"/><text y="-3">••4417</text><text class="sub" y="15">below limit</text></g>
-          <g class="net-account linked" transform="translate(310 220)"><circle r="42"/><text y="-3">••2091</text><text class="sub" y="15">below limit</text></g>
-          <g class="net-account linked" transform="translate(170 345)"><circle r="42"/><text y="-3">••7735</text><text class="sub" y="15">below limit</text></g>
-          <g class="net-account" transform="translate(495 105)"><circle r="38"/><text y="-3">••3352</text><text class="sub" y="15">ordinary</text></g>
-          <g class="net-account" transform="translate(510 250)"><circle r="38"/><text y="-3">••8814</text><text class="sub" y="15">ordinary</text></g>
-          <g class="net-account" transform="translate(470 390)"><circle r="38"/><text y="-3">••1027</text><text class="sub" y="15">ordinary</text></g>
+          <g class="network-lasso"><path d="M96 34C190 4 322 70 362 150C400 226 372 330 270 372C190 400 74 402 50 330C24 250 20 62 96 34Z"/><text x="56" y="428">ONE NETWORK CASE · HIGH PRIORITY</text></g>
+          <g class="network-links"><path class="edge-ab" d="M125 98L300 205"/><path class="edge-bc" d="M300 205L135 318"/><path class="edge-ca" d="M135 318L125 98"/></g><circle class="network-courier" r="4.5"/>
+          <g class="net-account linked" data-account="a" transform="translate(125 98)"><circle r="46"/><text y="-2">••4417</text><text class="sub" y="16">below limit</text></g><g class="net-account linked" data-account="b" transform="translate(300 205)"><circle r="46"/><text y="-2">••2091</text><text class="sub" y="16">below limit</text></g><g class="net-account linked" data-account="c" transform="translate(135 318)"><circle r="46"/><text y="-2">••7735</text><text class="sub" y="16">below limit</text></g><g class="net-account" transform="translate(540 70)"><circle r="40"/><text y="-2">••3352</text><text class="sub" y="16">ordinary</text></g><g class="net-account" transform="translate(560 215)"><circle r="40"/><text y="-2">••8814</text><text class="sub" y="16">ordinary</text></g><g class="net-account" transform="translate(530 360)"><circle r="40"/><text y="-2">••1027</text><text class="sub" y="16">ordinary</text></g>
+          <g class="network-signals"><g transform="translate(276 62)"><rect width="122" height="46" rx="8"/><text x="61" y="19">SHARED DEVICE</text><text class="sub" x="61" y="36">IP 103.21.•••</text></g><g transform="translate(272 300)"><rect width="122" height="46" rx="8"/><text x="61" y="19">COMMON PAYEE</text><text class="sub" x="61" y="36">••• 8821</text></g></g>
+        <rect class="network-scan-line" x="0" y="0" width="620" height="2"/>
+        </svg>
+        <svg class="net-tall" viewBox="0 0 300 470" role="img" aria-labelledby="network-title network-desc">
+          <g class="network-lasso"><path d="M50 14C120 0 260 60 284 150C300 230 262 300 180 318C100 332 24 328 12 270C2 200 2 26 50 14Z"/><text x="150" y="352">ONE NETWORK CASE · HIGH PRIORITY</text></g>
+          <g class="network-links"><path class="edge-ab" d="M66 72L226 160"/><path class="edge-bc" d="M226 160L70 254"/><path class="edge-ca" d="M70 254L66 72"/></g><circle class="network-courier" r="4.5"/>
+          <g class="net-account linked" data-account="a" transform="translate(66 72)"><circle r="46"/><text y="-2">••4417</text><text class="sub" y="16">below limit</text></g><g class="net-account linked" data-account="b" transform="translate(226 160)"><circle r="46"/><text y="-2">••2091</text><text class="sub" y="16">below limit</text></g><g class="net-account linked" data-account="c" transform="translate(70 254)"><circle r="46"/><text y="-2">••7735</text><text class="sub" y="16">below limit</text></g><g class="net-account" transform="translate(48 420)"><circle r="40"/><text y="-2">••3352</text><text class="sub" y="16">ordinary</text></g><g class="net-account" transform="translate(150 420)"><circle r="40"/><text y="-2">••8814</text><text class="sub" y="16">ordinary</text></g><g class="net-account" transform="translate(252 420)"><circle r="40"/><text y="-2">••1027</text><text class="sub" y="16">ordinary</text></g>
+          <g class="network-signals"><g transform="translate(166 36)"><rect width="116" height="46" rx="8"/><text x="58" y="19">SHARED DEVICE</text><text class="sub" x="58" y="36">IP 103.21.•••</text></g><g transform="translate(146 250)"><rect width="116" height="46" rx="8"/><text x="58" y="19">COMMON PAYEE</text><text class="sub" x="58" y="36">••• 8821</text></g></g>
+        <rect class="network-scan-line" x="0" y="0" width="300" height="2"/>
         </svg>
       </div>
     </div>
@@ -379,49 +390,49 @@
 
   <section class="kyt-workflow" id="workflow">
     <div class="container">
-      <div class="section-heading centered" data-reveal><span class="section-label">Complete monitoring workflow</span><h2>From secure ingestion to regulator-ready reporting.</h2><p>One connected process preserves the evidence produced by the system and the decisions made by your team.</p></div>
-      <ol class="workflow-line" data-reveal>
-        <li><span>01</span><i>↓</i><h3>Secure ingest</h3><p>Customer, account and transaction exports arrive from the core system or warehouse.</p></li>
-        <li><span>02</span><i>⌁</i><h3>Behavioural placement</h3><p>Customers are compared with transaction-derived peer groups.</p></li>
-        <li><span>03</span><i>⚑</i><h3>Scenario detection</h3><p>Named rules apply approved thresholds to the scheduled batch.</p></li>
-        <li><span>04</span><i>◎</i><h3>Network enrichment</h3><p>Relationships add context that individual accounts cannot show.</p></li>
-        <li><span>05</span><i>✓</i><h3>Human investigation</h3><p>Officers review, annotate, assign, dismiss or escalate cases.</p></li>
-        <li><span>06</span><i>▤</i><h3>Regulatory reporting</h3><p>Escalated cases populate the required reporting workflow.</p></li>
+      <div class="section-heading centered"><span class="section-label">Complete monitoring workflow</span><h2>From secure ingestion to <span class="nb">regulator-ready</span> reporting.</h2><p>One connected process preserves the evidence produced by the system and the decisions made by your team.</p></div>
+      <ol class="workflow-line">
+        <li><span>01</span><i><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 20h14"/></svg></i><h3>Secure ingest</h3><p>Customer, account and transaction exports arrive from the core system or warehouse.</p></li>
+        <li><span>02</span><i><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="8" r="3"/><circle cx="17" cy="7" r="2"/><circle cx="7" cy="17" r="2"/><circle cx="16" cy="16" r="4"/></svg></i><h3>Behavioural placement</h3><p>Customers are compared with transaction-derived peer groups.</p></li>
+        <li><span>03</span><i><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 21V4M6 4.5h11.5l-2.5 4 2.5 4H6"/></svg></i><h3>Scenario detection</h3><p>Named rules apply approved thresholds to the scheduled batch.</p></li>
+        <li><span>04</span><i><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="6" r="2.5"/><circle cx="18" cy="8" r="2.5"/><circle cx="10" cy="18" r="2.5"/><path d="M8.5 6.4l7 1.2M7 8.4l2.2 7.2M16.4 10l-4.8 6"/></svg></i><h3>Network enrichment</h3><p>Relationships add context that individual accounts cannot show.</p></li>
+        <li><span>05</span><i><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10" cy="8" r="3.5"/><path d="M4 20c0-3.6 2.6-6 6-6 1.2 0 2.200.3 3 .8M14.500 18.500l2 2 4-4.500"/></svg></i><h3>Human investigation</h3><p>Officers review, annotate, assign, dismiss or escalate cases.</p></li>
+        <li><span>06</span><i><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 12h6M9 16h6"/></svg></i><h3>Regulatory reporting</h3><p>Escalated cases populate the required reporting workflow.</p></li>
       </ol>
     </div>
   </section>
 
   <section class="kyt-deploy" id="deployment">
     <div class="container">
-      <div class="section-heading light" data-reveal><span class="section-label">Deployment, governance and trust</span><h2>Built to sit alongside your core system—not inside it.</h2><p>Adopt transaction monitoring without replacing the ledger or putting a new component in the payment path.</p></div>
+      <div class="section-heading light"><span class="section-label">Deployment, governance and trust</span><h2>Built to sit alongside your core <span class="nb">system—not</span> inside it.</h2><p>Adopt transaction monitoring without replacing the ledger or putting a new component in the payment path.</p></div>
       <div class="deploy-grid">
-        <div class="architecture" data-reveal>
-          <div class="arch-source"><span>Institution systems</span><b>Core banking</b><b>Data warehouse</b></div><span class="arch-arrow">Secure export →</span>
-          <div class="arch-core"><span>IDmeta KYT</span><strong>Monitoring engine</strong><div><b>Rules</b><b>Sandbox</b><b>Cases</b></div></div><span class="arch-arrow">→</span>
+        <div class="architecture">
+          <div class="arch-source"><span>Institution systems</span><b>Core banking</b><b>Data warehouse</b></div><span class="arch-arrow">Secure export <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span>
+          <div class="arch-core"><span>IDmeta KYT</span><strong>Monitoring engine</strong><div><b>Rules</b><b>Sandbox</b><b>Cases</b></div></div><span class="arch-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span>
           <div class="arch-output"><span>Controlled outputs</span><b>Investigations</b><b>Regulatory reports</b></div>
         </div>
-        <div class="trust-grid" data-reveal>
+        <div class="trust-grid">
           <article><span>Deployment</span><h3>Cloud, on-premise or hybrid</h3><p>Market-specific configuration supports local requirements and data-residency needs.</p></article>
           <article><span>Access</span><h3>Role-based with MFA</h3><p>Administrator, review and investigation permissions support controlled workflows.</p></article>
           <article><span>Governance</span><h3>Versioned decisions</h3><p>Rules, thresholds, replay evidence and approvals remain traceable.</p></article>
           <article><span>Security</span><h3>ISO/IEC 27001</h3><p>Information-security management supported by regional implementation teams.</p></article>
         </div>
       </div>
-      <details class="regulatory-detail" data-reveal><summary>APAC regulatory context <span>Expand</span></summary><div><article><b>Philippines</b><p>BSP and AMLC expectations include automated monitoring, suspicious transaction reporting and controls addressing velocity and network activity.</p></article><article><b>Indonesia</b><p>OJK and PPATK frameworks emphasize risk-based monitoring and suspicious and cash transaction reporting.</p></article><article><b>Malaysia</b><p>BNM and AMLA requirements emphasize ongoing monitoring and reporting, including risks from structuring and mule accounts.</p></article><article><b>Singapore</b><p>MAS supervision emphasizes effective controls and evidence supporting calibration decisions.</p></article><article><b>Australia & New Zealand</b><p>AUSTRAC, RBNZ, DIA and FMA frameworks require reporting entities to maintain effective, risk-based programmes.</p></article></div></details>
+      <details class="regulatory-detail"><summary>APAC regulatory context <span class="reg-toggle"><span class="when-closed">Expand</span><span class="when-open">Collapse</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></span></summary><div><article><b>Philippines</b><p>BSP and AMLC expectations include automated monitoring, suspicious transaction reporting and controls addressing velocity and network activity.</p></article><article><b>Indonesia</b><p>OJK and PPATK frameworks emphasise risk-based monitoring and suspicious and cash transaction reporting.</p></article><article><b>Malaysia</b><p>BNM and AMLA requirements emphasise ongoing monitoring and reporting, including risks from structuring and mule accounts.</p></article><article><b>Singapore</b><p>MAS supervision emphasises effective controls and evidence supporting calibration decisions.</p></article><article><b>Australia &amp; New Zealand</b><p>AUSTRAC, RBNZ, DIA and FMA frameworks require reporting entities to maintain effective, risk-based programmes.</p></article></div></details>
       <p class="reg-note">General regulatory context only, not legal advice. Requirements vary by institution, licence and activity.</p>
     </div>
   </section>
 
   <section class="kyt-cta">
-    <div class="container cta-layout" data-reveal>
+    <div class="container"><div class="cta-layout">
       <div><span class="section-label">Start with evidence</span><h2>Test IDmeta KYT against your own history.</h2><p>Select a portfolio and historical period. Replay existing rules and proposed calibration. Compare alert quality, volume and overlap before anything touches production.</p></div>
       <ol><li><span>01</span><b>Define the portfolio</b></li><li><span>02</span><b>Replay historical activity</b></li><li><span>03</span><b>Review the evidence</b></li></ol>
       <a href="/contact" class="btn-primary-lg">Book a historical replay <span>→</span></a>
-    </div>
+    </div></div>
+    <div class="kyt-disclaimer"><div class="container"><p>Reference deployment figures are indicative and not a guarantee of future performance. Product configuration and available scenario templates are confirmed during implementation. Regulatory descriptions are general context and not legal advice.</p></div></div>
   </section>
 </main>
 
 <footer><div class="container footer-static"><a href="/">Home</a><a href="/ekyc-philippines">eKYC Philippines</a><a href="/ekyc-indonesia">eKYC Indonesia</a><a href="/identity-verification-australia">Identity verification Australia</a><a href="/ekyc-malaysia">eKYC Malaysia</a><a href="/apac-identity-verification-guide">APAC identity verification buyer's guide</a><a href="/greenid-alternative">IDmeta vs greenID</a><a href="/first-aml-alternative">IDmeta vs First AML</a><a href="/jumio-alternative-southeast-asia">IDmeta vs Jumio</a><a href="/onfido-alternative-southeast-asia">IDmeta vs Onfido (Entrust)</a><a href="/partners-delphix">Perforce Delphix partnership</a><a href="/contact">Contact</a><a href="/privacy">Privacy Policy</a><a href="https://docs.idmetagroup.com">Developer docs</a></div></footer>
-<div class="kyt-disclaimer"><div class="container"><p>Reference deployment figures are indicative and not a guarantee of future performance. Product configuration and available scenario templates are confirmed during implementation. Regulatory descriptions are general context and not legal advice.</p></div></div>
 </body>
 </html>

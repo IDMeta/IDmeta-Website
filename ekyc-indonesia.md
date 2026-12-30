@@ -1,7 +1,6 @@
 # eKYC in Indonesia, checked against Dukcapil
 
 Canonical page: https://idmetagroup.com/ekyc-indonesia  
-Bahasa Indonesia version: https://idmetagroup.com/id/ekyc-indonesia  
 Publisher: IDmeta (IDmeta Pty Ltd, Melbourne, Australia)  
 Updated: 2026-12-29
 
@@ -59,7 +58,7 @@ OJK's anti-money laundering rule for the financial services sector, replacing PO
 
 Fully in force since 17 October 2024. Biometric data, including facial images, is specific personal data.
 
-- **What it means for eKYC:** KTP photos and selfies need a clear basis for processing, a limited purpose and tighter protection. See our [UU PDP guide](https://idmetagroup.com/id/uu-pdp-ekyc) (in Bahasa Indonesia).
+- **What it means for eKYC:** KTP photos and selfies need a clear basis for processing, a limited purpose and tighter protection.
 
 **Please note:** this page explains what the rules ask. It isn't legal advice, and compliance stays with your institution.
 
