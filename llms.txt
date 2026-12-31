@@ -7,7 +7,7 @@ IDmeta is an approved Australian Government DVS gateway service provider (IVS ag
 ## Market guides (Markdown)
 
 - [eKYC in the Philippines, verified at the government source](https://idmetagroup.com/ekyc-philippines.md): Philippine eKYC with PhilSys, NBI, PRC, TIN and LTO checks, biometrics, liveness and AMLC-aligned screening in one API. Built for BSP Circular 1170.
-- [eKYC in Indonesia with real-time Dukcapil verification](https://idmetagroup.com/ekyc-indonesia.md): Verify Indonesian customers against Dukcapil in real time: NIK and KTP validation, selfie liveness, face match, AML screening and KYB in one API.
+- [eKYC in Indonesia with Dukcapil verification where authorised](https://idmetagroup.com/ekyc-indonesia.md): Verify Indonesian customers against Dukcapil where authorised: NIK and KTP validation, selfie liveness, face match, AML screening and KYB in one API.
 - [Identity verification for Australia, from DVS to Tranche 2](https://idmetagroup.com/identity-verification-australia.md): Australian identity verification: DVS checks on passports, licences and Medicare cards, biometrics, AML screening and KYB/UBO. Built for AUSTRAC and Tranche 2.
 
 ## Malaysia
@@ -23,10 +23,10 @@ IDmeta is an approved Australian Government DVS gateway service provider (IVS ag
 ## Buyer's guide and comparisons
 
 - [How to choose an identity verification provider in APAC](https://idmetagroup.com/apac-identity-verification-guide.md): provider types, why government-source checks matter, and a 12-point shortlisting checklist.
-- [Looking for a greenID alternative? How IDmeta compares](https://idmetagroup.com/greenid-alternative.md): Comparing IDmeta and GBG greenID: DVS checks in Australia, plus PhilSys and Dukcapil government-source checks, AML screening and KYB across Southeast Asia.
+- [Looking for a greenID alternative? How IDmeta compares](https://idmetagroup.com/greenid-alternative.md): Comparing IDmeta and GBG greenID: DVS checks in Australia, plus PhilSys and Dukcapil (where authorised) government-source checks, AML screening and KYB across Southeast Asia.
 - [First AML alternative for Tranche 2 identity checks](https://idmetagroup.com/first-aml-alternative.md): IDmeta vs First AML for Tranche 2: DVS identity checks, liveness, AML screening and KYB/UBO by API or no-code link, plus coverage across Southeast Asia.
-- [Jumio alternative for Southeast Asia and Australia](https://idmetagroup.com/jumio-alternative-southeast-asia.md): IDmeta vs Jumio for APAC onboarding: PhilSys, Dukcapil and DVS government-source checks with liveness, AML screening, KYB, forms and e-signature in one API.
-- [Onfido alternative for Southeast Asia and Australia](https://idmetagroup.com/onfido-alternative-southeast-asia.md): Onfido is now Entrust Identity Verification. Compare it with IDmeta for APAC: PhilSys, Dukcapil and DVS checks, AML screening, KYB and e-signature in one API.
+- [Jumio alternative for Southeast Asia and Australia](https://idmetagroup.com/jumio-alternative-southeast-asia.md): IDmeta vs Jumio for APAC onboarding: PhilSys, Dukcapil (where authorised) and DVS government-source checks with liveness, AML screening, KYB, forms and e-signature in one API.
+- [Onfido alternative for Southeast Asia and Australia](https://idmetagroup.com/onfido-alternative-southeast-asia.md): Onfido is now Entrust Identity Verification. Compare it with IDmeta for APAC: PhilSys, Dukcapil (where authorised) and DVS checks, AML screening, KYB and e-signature in one API.
 
 ## Products and developers
 
@@ -41,3 +41,7 @@ IDmeta is an approved Australian Government DVS gateway service provider (IVS ag
 - [Perforce Delphix partnership](https://idmetagroup.com/partners-delphix): data virtualisation and masking delivered by IDmeta in APAC.
 - [Privacy policy](https://idmetagroup.com/privacy)
 - [Contact](https://idmetagroup.com/contact)
+
+## Bahasa Indonesia
+
+- [IDmeta Indonesia (Bahasa Indonesia site)](https://www.idmetagroup.id/llms.txt): e-KYC, Dukcapil checks where authorised, UU PDP, POJK anti-fraud and deepfake guides in Bahasa Indonesia, plus IDmeta vs Jumio and IDmeta vs Onfido for Indonesia.

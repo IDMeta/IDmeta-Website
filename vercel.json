@@ -1,13 +1,21 @@
 {
   "cleanUrls": true,
   "redirects": [
-    { "source": "/id/ekyc-indonesia", "destination": "/ekyc-indonesia", "permanent": true },
-    { "source": "/id/fraudphishing", "destination": "/fraudphishing", "permanent": true },
-    { "source": "/id/serangan-deepfake-ekyc", "destination": "/deepfake-kyc-attacks", "permanent": true },
-    { "source": "/id/panduan-memilih-penyedia-ekyc", "destination": "/apac-identity-verification-guide", "permanent": true },
-    { "source": "/id/kontak", "destination": "/contact", "permanent": true },
-    { "source": "/id", "destination": "/ekyc-indonesia", "permanent": true },
-    { "source": "/id/:path*", "destination": "/ekyc-indonesia", "permanent": true },
+    {
+      "source": "/id",
+      "destination": "https://www.idmetagroup.id/",
+      "permanent": true
+    },
+    {
+      "source": "/id/",
+      "destination": "https://www.idmetagroup.id/",
+      "permanent": true
+    },
+    {
+      "source": "/id/:path*",
+      "destination": "https://www.idmetagroup.id/:path*",
+      "permanent": true
+    },
     {
       "source": "/:path*",
       "has": [
